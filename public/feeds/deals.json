@@ -1,62 +1,6 @@
 {
-  "updatedAt": "2026-11-28T11:15:48.967Z",
+  "updatedAt": "2026-11-29T11:16:01.128Z",
   "items": [
-    {
-      "id": "thelocalgirl-2026-11-28-hoboken-farmers-market",
-      "title": "שוק איכרים בהובוקן (שבת)",
-      "summary": "שוק איכרים שבועי מתחת לגשר 14th Street - נעים לשוטט, לטעום ולהכיר את העיר בלי לשלם.",
-      "category": "אוכל",
-      "when": "שבת 28 בנובמבר",
-      "date": "2026-11-28",
-      "where": "14th Street Viaduct, Hoboken · כ-25 דק׳ נסיעה",
-      "price": "חינם",
-      "priceValue": 0,
-      "lat": 40.7529,
-      "lng": -74.0243,
-      "url": "https://thelocalgirl.com/calendar/event/hoboken-farmers-market-saturdays-under-the-14th-st-viaduct/"
-    },
-    {
-      "id": "timeout-2026-11-28-caribbean-holiday-market",
-      "title": "Caribbean Holiday Market בברוקלין",
-      "summary": "שוק חג קריבי עם דוכנים ואוכל, פתוח בשבתות וראשונים 11:00-18:00, כניסה חופשית.",
-      "category": "יציאות",
-      "when": "שבת 28 בנובמבר 11:00-18:00",
-      "date": "2026-11-28",
-      "where": "CARIBBEING HQ, 1399 Nostrand Ave, Brooklyn · כשעה וחצי נסיעה",
-      "price": "חינם",
-      "priceValue": 0,
-      "lat": 40.6494,
-      "lng": -73.9506,
-      "url": "https://www.timeout.com/newyork/things-to-do/things-to-do-in-nyc-this-weekend"
-    },
-    {
-      "id": "thejewishmuseum-2026-11-28-free-saturdays",
-      "title": "The Jewish Museum: כניסה חינם בשבתות",
-      "summary": "המוזיאון היהודי בניו יורק פתוח חינם בימי שבת (11:00-18:00) - תרבות יהודית בלי לשלם.",
-      "category": "תרבות",
-      "when": "שבת 11:00-18:00",
-      "date": "2026-11-28",
-      "where": "1109 Fifth Ave, Upper East Side · אוטובוס/רכבת למנהטן",
-      "price": "חינם",
-      "priceValue": 0,
-      "lat": 40.7853,
-      "lng": -73.957,
-      "url": "https://thejewishmuseum.org/visit"
-    },
-    {
-      "id": "bryantpark-2026-11-28-winter-village",
-      "title": "Winter Village ב-Bryant Park: החלקה בחינם",
-      "summary": "כניסה לרינק חינם כשמביאים מחליקיים (צריך להזמין כרטיס חינם מראש; השכרה בתשלום), פתוח עד 28 בפברואר - יציאה זולה במנהטן.",
-      "category": "יציאות",
-      "when": "כל יום, עד 28 בפברואר",
-      "date": "2026-11-28",
-      "where": "Bryant Park, Midtown Manhattan · רכבת B/D/F/M ל-42 St",
-      "price": "חינם",
-      "priceValue": 0,
-      "lat": 40.7536,
-      "lng": -73.9832,
-      "url": "https://bryantpark.org/amenities/bank-of-america-winter-village-at-bryant-park"
-    },
     {
       "id": "target-2026-11-27-home-kitchen",
       "title": "Target: ציוד מטבח לדירה במבצע",
@@ -124,6 +68,20 @@
       "url": "https://thelocalgirl.com/calendar/event/meet-greet-giants-legend-sean-landeta/"
     },
     {
+      "id": "bryantpark-2026-11-29-winter-village",
+      "title": "Winter Village ב-Bryant Park: החלקה בחינם",
+      "summary": "כניסה לרינק חינם כשמביאים מחליקיים (צריך להזמין כרטיס חינם מראש; השכרה בתשלום), פתוח עד 28 בפברואר - יציאה זולה במנהטן.",
+      "category": "יציאות",
+      "when": "כל יום, עד 28 בפברואר",
+      "date": "2026-11-29",
+      "where": "Bryant Park, Midtown Manhattan · רכבת B/D/F/M ל-42 St",
+      "price": "חינם",
+      "priceValue": 0,
+      "lat": 40.7536,
+      "lng": -73.9832,
+      "url": "https://bryantpark.org/amenities/bank-of-america-winter-village-at-bryant-park"
+    },
+    {
       "id": "ikea-2026-11-30-family-10-per-100",
       "title": "IKEA Family: $10 הנחה על כל $100",
       "summary": "חברי IKEA Family (הצטרפות חינם) חוסכים $10 על כל $100, עד $100 הנחה, עד 30 בנובמבר - טוב לציוד לדירה.",
@@ -134,6 +92,20 @@
       "price": "-10%",
       "priceValue": 10,
       "url": "https://www.ikea.com/us/en/campaigns/black-friday/"
+    },
+    {
+      "id": "timeout-2026-11-30-fad-market-dumbo",
+      "title": "FAD Market – שוק חג בדאמבו",
+      "summary": "פופ-אפ חג של מעצבים ויוצרים ב-Empire Stores, כניסה חופשית, מתאים לשוטט ולמצוא מתנות.",
+      "category": "יציאות",
+      "when": "30 בנובמבר עד 20 בדצמבר",
+      "date": "2026-11-30",
+      "where": "Empire Stores, Dumbo, Brooklyn · כשעה וחצי נסיעה",
+      "price": "חינם",
+      "priceValue": 0,
+      "lat": 40.7036,
+      "lng": -73.9895,
+      "url": "https://www.timeout.com/newyork/things-to-do/things-to-do-in-nyc-this-weekend"
     },
     {
       "id": "nycforfree-2026-12-01-bryant-park-tree-lighting",
@@ -288,6 +260,34 @@
       "lat": 40.8965,
       "lng": -74.0113,
       "url": "https://www.mybergen.com/bergen-county-nj-holiday-events/"
+    },
+    {
+      "id": "thejewishmuseum-2026-12-05-free-saturdays",
+      "title": "The Jewish Museum: כניסה חינם בשבתות",
+      "summary": "המוזיאון היהודי בניו יורק פתוח חינם בימי שבת (11:00-18:00) - תרבות יהודית בלי לשלם.",
+      "category": "תרבות",
+      "when": "שבת 5 בדצמבר 11:00-18:00",
+      "date": "2026-12-05",
+      "where": "1109 Fifth Ave, Upper East Side · אוטובוס/רכבת למנהטן",
+      "price": "חינם",
+      "priceValue": 0,
+      "lat": 40.7853,
+      "lng": -73.957,
+      "url": "https://thejewishmuseum.org/visit"
+    },
+    {
+      "id": "timeout-2026-12-05-caribbean-holiday-market",
+      "title": "Caribbean Holiday Market בברוקלין",
+      "summary": "שוק חג קריבי עם דוכנים ואוכל, פתוח בשבתות וראשונים 11:00-18:00, כניסה חופשית.",
+      "category": "יציאות",
+      "when": "שבת 5 בדצמבר 11:00-18:00",
+      "date": "2026-12-05",
+      "where": "CARIBBEING HQ, 1399 Nostrand Ave, Brooklyn · כשעה וחצי נסיעה",
+      "price": "חינם",
+      "priceValue": 0,
+      "lat": 40.6494,
+      "lng": -73.9506,
+      "url": "https://www.timeout.com/newyork/things-to-do/things-to-do-in-nyc-this-weekend"
     },
     {
       "id": "mybergen-2026-12-06-fairlawn-winter-wonderland",

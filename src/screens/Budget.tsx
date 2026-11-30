@@ -3,6 +3,7 @@ import { useStore, newId } from '../lib/store'
 import { budgetSummary, spentInCategory } from '../lib/derive'
 import { MONTHS, formatDay, fromISO, todayISO } from '../lib/dates'
 import { Bar, Fab, SelfTabs, Sheet, money } from '../components/ui'
+import { WalletInbox, WalletSetup } from '../components/WalletCharges'
 import { Icon } from '../components/Icon'
 import type { Category } from '../lib/types'
 
@@ -27,7 +28,9 @@ export function Budget() {
   return (
     <main className="screen">
       <SelfTabs active="budget" />
+
       <h1>תקציב</h1>
+      <WalletInbox />
 
       <section className="card" style={{ gap: 10, padding: 16 }}>
         <div className="between">
@@ -102,6 +105,8 @@ export function Budget() {
           </div>
         ))}
       </section>
+
+      <WalletSetup />
 
       <Fab label="הוצאה" onClick={() => setAdding(true)} />
 

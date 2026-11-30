@@ -188,6 +188,36 @@ try {
   const after = await media(a.client).download(path)
   console.log(`note: for the owner, download right after delete ${after.error ? 'is refused' : 'still answers (served from cache)'}`)
   denied('B cannot download the deleted file either', await media(b.client).download(path))
+
+  // Apple Pay charges: the Shortcut calls the API anonymously, with the publishable key and the personal key
+  const key = works('A creates a key for the Shortcut', await a.client.rpc('create_wallet_token'))
+  if (!/^shw_[0-9a-f]{48}$/.test(key)) fail('the key looks random and long', key)
+  // exactly what the Shortcut does: a plain POST to the server function, no sign-in and no API key
+  const shortcut = (body) => fetch(`${url}/functions/v1/wallet-charge`, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body) })
+  const sent = await shortcut({ key, amount: '$23.50', merchant: 'Whole Foods', card: 'Visa' })
+  const sentBody = await sent.json()
+  if (sent.status !== 200 || sentBody.result !== 'ok') fail('the Shortcut can send a charge without signing in', `${sent.status} ${JSON.stringify(sentBody)}`)
+  ok('the Shortcut can send a charge without signing in')
+  const wrong = await shortcut({ key: 'shw_' + '0'.repeat(48), amount: '$1', merchant: 'x' })
+  if (wrong.status !== 401) fail('a wrong key is refused', `${wrong.status}`)
+  ok('a wrong key is refused')
+  const unreadable = await shortcut({ key, amount: 'lots', merchant: 'x' })
+  if (unreadable.status !== 400) fail('an unreadable amount is refused', `${unreadable.status}`)
+  ok('an unreadable amount is refused')
+  denied('a visitor cannot add a charge directly', await anon.rpc('add_wallet_charge', { p_token: key, p_amount: '$1', p_merchant: 'x', p_card: '' }))
+  denied('a visitor cannot list charges', await anon.rpc('list_wallet_charges'))
+  denied('a visitor cannot read the charges table', await anon.from('wallet_charges').select('*'))
+  denied('B does not see A\'s charges', await b.client.rpc('list_wallet_charges'))
+  const waiting = works('A sees the charge in the app', await a.client.rpc('list_wallet_charges'))
+  if (waiting.length !== 1 || Number(waiting[0].amount) !== 23.5 || waiting[0].merchant !== 'Whole Foods') fail('the charge arrived as sent', JSON.stringify(waiting))
+  const removedNone = works('B tries to remove A\'s charge', await b.client.rpc('resolve_wallet_charges', { p_ids: [waiting[0].id] }))
+  if (removedNone !== 0) fail('B removed nothing', removedNone)
+  const booked = works('A removes the charge after booking it', await a.client.rpc('resolve_wallet_charges', { p_ids: [waiting[0].id] }))
+  if (booked !== 1) fail('exactly one charge was removed', booked)
+  works('A turns the automation off', await a.client.rpc('revoke_wallet_token'))
+  const afterOff = await shortcut({ key, amount: '$1', merchant: 'x' })
+  if (afterOff.status !== 401) fail('the key stops working after turning it off', `${afterOff.status}`)
+  ok('the key stops working after turning it off')
 } finally {
   // remove everything this run created (the two test accounts stay, for the next run)
   for (const u of [a, b]) {
@@ -202,7 +232,7 @@ try {
     await walk(u.id)
     if (files.length) await media(admin).remove(files)
     await admin.from('google_oauth_states').delete().eq('user_id', u.id)
-    for (const t of ['photos', 'memories', 'tasks', 'calendar_categories', 'agent_preferences', 'user_item_state', 'legacy_imports', 'change_log', 'profiles']) {
+    for (const t of ['wallet_charges', 'wallet_tokens', 'photos', 'memories', 'tasks', 'calendar_categories', 'agent_preferences', 'user_item_state', 'legacy_imports', 'change_log', 'profiles']) {
       await admin.from(t).delete().eq('user_id', u.id)
     }
   }

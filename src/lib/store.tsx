@@ -94,6 +94,8 @@ function useAppState() {
   const [dropSeen, setDropSeen] = usePersistent<Record<string, DropSeen>>('dropSeen', () => ({}))
   const [shopping, setShopping] = usePersistent<ShoppingItem[]>('shopping', () => [])
   const [shoppingLearned, setShoppingLearned] = usePersistent<Record<string, ShoppingLearned>>('shoppingLearned', () => ({}))
+  // Apple Pay: which budget category each store's charges went to last time
+  const [merchantCategories, setMerchantCategories] = usePersistent<Record<string, string>>('merchantCategories', () => ({}))
 
   const [profile, setProfile] = usePersistent<Profile>('profile', () => ({
     home: { name: DEFAULT_AGENT_SETTINGS.home, lat: DEFAULT_AGENT_SETTINGS.lat, lng: DEFAULT_AGENT_SETTINGS.lng },
@@ -173,6 +175,7 @@ function useAppState() {
     settings, setSettings,
     tasks, setTasks,
     shopping, setShopping, shoppingLearned, setShoppingLearned,
+    merchantCategories, setMerchantCategories,
     events, setEvents,
     googleEvents, setGoogleEvents,
     calCategories, setCalCategories,

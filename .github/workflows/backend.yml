@@ -53,7 +53,7 @@ jobs:
           set -euo pipefail
           cd supabase/functions
           deno test _shared/ | tee "$RUNNER_TEMP/unit.txt"
-          deno check google-*/index.ts
+          deno check google-*/index.ts wallet-charge/index.ts
           grep -E "passed" "$RUNNER_TEMP/unit.txt" | sed 's/\x1b\[[0-9;]*m//g' >> "$GITHUB_STEP_SUMMARY"
 
       - name: Start the throwaway backend (applies every migration from scratch)

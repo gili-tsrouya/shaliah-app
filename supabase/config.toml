@@ -22,3 +22,6 @@ verify_jwt = false
 
 [functions.push-reminder]
 verify_jwt = false
+
+[functions.wallet-charge]
+verify_jwt = false

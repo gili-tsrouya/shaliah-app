@@ -238,6 +238,70 @@ select set_config('request.jwt.claims', '{"sub":"aaaaaaaa-0000-4000-8000-0000000
 select test_helpers.must_touch('select public.clear_push_reminder()', 1, 'A turns the reminder off');
 select test_helpers.must_equal('select count(*)::text from public.push_reminder_status()', '0', 'the reminder is gone');
 
+-- ---------- Apple Pay charges (sent by a Shortcut with a personal key) ----------
+
+-- still signed in as A
+select set_config('test.wallet_key_old', public.create_wallet_token(), true);
+select set_config('test.wallet_key', public.create_wallet_token(), true);
+select test_helpers.must_equal($$ select (current_setting('test.wallet_key') ~ '^shw_[0-9a-f]{48}$')::text $$, 'true', 'A gets a long random key');
+select test_helpers.must_equal('select count(*)::text from public.wallet_token_status()', '1', 'A sees that a key exists');
+select test_helpers.must_fail('select * from public.wallet_tokens', 'A cannot read the key table');
+select test_helpers.must_fail('select * from public.wallet_charges', 'A cannot read the charges table directly');
+
+select test_helpers.must_fail($$ select public.add_wallet_charge(current_setting('test.wallet_key'), '$1.00', 'x', '') $$, 'a signed-in user cannot add charges directly');
+
+-- the Shortcut goes through the server function, which calls with the server role
+reset role;
+select test_helpers.must_equal($$ select (count(*) = 1 and bool_and(token_hash <> current_setting('test.wallet_key')))::text from public.wallet_tokens
+  where user_id = 'aaaaaaaa-0000-4000-8000-000000000001' $$, 'true', 'only a hash of the key is stored');
+set local role anon;
+select set_config('request.jwt.claims', '{"role":"anon"}', true);
+select test_helpers.must_fail($$ select public.add_wallet_charge(current_setting('test.wallet_key'), '$1.00', 'x', '') $$, 'anonymous cannot add charges directly');
+reset role; -- as the server would (the API test calls the real server function)
+select test_helpers.must_equal($$ select public.add_wallet_charge(current_setting('test.wallet_key'), '$12.34', 'Trader Joe''s', 'Visa') $$, 'ok', 'a charge with the key is accepted');
+select test_helpers.must_equal($$ select public.add_wallet_charge(current_setting('test.wallet_key'), '$12.34', 'Trader Joe''s', 'Visa') $$, 'duplicate', 'the same tap sent twice is kept once');
+select test_helpers.must_equal($$ select public.add_wallet_charge(current_setting('test.wallet_key'), '1,234.56 $', E'Big\nStore', '') $$, 'ok', 'a thousands separator is understood');
+select test_helpers.must_equal($$ select public.add_wallet_charge(current_setting('test.wallet_key'), '-$5.00', 'Target', 'Visa') $$, 'ok', 'a refund is accepted');
+select test_helpers.must_fail($$ select public.add_wallet_charge(current_setting('test.wallet_key_old'), '$3.00', 'Cafe', '') $$, 'a replaced key no longer works');
+select test_helpers.must_fail($$ select public.add_wallet_charge('shw_nope', '$3.00', 'Cafe', '') $$, 'an unknown key is refused');
+select test_helpers.must_fail($$ select public.add_wallet_charge(current_setting('test.wallet_key'), 'free', 'Cafe', '') $$, 'an unreadable amount is refused');
+select test_helpers.must_fail($$ select public.add_wallet_charge(current_setting('test.wallet_key'), '$0.00', 'Cafe', '') $$, 'a zero amount is refused');
+reset role;
+set local role anon;
+select set_config('request.jwt.claims', '{"role":"anon"}', true);
+select test_helpers.must_fail('select * from public.list_wallet_charges()', 'anonymous cannot list charges');
+select test_helpers.must_fail($$ select public.parse_wallet_amount('1') $$, 'anonymous cannot call the internal parser');
+
+reset role;
+select test_helpers.must_equal($$ select public.parse_wallet_amount('₪12,34')::text $$, '12.34', 'a comma decimal point is understood');
+select test_helpers.must_equal($$ select public.parse_wallet_amount('USD 7')::text $$, '7.00', 'a plain amount is understood');
+select test_helpers.must_equal($$ select merchant from public.wallet_charges where amount = 1234.56 $$, 'Big Store', 'line breaks are removed from the store name');
+select test_helpers.must_equal($$ select refund::text from public.wallet_charges where merchant = 'Target' $$, 'true', 'a negative amount is stored as a refund');
+
+-- B never sees or removes A's charges
+set local role authenticated;
+select set_config('request.jwt.claims', '{"sub":"bbbbbbbb-0000-4000-8000-000000000002","role":"authenticated"}', true);
+select test_helpers.must_equal('select count(*)::text from public.list_wallet_charges()', '0', 'B does not see A''s charges');
+reset role;
+select set_config('request.jwt.claims', '{"sub":"bbbbbbbb-0000-4000-8000-000000000002","role":"authenticated"}', true);
+select set_config('test.a_charge_ids', (select array_to_string(array_agg(id), ',') from public.wallet_charges where user_id = 'aaaaaaaa-0000-4000-8000-000000000001'), true);
+set local role authenticated;
+select test_helpers.must_equal($$ select public.resolve_wallet_charges(string_to_array(current_setting('test.a_charge_ids'), ',')::uuid[])::text $$, '0', 'B cannot remove A''s charges');
+
+-- A books one, then turns the automation off
+select set_config('request.jwt.claims', '{"sub":"aaaaaaaa-0000-4000-8000-000000000001","role":"authenticated"}', true);
+select test_helpers.must_equal('select count(*)::text from public.list_wallet_charges()', '3', 'A sees their three waiting charges');
+select test_helpers.must_equal($$ select public.resolve_wallet_charges(array(select id from public.list_wallet_charges() where merchant = 'Target'))::text $$,
+  '1', 'A removes a charge after booking it');
+select test_helpers.must_equal('select count(*)::text from public.list_wallet_charges()', '2', 'two charges still wait');
+select test_helpers.must_touch('select public.revoke_wallet_token()', 1, 'A turns the automation off');
+select test_helpers.must_equal('select count(*)::text from public.list_wallet_charges()', '0', 'turning it off removes waiting charges');
+reset role; -- as the server would (the API test calls the real server function)
+select test_helpers.must_fail($$ select public.add_wallet_charge(current_setting('test.wallet_key'), '$3.00', 'Cafe', '') $$, 'after turning it off the key no longer works');
+reset role;
+set local role authenticated;
+select set_config('request.jwt.claims', '{"sub":"aaaaaaaa-0000-4000-8000-000000000001","role":"authenticated"}', true);
+
 -- ---------- the anonymous role gets nothing ----------
 
 reset role;

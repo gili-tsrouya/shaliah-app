@@ -90,6 +90,18 @@ export interface Expense {
   refund?: boolean // money that came back; reduces net spending
 }
 
+// Shopping list (src/lib/shopping.ts)
+export interface ShoppingItem {
+  id: string
+  name: string
+  qty?: number // more than one
+  aisle?: string // section of the store, see AISLES; missing reads as 'other'
+  done?: boolean // in the cart
+}
+
+// What she has bought before, by lowercased name: where it goes and how often, for the "usually buy" chips
+export interface ShoppingLearned { name: string; aisle: string; count: number; last?: string }
+
 export interface Owed {
   id: string
   who: string

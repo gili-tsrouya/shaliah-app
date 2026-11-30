@@ -56,6 +56,21 @@ export function DiscoverTabs({ active, newCount }: { active: 'new' | 'all' | 'ac
   )
 }
 
+// משימות: tasks and the shopping list
+export function TasksTabs({ active, toBuy }: { active: 'tasks' | 'shopping'; toBuy: number }) {
+  const tabs = [
+    { id: 'tasks', label: 'משימות', href: '#/tasks' },
+    { id: 'shopping', label: toBuy ? `קניות ${toBuy}` : 'קניות', href: '#/shopping' },
+  ] as const
+  return (
+    <nav className="segmented" aria-label="משימות או קניות">
+      {tabs.map((t) => (
+        <a key={t.id} href={t.href} className={t.id === active ? 'on' : ''} aria-current={t.id === active ? 'page' : undefined}>{t.label}</a>
+      ))}
+    </nav>
+  )
+}
+
 export function Bar({ pct, color }: { pct: number; color?: string }) {
   return (
     <div className="bar" role="presentation">

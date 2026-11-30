@@ -51,6 +51,13 @@ Tabs: היום (#/home), יומן (#/calendar), משימות (#/tasks), גילו
   (`inbox: true`), at most three tasks are chosen per day (`plannedFor`, `order`; the first is "קודם כל זה"), the rest is
   "בהמשך" by due date. `status` keeps its meaning (`done` + `doneAt` when completed). A task can reserve time in the
   calendar (`blockEventId`). The first run moved the old board's "בתהליך" tasks into today (`tasksModel` flag).
+- Shopping list (`#/shopping`, `#/shopping-store`, `src/screens/Shopping.tsx`, `src/lib/shopping.ts`): reached from the
+  משימות | קניות switcher (`TasksTabs`). Items (`shopping`: name, optional qty, aisle, done) are sorted by store section
+  (`AISLES`, guessed from Hebrew/English word starts, longest match wins, frozen always wins; a section chosen by hand is
+  remembered in `shoppingLearned`). "2 חלב" / "חלב 2" set a quantity; the same product again raises it. Store mode hides
+  the tab bar, keeps the screen on (Wake Lock) and moves ticked items to "בעגלה". Finishing removes bought items, keeps
+  the rest, counts purchases in `shoppingLearned` (feeds the "קונה בדרך כלל" chips at 2+) and can add the receipt total as
+  an expense in a budget category (default `food`).
 - Activities (`#/activities`, `#/activity?id=`, `src/lib/activities.ts`): activities built from methods (מתודות) of the
   families in `src/lib/methods.ts`; total length and merged equipment are computed; method bank `methodBank`; built from a
   shlichut idea (with the agent's `plan`) from the deck or the shlichut screen. An activity is a reusable plan: status is only

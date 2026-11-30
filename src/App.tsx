@@ -18,6 +18,7 @@ import { Recap } from './screens/Recap'
 import { Wrapped } from './screens/Wrapped'
 import { Activities } from './screens/Activities'
 import { Activity, ActivityPrint } from './screens/Activity'
+import { Shopping, ShoppingStore } from './screens/Shopping'
 import { backupIfNeeded, maybeSignedIn } from './lib/cloud'
 import { applyTheme } from './lib/theme'
 import { useStore } from './lib/store'
@@ -32,6 +33,8 @@ const routes: Record<string, () => React.JSX.Element> = {
   shlichut: Shlichut,
   calendar: Calendar,
   tasks: Tasks,
+  shopping: Shopping,
+  'shopping-store': ShoppingStore,
   settings: Settings,
   profile: Profile,
   account: Account,
@@ -91,7 +94,7 @@ export default function App() {
       <div className="app">
         <ErrorBoundary key={route} where={route}><Screen /></ErrorBoundary>
       </div>
-      {route !== 'activity-print' && <Nav route={route} />}
+      {route !== 'activity-print' && route !== 'shopping-store' && <Nav route={route} />}
     </StoreProvider>
   )
 }

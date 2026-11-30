@@ -4,13 +4,13 @@ import { colorOf } from '../lib/derive'
 import { daysBetween, formatDay, israelTime, todayISO } from '../lib/dates'
 import type { Task } from '../lib/types'
 import { TODAY_MAX, complete, doneOn, inboxTasks, laterTasks, makeFirst, planForToday, reopen, todayTasks, unplan } from '../lib/tasks'
-import { Sheet } from '../components/ui'
+import { Sheet, TasksTabs } from '../components/ui'
 import { Icon } from '../components/Icon'
 
 // Write it down, then choose three. Capturing is one line; sorting happens later; today holds at most
 // three tasks, and the first is the one to do before anything else.
 export function Tasks() {
-  const { tasks, setTasks, calCategories, events, setEvents } = useStore()
+  const { tasks, setTasks, calCategories, events, setEvents, shopping } = useStore()
   const cat = useCategory()
   const today = todayISO()
   const [draft, setDraft] = useState('')
@@ -58,6 +58,7 @@ export function Tasks() {
         <h1>משימות</h1>
         {done.length > 0 && <span className="bold" style={{ color: 'var(--ink2)' }}>{done.length === 1 ? 'סיימת אחת היום' : `סיימת ${done.length} היום`}</span>}
       </div>
+      <TasksTabs active="tasks" toBuy={shopping.filter((it) => !it.done).length} />
 
       <form onSubmit={capture} className="row" style={{ background: 'var(--surface)', borderRadius: 12, padding: 4, gap: 4 }}>
         <label htmlFor="capture" className="sr-only">משימה חדשה</label>

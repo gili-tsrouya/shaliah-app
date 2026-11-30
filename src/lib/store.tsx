@@ -1,5 +1,5 @@
 import { createContext, useCallback, useContext, useEffect, useState, type ReactNode } from 'react'
-import type { Activity, ActivityMethod, AgentSettings, ImportantContact, CalCategory, CalEvent, Category, DropSeen, Expense, Owed, Partnership, Person, Profile, Settings, Task } from './types'
+import type { Activity, ActivityMethod, AgentSettings, ImportantContact, CalCategory, CalEvent, Category, DropSeen, Expense, Owed, Partnership, Person, Profile, Settings, Task, ShoppingItem, ShoppingLearned } from './types'
 import { DEFAULT_CATEGORIES } from './types'
 import { addDays, todayISO } from './dates'
 import { mirrorPeople } from './push'
@@ -92,6 +92,8 @@ function useAppState() {
   const [activities, setActivities] = usePersistent<Activity[]>('activities', () => [])
   const [methodBank, setMethodBank] = usePersistent<(ActivityMethod & { id: string })[]>('methodBank', () => [])
   const [dropSeen, setDropSeen] = usePersistent<Record<string, DropSeen>>('dropSeen', () => ({}))
+  const [shopping, setShopping] = usePersistent<ShoppingItem[]>('shopping', () => [])
+  const [shoppingLearned, setShoppingLearned] = usePersistent<Record<string, ShoppingLearned>>('shoppingLearned', () => ({}))
 
   const [profile, setProfile] = usePersistent<Profile>('profile', () => ({
     home: { name: DEFAULT_AGENT_SETTINGS.home, lat: DEFAULT_AGENT_SETTINGS.lat, lng: DEFAULT_AGENT_SETTINGS.lng },
@@ -170,6 +172,7 @@ function useAppState() {
   return {
     settings, setSettings,
     tasks, setTasks,
+    shopping, setShopping, shoppingLearned, setShoppingLearned,
     events, setEvents,
     googleEvents, setGoogleEvents,
     calCategories, setCalCategories,

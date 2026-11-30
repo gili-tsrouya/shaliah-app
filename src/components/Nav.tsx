@@ -8,7 +8,7 @@ import { todayISO } from '../lib/dates'
 const TAB_OF: Record<string, string> = {
   home: 'home', settings: 'home', profile: 'home', account: 'home', recap: 'home', wrapped: 'home',
   calendar: 'calendar',
-  tasks: 'tasks',
+  tasks: 'tasks', shopping: 'tasks', 'shopping-store': 'tasks',
   drop: 'discover', shlichut: 'discover', 'self/deals': 'discover', activities: 'discover', activity: 'discover',
   'self/contacts': 'self', 'self/important': 'self', 'self/budget': 'self', journal: 'self',
 }

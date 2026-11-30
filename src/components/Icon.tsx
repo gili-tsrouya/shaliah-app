@@ -15,6 +15,7 @@ const paths = {
   lock: <><rect x="5" y="10.5" width="14" height="10" rx="2" /><path d="M8 10.5V7.5a4 4 0 0 1 8 0v3" /></>,
   message: <path d="M4 19.5 5.3 16A8 8 0 1 1 8 18.7z" />,
   x: <path d="M6 6l12 12M18 6 6 18" />,
+  cart: <><path d="M3 4h2l2.4 11.2a2 2 0 0 0 2 1.6h7.7a2 2 0 0 0 2-1.5L21 8H6" /><circle cx="10" cy="20" r="1.3" /><circle cx="17" cy="20" r="1.3" /></>,
   check: <path d="m5 12 5 5L20 7" />,
   bookmark: <path d="M6 3h12v18l-6-4-6 4z" />,
   search: <><circle cx="11" cy="11" r="7" /><path d="m20 20-3.5-3.5" /></>,

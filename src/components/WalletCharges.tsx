@@ -14,9 +14,19 @@ export function WalletInbox() {
   const [picked, setPicked] = useState<Record<string, string>>({})
   const [error, setError] = useState('')
 
+  // Load on opening the screen and again whenever she comes back to the app (it may have stayed open in the background)
   useEffect(() => {
-    if (!maybeSignedIn() || !navigator.onLine) return
-    listCharges().then(setCharges).catch(() => {})
+    const load = () => {
+      if (!maybeSignedIn() || !navigator.onLine || document.visibilityState !== 'visible') return
+      listCharges().then(setCharges).catch(() => {})
+    }
+    load()
+    document.addEventListener('visibilitychange', load)
+    window.addEventListener('online', load)
+    return () => {
+      document.removeEventListener('visibilitychange', load)
+      window.removeEventListener('online', load)
+    }
   }, [])
 
   const categoryOf = (c: WalletCharge) => picked[c.id] ?? suggestCategory(c.merchant, merchantCategories, categories)
@@ -95,7 +105,10 @@ export function WalletSetup() {
 
   useEffect(() => {
     if (!signedIn) return
-    keyStatus().then(setStatus).catch(() => setStatus(null))
+    const load = () => { if (document.visibilityState === 'visible') keyStatus().then(setStatus).catch(() => setStatus(null)) }
+    load()
+    document.addEventListener('visibilitychange', load)
+    return () => document.removeEventListener('visibilitychange', load)
   }, [signedIn])
 
   const make = async () => {

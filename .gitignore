@@ -5,3 +5,7 @@ dist
 *.zip
 .env
 !.env.production
+# local Supabase tool state and test installs
+supabase/.branches
+supabase/.temp
+supabase/tests/api/package-lock.json

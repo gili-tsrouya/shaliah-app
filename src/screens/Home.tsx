@@ -9,7 +9,7 @@ import { currentPlace } from '../lib/places'
 import { todayTasks } from '../lib/tasks'
 import { Bar, money } from '../components/ui'
 import { Icon } from '../components/Icon'
-import { MedsCard } from '../components/Meds'
+import { MedsLine } from '../components/Meds'
 
 const ISRAEL = 'Asia/Jerusalem'
 const clock = (d: Date, timeZone?: string) => d.toLocaleTimeString('he-IL', { timeZone, hour: '2-digit', minute: '2-digit', hour12: false })
@@ -91,6 +91,7 @@ export function Home() {
             <span><span className="ltr">{Math.round(weather.temp)}°C ({toF(weather.temp)}°F)</span>, {SKY_TEXT[sky]}{weather.rainChance >= 30 ? `, ${weather.rainChance}% גשם` : ''}. {wear.text}</span>
           </span>
         )}
+        <MedsLine />
       </header>
 
       {needsBackup && (
@@ -127,8 +128,6 @@ export function Home() {
           ? <span className="muted">עוד לא בחרת משימות להיום</span>
           : chosen.map((t, i) => <span key={t.id} style={{ fontWeight: i === 0 ? 700 : 400 }}>{i === 0 ? 'קודם כל: ' : ''}{t.title}</span>)}
       </a>
-
-      <MedsCard />
 
       {toCall.length > 0 && (
         <section className="col" style={{ gap: 10 }}>

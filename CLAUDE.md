@@ -83,9 +83,9 @@ Tabs: היום (#/home), יומן (#/calendar), משימות (#/tasks), גילו
 - Monthly summary (`#/wrapped?back=N`, `src/screens/Wrapped.tsx`): full-screen slides for a month, opened from the look-back screen. A slide appears only when there is dated data for it. The journey slide uses `profile.shlichutStart` / `shlichutEnd`, which stay on the phone and are never published.
 - Call log (`src/lib/talks.ts`): `Person.talks` holds one date per day with a logged call (from 17 Nov 2026; older calls are only in `lastTalk` / `history`). Every way of logging a call adds to it, and so does moving "last talk" to a later day in the edit form. It feeds the weekly streak (Sunday–Saturday weeks with at least one call), the call counts in the look-back and monthly summary, and `src/components/Celebrate.tsx`, shown after the explicit "we talked" button.
 - Daily medicines (`src/lib/meds.ts`, `src/components/Meds.tsx`): keys `medicines` (list, starts with גלולה / ויטמין C /
-  ויטמינים לשיער), `medsLog` (day → ids taken, about two months kept) and `medsAsked` (last day asked). The first time the app
-  is opened or brought back on a new day, a sheet asks "לקחת היום את הכדורים?" unless all are already ticked; Home shows a
-  "כדורים להיום" card. Health data: stays on the phone and in her private account backup, never under `public/`.
+  ויטמינים לשיער), `medsLog` (day → ids taken, about two months kept); `medsAsked` is no longer used (kept, never removed).
+  Deliberately small: one line of chips under the weather on Home until all are ticked today, then it disappears; tapping
+  "כדורים:" edits the list. No pop-up. Health data: stays on the phone and in her private account backup, never under `public/`.
 - Apple Pay charges (`src/lib/wallet.ts`, `src/components/WalletCharges.tsx`, migration `wallet_charges`): an iPhone Shortcuts
   "Transaction" automation posts each Wallet payment (`key`, `amount`, `merchant`, `card`) to the `wallet-charge` function.
   The key is made in the budget screen (shown once; only its sha256 is stored in `wallet_tokens`; a new key replaces the old,

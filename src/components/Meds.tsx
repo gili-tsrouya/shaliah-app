@@ -54,16 +54,14 @@ export function MedsLine() {
   return (
     <div className="row" style={{ gap: 6, flexWrap: 'wrap', alignItems: 'center' }}>
       <button className="text-btn small muted" style={{ padding: 0, fontWeight: 600 }} onClick={() => setEditing(true)} aria-label="כדורים להיום, עריכת הרשימה">כדורים:</button>
-      {medicines.map((m) => {
-        const on = taken.has(m.id)
-        return (
-          <button key={m.id} role="checkbox" aria-checked={on} onClick={() => setMedsLog((log) => toggleTaken(log, today, m.id))}
-            style={{ border: '1px solid var(--border)', background: on ? 'var(--ground)' : 'transparent', color: on ? 'var(--muted)' : 'inherit',
-              textDecoration: on ? 'line-through' : 'none', font: 'inherit', borderRadius: 999, padding: '3px 10px', fontSize: 13, fontWeight: 600, lineHeight: 1.4, minHeight: 28 }}>
-            {m.name}
-          </button>
-        )
-      })}
+      {/* a ticked one simply leaves the line */}
+      {medicines.filter((m) => !taken.has(m.id)).map((m) => (
+        <button key={m.id} aria-label={`לקחתי ${m.name}`} onClick={() => setMedsLog((log) => toggleTaken(log, today, m.id))}
+          style={{ border: '1px solid var(--border)', background: 'transparent', color: 'inherit',
+            font: 'inherit', borderRadius: 999, padding: '3px 10px', fontSize: 13, fontWeight: 600, lineHeight: 1.4, minHeight: 28 }}>
+          {m.name}
+        </button>
+      ))}
       {editing && (
         <Sheet title="הכדורים הקבועים שלי" onClose={() => setEditing(false)}>
           <MedsEditor onDone={() => setEditing(false)} />

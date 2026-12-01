@@ -84,7 +84,7 @@ Tabs: היום (#/home), יומן (#/calendar), משימות (#/tasks), גילו
 - Call log (`src/lib/talks.ts`): `Person.talks` holds one date per day with a logged call (from 17 Nov 2026; older calls are only in `lastTalk` / `history`). Every way of logging a call adds to it, and so does moving "last talk" to a later day in the edit form. It feeds the weekly streak (Sunday–Saturday weeks with at least one call), the call counts in the look-back and monthly summary, and `src/components/Celebrate.tsx`, shown after the explicit "we talked" button.
 - Daily medicines (`src/lib/meds.ts`, `src/components/Meds.tsx`): keys `medicines` (list, starts with גלולה / ויטמין C /
   ויטמינים לשיער), `medsLog` (day → ids taken, about two months kept); `medsAsked` is no longer used (kept, never removed).
-  Deliberately small: one line of chips under the weather on Home until all are ticked today, then it disappears; tapping
+  Deliberately small: one line of chips under the weather on Home; a ticked one disappears, and so does the line once all are; tapping
   "כדורים:" edits the list. No pop-up. Health data: stays on the phone and in her private account backup, never under `public/`.
 - Apple Pay charges (`src/lib/wallet.ts`, `src/components/WalletCharges.tsx`, migration `wallet_charges`): an iPhone Shortcuts
   "Transaction" automation posts each Wallet payment (`key`, `amount`, `merchant`, `card`) to the `wallet-charge` function.

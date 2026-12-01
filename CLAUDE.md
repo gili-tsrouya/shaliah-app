@@ -82,6 +82,10 @@ Tabs: היום (#/home), יומן (#/calendar), משימות (#/tasks), גילו
 - The deck orders new items by what she tends to keep (`tastes` in `src/lib/drop.ts`); nothing is hidden. When a round is finished and a GitHub token is set, `dealTaste` (category names only) is written to `public/agent-settings.json` as `taste`, which `agents/deals-agent.md` uses; the same for shlichut idea categories in `public/shlichut-settings.json` (`shlichutTaste`, `agents/shlichut-agent.md`).
 - Monthly summary (`#/wrapped?back=N`, `src/screens/Wrapped.tsx`): full-screen slides for a month, opened from the look-back screen. A slide appears only when there is dated data for it. The journey slide uses `profile.shlichutStart` / `shlichutEnd`, which stay on the phone and are never published.
 - Call log (`src/lib/talks.ts`): `Person.talks` holds one date per day with a logged call (from 17 Nov 2026; older calls are only in `lastTalk` / `history`). Every way of logging a call adds to it, and so does moving "last talk" to a later day in the edit form. It feeds the weekly streak (Sunday–Saturday weeks with at least one call), the call counts in the look-back and monthly summary, and `src/components/Celebrate.tsx`, shown after the explicit "we talked" button.
+- Daily medicines (`src/lib/meds.ts`, `src/components/Meds.tsx`): keys `medicines` (list, starts with גלולה / ויטמין C /
+  ויטמינים לשיער), `medsLog` (day → ids taken, about two months kept) and `medsAsked` (last day asked). The first time the app
+  is opened or brought back on a new day, a sheet asks "לקחת היום את הכדורים?" unless all are already ticked; Home shows a
+  "כדורים להיום" card. Health data: stays on the phone and in her private account backup, never under `public/`.
 - Apple Pay charges (`src/lib/wallet.ts`, `src/components/WalletCharges.tsx`, migration `wallet_charges`): an iPhone Shortcuts
   "Transaction" automation posts each Wallet payment (`key`, `amount`, `merchant`, `card`) to the `wallet-charge` function.
   The key is made in the budget screen (shown once; only its sha256 is stored in `wallet_tokens`; a new key replaces the old,

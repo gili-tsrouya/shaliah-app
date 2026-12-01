@@ -1,3 +1,4 @@
+import { DEFAULT_MEDS, type Medicine, type MedsLog } from './meds'
 import { createContext, useCallback, useContext, useEffect, useState, type ReactNode } from 'react'
 import type { Activity, ActivityMethod, AgentSettings, ImportantContact, CalCategory, CalEvent, Category, DropSeen, Expense, Owed, Partnership, Person, Profile, Settings, Task, ShoppingItem, ShoppingLearned } from './types'
 import { DEFAULT_CATEGORIES } from './types'
@@ -96,6 +97,10 @@ function useAppState() {
   const [shoppingLearned, setShoppingLearned] = usePersistent<Record<string, ShoppingLearned>>('shoppingLearned', () => ({}))
   // Apple Pay: which budget category each store's charges went to last time
   const [merchantCategories, setMerchantCategories] = usePersistent<Record<string, string>>('merchantCategories', () => ({}))
+  // Daily medicines: the list, what was taken each day, and the last day the morning question was shown
+  const [medicines, setMedicines] = usePersistent<Medicine[]>('medicines', () => DEFAULT_MEDS)
+  const [medsLog, setMedsLog] = usePersistent<MedsLog>('medsLog', () => ({}))
+  const [medsAsked, setMedsAsked] = usePersistent<string>('medsAsked', () => '')
 
   const [profile, setProfile] = usePersistent<Profile>('profile', () => ({
     home: { name: DEFAULT_AGENT_SETTINGS.home, lat: DEFAULT_AGENT_SETTINGS.lat, lng: DEFAULT_AGENT_SETTINGS.lng },
@@ -176,6 +181,7 @@ function useAppState() {
     tasks, setTasks,
     shopping, setShopping, shoppingLearned, setShoppingLearned,
     merchantCategories, setMerchantCategories,
+    medicines, setMedicines, medsLog, setMedsLog, medsAsked, setMedsAsked,
     events, setEvents,
     googleEvents, setGoogleEvents,
     calCategories, setCalCategories,

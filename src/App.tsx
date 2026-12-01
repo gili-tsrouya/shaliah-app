@@ -23,6 +23,7 @@ import { backupIfNeeded, maybeSignedIn } from './lib/cloud'
 import { applyTheme } from './lib/theme'
 import { useStore } from './lib/store'
 import { ErrorBoundary } from './components/ErrorBoundary'
+import { MedsPrompt } from './components/Meds'
 
 const routes: Record<string, () => React.JSX.Element> = {
   home: Home,
@@ -91,6 +92,7 @@ export default function App() {
   return (
     <StoreProvider>
       <ThemeSync />
+      <MedsPrompt route={route} />
       <div className="app">
         <ErrorBoundary key={route} where={route}><Screen /></ErrorBoundary>
       </div>

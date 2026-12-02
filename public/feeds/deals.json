@@ -1,48 +1,6 @@
 {
-  "updatedAt": "2026-12-01T11:14:28.950Z",
+  "updatedAt": "2026-12-02T11:16:15.736Z",
   "items": [
-    {
-      "id": "timeout-2026-11-30-fad-market-dumbo",
-      "title": "FAD Market – שוק חג בדאמבו",
-      "summary": "פופ-אפ חג של מעצבים ויוצרים ב-Empire Stores, כניסה חופשית, מתאים לשוטט ולמצוא מתנות.",
-      "category": "יציאות",
-      "when": "30 בנובמבר עד 20 בדצמבר",
-      "date": "2026-11-30",
-      "where": "Empire Stores, Dumbo, Brooklyn · כשעה וחצי נסיעה",
-      "price": "חינם",
-      "priceValue": 0,
-      "lat": 40.7036,
-      "lng": -73.9895,
-      "url": "https://www.timeout.com/newyork/things-to-do/things-to-do-in-nyc-this-weekend"
-    },
-    {
-      "id": "nycforfree-2026-12-01-bryant-park-tree-lighting",
-      "title": "הדלקת עץ ב-Bryant Park Winter Village",
-      "summary": "טקס הדלקת עץ חינם בכפר החורף, אפשר להמשיך להחלקה או לשוק החגים.",
-      "category": "יציאות",
-      "when": "שלישי 17:30-19:30",
-      "date": "2026-12-01",
-      "where": "Bryant Park, Midtown Manhattan · רכבת B/D/F/M ל-42 St",
-      "price": "חינם",
-      "priceValue": 0,
-      "lat": 40.7536,
-      "lng": -73.9832,
-      "url": "https://nycforfree.co/events"
-    },
-    {
-      "id": "nycforfree-2026-12-01-seaport-tree-lighting",
-      "title": "הדלקת עץ ב-South Street Seaport",
-      "summary": "הדלקת עץ חינם על שפת המים בדרום מנהטן.",
-      "category": "יציאות",
-      "when": "שלישי 19:00-20:00",
-      "date": "2026-12-01",
-      "where": "19 Fulton St, South Street Seaport · רכבת 2/3/4/5 ל-Fulton",
-      "price": "חינם",
-      "priceValue": 0,
-      "lat": 40.7066,
-      "lng": -74.0036,
-      "url": "https://nycforfree.co/events"
-    },
     {
       "id": "nycforfree-2026-12-02-rockefeller-tree-lighting",
       "title": "הדלקת העץ ב-Rockefeller Center",
@@ -56,6 +14,20 @@
       "lat": 40.7587,
       "lng": -73.9787,
       "url": "https://mommypoppins.com/new-york-city-kids/fairs-festivals/30-free-holiday-events-for-families-and-kids-in-nyc"
+    },
+    {
+      "id": "nycforfree-2026-12-02-sing-for-hope-concerts",
+      "title": "Sing for Hope – קונצרטי חג בתחנות",
+      "summary": "קונצרטים חינם של חג בפורט אות׳וריטי, אוקולוס ופן סטיישן, נוח בדרך חזרה מהעיר.",
+      "category": "תרבות",
+      "when": "כל יום 16:00-18:00 עד 30 בדצמבר",
+      "date": "2026-12-02",
+      "where": "Port Authority, Manhattan · תחנת האוטובוס מניו ג׳רזי",
+      "price": "חינם",
+      "priceValue": 0,
+      "lat": 40.7568,
+      "lng": -73.9904,
+      "url": "https://nycforfree.co/events"
     },
     {
       "id": "nycforfree-2026-12-03-nyse-tree-lighting",
@@ -268,6 +240,20 @@
       "url": "https://www.timeout.com/newyork/things-to-do/things-to-do-in-nyc-this-weekend"
     },
     {
+      "id": "nycforfree-2026-12-05-heyday-holiday-market",
+      "title": "Heyday Holiday Market",
+      "summary": "שוק חג עם הרשמה מראש וכניסה חופשית, ערב נעים בצ׳לסי/פלטיירון.",
+      "category": "יציאות",
+      "when": "שבת 17:30-20:00",
+      "date": "2026-12-05",
+      "where": "1 W 19th St, Manhattan · אוטובוס/רכבת למנהטן",
+      "price": "חינם (RSVP)",
+      "priceValue": 0,
+      "lat": 40.7388,
+      "lng": -73.9926,
+      "url": "https://nycforfree.co/events"
+    },
+    {
       "id": "mybergen-2026-12-06-fairlawn-winter-wonderland",
       "title": "Winter Wonderland ב-Fair Lawn",
       "summary": "חגיגת חורף של העיר ב-Borough Hall עם שקיות מתנה בחינם (כל עוד יש במלאי).",
@@ -394,6 +380,20 @@
       "url": "https://mommypoppins.com/new-york-city-kids/fairs-festivals/30-free-holiday-events-for-families-and-kids-in-nyc"
     },
     {
+      "id": "nycforfree-2026-12-10-broadway-under-the-stars",
+      "title": "Broadway Under the Stars – הופעות חינם",
+      "summary": "שעה של הופעות מחזות זמר חינם בקולומבוס סירקל, מתאים לבוא לבד באמצע השבוע.",
+      "category": "תרבות",
+      "when": "חמישי 17:00-18:00",
+      "date": "2026-12-10",
+      "where": "10 Columbus Circle, Manhattan · רכבת A/C/B/D ל-59 St",
+      "price": "חינם",
+      "priceValue": 0,
+      "lat": 40.7681,
+      "lng": -73.9819,
+      "url": "https://nycforfree.co/events"
+    },
+    {
       "id": "mommypoppins-2026-12-13-unsilent-night",
       "title": "Unsilent Night",
       "summary": "הליכה קבוצתית מהווילג׳ המערבי למזרחי עם מוזיקה מרמקולים ניידים - חוויה ייחודית וחינם.",
@@ -420,6 +420,19 @@
       "lat": 40.7853,
       "lng": -73.957,
       "url": "https://www.thejewishmuseum.org/visit"
+    },
+    {
+      "id": "ikea-2026-12-21-sleeper-sofas",
+      "title": "IKEA – 10% על ספות נפתחות",
+      "summary": "הנחה לחברי IKEA Family (חינם להצטרפות) על ספות נפתחות, גם 15% על מיטות HEMNES.",
+      "category": "מבצעים",
+      "when": "עד 21 בדצמבר",
+      "date": "2026-12-21",
+      "where": "IKEA Elizabeth, NJ · כ-35 דק׳ נסיעה",
+      "price": "-10%",
+      "lat": 40.67,
+      "lng": -74.183,
+      "url": "https://www.ikea.com/us/en/offers/"
     },
     {
       "id": "ikea-2026-12-24-billy-bookcase",

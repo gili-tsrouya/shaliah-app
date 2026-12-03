@@ -2,7 +2,7 @@ import { useEffect, useState } from 'react'
 import { useStore, newId } from '../lib/store'
 import { budgetSummary, spentInCategory } from '../lib/derive'
 import { todayISO } from '../lib/dates'
-import { AISLES, addItem, byAisle, finishTrip, learnAisle, tripExpense, usualItems, type AisleId } from '../lib/shopping'
+import { AISLES, addItem, byAisle, finishTrip, learnAisle, shareShopping, tripExpense, usualItems, type AisleId } from '../lib/shopping'
 import type { ShoppingItem } from '../lib/types'
 import { BackLink, Sheet, TasksTabs } from '../components/ui'
 import { Icon } from '../components/Icon'
@@ -15,6 +15,10 @@ export function Shopping() {
   const [draft, setDraft] = useState('')
   const [editing, setEditing] = useState<ShoppingItem | null>(null)
   const left = shopping.filter((it) => !it.done)
+  const [shared, setShared] = useState('')
+  const share = () => shareShopping(shopping).then((r) => {
+    if (r === 'copied') { setShared('הרשימה הועתקה'); setTimeout(() => setShared(''), 2000) }
+  }).catch(() => setShared('לא הצלחתי לשתף'))
   const usual = usualItems(shoppingLearned, shopping)
 
   const add = (raw: string) => setShopping((items) => addItem(items, raw, shoppingLearned, newId()))
@@ -65,6 +69,12 @@ export function Shopping() {
           </div>
         </section>
       ))}
+
+      {left.length > 0 && (
+        <button className="text-btn row" style={{ alignSelf: 'center', gap: 6 }} onClick={share}>
+          <Icon name="share" size={18} /> {shared || 'שיתוף הרשימה'}
+        </button>
+      )}
 
       {left.length > 0 && (
         <a href="#/shopping-store" className="btn block row" style={{ justifyContent: 'center', gap: 8, textDecoration: 'none', borderRadius: 14, minHeight: 52 }}>

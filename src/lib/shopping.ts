@@ -102,3 +102,24 @@ export const learnAisle = (learned: Record<string, ShoppingLearned>, name: strin
 
 export const tripExpense = (id: string, amount: number, categoryId: string, count: number, today: string): Expense =>
   ({ id, amount: Math.round(amount * 100) / 100, categoryId, note: count === 1 ? 'קנייה בסופר (מוצר אחד)' : `קנייה בסופר (${count} מוצרים)`, date: today })
+
+// The list as plain text for sharing (WhatsApp, Notes, a friend going to the store): what is still to buy, by section
+export function shoppingText(items: ShoppingItem[]) {
+  const sections = byAisle(items.filter((it) => !it.done))
+  return ['🛒 רשימת קניות', ...sections.map((a) => [`\n${a.label}`, ...a.items.map((it) => `• ${it.name}${it.qty && it.qty > 1 ? ` (${it.qty})` : ''}`)].join('\n'))].join('\n')
+}
+
+// Share sheet where the phone has one, otherwise copy; returns what happened
+export async function shareShopping(items: ShoppingItem[]): Promise<'shared' | 'copied' | 'cancelled'> {
+  const text = shoppingText(items)
+  if (navigator.share) {
+    try {
+      await navigator.share({ text })
+      return 'shared'
+    } catch (e) {
+      if ((e as Error).name === 'AbortError') return 'cancelled'
+    }
+  }
+  await navigator.clipboard.writeText(text)
+  return 'copied'
+}

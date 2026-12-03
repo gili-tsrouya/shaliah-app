@@ -57,7 +57,7 @@ Tabs: היום (#/home), יומן (#/calendar), משימות (#/tasks), גילו
   remembered in `shoppingLearned`). "2 חלב" / "חלב 2" set a quantity; the same product again raises it. Store mode hides
   the tab bar, keeps the screen on (Wake Lock) and moves ticked items to "בעגלה". Finishing removes bought items, keeps
   the rest, counts purchases in `shoppingLearned` (feeds the "קונה בדרך כלל" chips at 2+) and can add the receipt total as
-  an expense in a budget category (default `food`).
+  an expense in a budget category (default `food`). "שיתוף הרשימה" sends what is left to buy, by section, as text through the share sheet (`shoppingText` / `shareShopping`; copies when there is no share sheet).
 - Activities (`#/activities`, `#/activity?id=`, `src/lib/activities.ts`): activities built from methods (מתודות) of the
   families in `src/lib/methods.ts`; total length and merged equipment are computed; method bank `methodBank`; built from a
   shlichut idea (with the agent's `plan`) from the deck or the shlichut screen. An activity is a reusable plan: status is only

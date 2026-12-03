@@ -1,34 +1,6 @@
 {
-  "updatedAt": "2026-12-02T11:16:15.736Z",
+  "updatedAt": "2026-12-03T11:16:42.825Z",
   "items": [
-    {
-      "id": "nycforfree-2026-12-02-rockefeller-tree-lighting",
-      "title": "הדלקת העץ ב-Rockefeller Center",
-      "summary": "הדלקת העץ המפורסמת של ניו יורק, בחינם ובלב מידטאון - כדאי להגיע מוקדם כי יש הרבה קהל.",
-      "category": "יציאות",
-      "when": "רביעי ערב",
-      "date": "2026-12-02",
-      "where": "Rockefeller Center, Manhattan · אוטובוס מ-Fair Lawn ל-Port Authority",
-      "price": "חינם",
-      "priceValue": 0,
-      "lat": 40.7587,
-      "lng": -73.9787,
-      "url": "https://mommypoppins.com/new-york-city-kids/fairs-festivals/30-free-holiday-events-for-families-and-kids-in-nyc"
-    },
-    {
-      "id": "nycforfree-2026-12-02-sing-for-hope-concerts",
-      "title": "Sing for Hope – קונצרטי חג בתחנות",
-      "summary": "קונצרטים חינם של חג בפורט אות׳וריטי, אוקולוס ופן סטיישן, נוח בדרך חזרה מהעיר.",
-      "category": "תרבות",
-      "when": "כל יום 16:00-18:00 עד 30 בדצמבר",
-      "date": "2026-12-02",
-      "where": "Port Authority, Manhattan · תחנת האוטובוס מניו ג׳רזי",
-      "price": "חינם",
-      "priceValue": 0,
-      "lat": 40.7568,
-      "lng": -73.9904,
-      "url": "https://nycforfree.co/events"
-    },
     {
       "id": "nycforfree-2026-12-03-nyse-tree-lighting",
       "title": "הדלקת העץ ב-NYSE",
@@ -168,6 +140,20 @@
       "lat": 40.9445,
       "lng": -74.071,
       "url": "https://www.meetup.com/find/?location=us--nj--Fair%20Lawn&source=EVENTS&dateRange=this-week"
+    },
+    {
+      "id": "mommypoppins-2026-12-04-worlds-largest-menorah",
+      "title": "החנוכייה הגדולה בעולם - Grand Army Plaza",
+      "summary": "הדלקת נרות חנוכה בכל ערב בכיכר ליד הפלאזה במנהטן, חינם ובאווירה חגיגית.",
+      "category": "קהילה",
+      "when": "מ-4 עד 11 בדצמבר, אחרי שקיעה",
+      "date": "2026-12-04",
+      "where": "Grand Army Plaza (Fifth Ave & 59th), Manhattan · אוטובוס ל-Port Authority",
+      "price": "חינם",
+      "priceValue": 0,
+      "lat": 40.7644,
+      "lng": -73.9731,
+      "url": "https://mommypoppins.com/new-york-city-kids/fairs-festivals/30-free-holiday-events-for-families-and-kids-in-nyc"
     },
     {
       "id": "mybergen-2026-12-05-englewood-library-guaraldi",
@@ -352,6 +338,20 @@
       "url": "https://www.nycforfree.co/"
     },
     {
+      "id": "meetup-2026-12-06-gw-bridge-sunday-run",
+      "title": "ריצת יום ראשון על גשר ג׳ורג׳ וושינגטון",
+      "summary": "ריצה חברתית שבועית של Palisades Running Club - דרך קלה להכיר אנשים ולהתחיל את הבוקר בתנועה.",
+      "category": "ספורט",
+      "when": "ראשון 08:00",
+      "date": "2026-12-06",
+      "where": "Allison Park, Englewood Cliffs · 15 דק׳ נסיעה",
+      "price": "חינם",
+      "priceValue": 0,
+      "lat": 40.8847,
+      "lng": -73.9526,
+      "url": "https://www.meetup.com/find/us--nj--glen-rock/outdoor-activities"
+    },
+    {
       "id": "mybergen-2026-12-07-fairlawn-menorah-lighting",
       "title": "הדלקת נרות חנוכה בקהילה ב-Fair Lawn",
       "summary": "הדלקת חנוכייה וחגיגה קהילתית בחינם, כמה דקות מהבית - דרך קלה להכיר את הקהילה היהודית באזור.",
@@ -378,6 +378,20 @@
       "lat": 40.7536,
       "lng": -74.0014,
       "url": "https://mommypoppins.com/new-york-city-kids/fairs-festivals/30-free-holiday-events-for-families-and-kids-in-nyc"
+    },
+    {
+      "id": "mybergen-2026-12-09-glenrock-fire-ice-chanukah",
+      "title": "Fire & Ice Chanukah Celebration בגלן רוק",
+      "summary": "חגיגת חנוכה קהילתית עם אוכל והדלקת חנוכייה, כניסה חופשית וללא הרשמה.",
+      "category": "קהילה",
+      "when": "רביעי 17:30",
+      "date": "2026-12-09",
+      "where": "Glen Rock, NJ · 10 דק׳ נסיעה",
+      "price": "חינם",
+      "priceValue": 0,
+      "lat": 40.9628,
+      "lng": -74.133,
+      "url": "https://www.mybergen.com/bergen-county-nj-holiday-events/"
     },
     {
       "id": "nycforfree-2026-12-10-broadway-under-the-stars",
@@ -408,6 +422,34 @@
       "url": "https://mommypoppins.com/new-york-city-kids/fairs-festivals/30-free-holiday-events-for-families-and-kids-in-nyc"
     },
     {
+      "id": "nycforfree-2026-12-13-fifth-ave-open-streets",
+      "title": "Fifth Avenue Holiday Open Streets",
+      "summary": "השדרה החמישית סגורה לכלי רכב ופתוחה להליכה בין חלונות הראווה של החג, בחינם.",
+      "category": "יציאות",
+      "when": "ראשון 12:00-18:00",
+      "date": "2026-12-13",
+      "where": "Fifth Ave, 48th-57th St, Manhattan · אוטובוס ל-Port Authority",
+      "price": "חינם",
+      "priceValue": 0,
+      "lat": 40.7614,
+      "lng": -73.9776,
+      "url": "https://nycforfree.co/events"
+    },
+    {
+      "id": "mommypoppins-2026-12-13-merry-tuba-christmas",
+      "title": "Merry Tuba Christmas ב-Rockefeller Center",
+      "summary": "מאות נגני טובה מנגנים שירי חג על הקרח - מופע מצחיק וחינמי.",
+      "category": "תרבות",
+      "when": "ראשון 15:30",
+      "date": "2026-12-13",
+      "where": "The Rink at Rockefeller Center, Manhattan · אוטובוס ל-Port Authority",
+      "price": "חינם",
+      "priceValue": 0,
+      "lat": 40.7587,
+      "lng": -73.9787,
+      "url": "https://mommypoppins.com/new-york-city-kids/fairs-festivals/30-free-holiday-events-for-families-and-kids-in-nyc"
+    },
+    {
       "id": "thejewishmuseum-2026-12-17-free-third-thursday",
       "title": "The Jewish Museum – חמישי שלישי חינם",
       "summary": "כניסה חינם למוזיאון היהודי בחמישי השלישי בחודש, 17:00–20:00, אחרי העבודה.",
@@ -435,6 +477,17 @@
       "url": "https://www.ikea.com/us/en/offers/"
     },
     {
+      "id": "ikea-2026-12-21-desks",
+      "title": "IKEA – 20% על שולחנות כתיבה נבחרים",
+      "summary": "הנחה למצטרפי IKEA Family על שולחנות עבודה, שימושי לדירה חדשה.",
+      "category": "מבצעים",
+      "when": "עד 21 בדצמבר",
+      "date": "2026-12-21",
+      "where": "IKEA Elizabeth · כ-40 דק׳ נסיעה",
+      "price": "-20%",
+      "url": "https://www.ikea.com/us/en/offers/"
+    },
+    {
       "id": "ikea-2026-12-24-billy-bookcase",
       "title": "ספרייה BILLY ב-IKEA במחיר מבצע",
       "summary": "ספריית BILLY לבנה ב-$65 במקום $79 (מחיר IKEA Family), פריט בסיס זול לדירה חדשה.",
@@ -457,6 +510,19 @@
       "price": "$35",
       "priceValue": 35,
       "url": "https://www.fox5ny.com/news/thanksgiving-meal-deals-2026-where-get-dinner-what-costs-when-order"
+    },
+    {
+      "id": "timeout-2026-12-ongoing-bryant-park-winter-village",
+      "title": "החלקה ב-Winter Village בבראיינט פארק",
+      "summary": "החלקה על הקרח בחינם אם מביאים מחליקיים משלך, עד סוף פברואר.",
+      "category": "ספורט",
+      "when": "עד 28 בפברואר",
+      "where": "Bryant Park, Manhattan · אוטובוס ל-Port Authority",
+      "price": "חינם",
+      "priceValue": 0,
+      "lat": 40.7536,
+      "lng": -73.9832,
+      "url": "https://www.timeout.com/newyork/things-to-do/things-to-do-in-nyc-this-weekend"
     }
   ]
 }

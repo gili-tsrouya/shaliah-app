@@ -21,5 +21,9 @@
       "ageFrom": 10,
       "ageTo": 18
     }
-  ]
+  ],
+  "taste": {
+    "more": [],
+    "less": []
+  }
 }

@@ -1,76 +1,6 @@
 {
-  "updatedAt": "2026-12-03T11:16:42.825Z",
+  "updatedAt": "2026-12-04T11:16:27.765Z",
   "items": [
-    {
-      "id": "nycforfree-2026-12-03-nyse-tree-lighting",
-      "title": "הדלקת העץ ב-NYSE",
-      "summary": "טקס הדלקת העץ השנתי ה-103 מול הבורסה בוול סטריט, באווירת חג ובחינם.",
-      "category": "יציאות",
-      "when": "חמישי 15:30-18:30",
-      "date": "2026-12-03",
-      "where": "11 Wall Street, מנהטן · אוטובוס/רכבת",
-      "price": "חינם",
-      "priceValue": 0,
-      "lat": 40.7069,
-      "lng": -74.0113,
-      "url": "https://www.nycforfree.co/"
-    },
-    {
-      "id": "nycforfree-2026-12-03-broadway-under-the-stars",
-      "title": "Broadway Under The Stars",
-      "summary": "הופעות חיות של שירי ברודווי בחינם בימי חמישי אחר הצהריים ב-Columbus Circle.",
-      "category": "תרבות",
-      "when": "חמישי 17:00-18:00 (גם 10 בדצמבר)",
-      "date": "2026-12-03",
-      "where": "Shops at Columbus Circle, Manhattan · רכבת A/B/C/D/1 ל-59 St",
-      "price": "חינם",
-      "priceValue": 0,
-      "lat": 40.7681,
-      "lng": -73.9819,
-      "url": "https://nycforfree.co/events"
-    },
-    {
-      "id": "nycforfree-2026-12-03-harlem-meer-tree-lighting",
-      "title": "הדלקת עץ ושיט אורות ב-Central Park",
-      "summary": "הדלקת עץ שנתית ליד Harlem Meer בסנטרל פארק, אירוע שכונתי חינם.",
-      "category": "יציאות",
-      "when": "חמישי 17:30-19:30",
-      "date": "2026-12-03",
-      "where": "Dana Center, Harlem Meer, Central Park · רכבת 2/3 ל-110 St",
-      "price": "חינם",
-      "priceValue": 0,
-      "lat": 40.7954,
-      "lng": -73.9515,
-      "url": "https://nycforfree.co/events"
-    },
-    {
-      "id": "nycforfree-2026-12-03-stanley-1913",
-      "title": "Stanley 1913 Museum of Questionable Gifts",
-      "summary": "גלריה וחנות מתנות מוזרה בסוהו, כניסה חופשית ומתנות חינם ל-100 הראשונים בכל יום.",
-      "category": "תרבות",
-      "when": "חמישי-שבת 11:00-21:00",
-      "date": "2026-12-03",
-      "where": "188 Lafayette St, Manhattan · אוטובוס/רכבת",
-      "price": "חינם",
-      "priceValue": 0,
-      "lat": 40.7208,
-      "lng": -73.9976,
-      "url": "https://www.nycforfree.co/"
-    },
-    {
-      "id": "mommypoppins-2026-12-03-dumbo-holiday-lighting",
-      "title": "Dumbo Holiday Lighting",
-      "summary": "הדלקת אורות החג בדמבו שבברוקלין, מפגש שכונתי חינם עם נוף לגשר.",
-      "category": "יציאות",
-      "when": "חמישי ערב",
-      "date": "2026-12-03",
-      "where": "Dumbo, Brooklyn · רכבת/אוטובוס",
-      "price": "חינם",
-      "priceValue": 0,
-      "lat": 40.7033,
-      "lng": -73.989,
-      "url": "https://mommypoppins.com/new-york-city-kids/fairs-festivals/30-free-holiday-events-for-families-and-kids-in-nyc"
-    },
     {
       "id": "mybergen-2026-12-04-ridgewood-downtown-holidays",
       "title": "Downtown for the Holidays בריג׳ווד",
@@ -240,6 +170,34 @@
       "url": "https://nycforfree.co/events"
     },
     {
+      "id": "mommypoppins-2026-12-05-holiday-on-the-hudson",
+      "title": "Holiday on the Hudson – הדלקת עץ",
+      "summary": "הדלקת עץ עם מוזיקה חיה ושוקו חם על הנהר ב-West Harlem Piers, חינם.",
+      "category": "יציאות",
+      "when": "שבת 16:30-18:00",
+      "date": "2026-12-05",
+      "where": "West Harlem Piers, מנהטן · אוטובוס/רכבת",
+      "price": "חינם",
+      "priceValue": 0,
+      "lat": 40.8187,
+      "lng": -73.9561,
+      "url": "https://mommypoppins.com/new-york-city-kids/fairs-festivals/30-free-holiday-events-for-families-and-kids-in-nyc"
+    },
+    {
+      "id": "mybergen-2026-12-05-zabriskie-house-tours",
+      "title": "סיורי חג בבית Zabriskie",
+      "summary": "סיור היסטורי חינם בבית מהתקופה ההולנדית ב-Wyckoff, בקרבת הבית.",
+      "category": "תרבות",
+      "when": "שבת 10:00-15:00",
+      "date": "2026-12-05",
+      "where": "421 Franklin Ave, Wyckoff · 10 דק׳ נסיעה",
+      "price": "חינם",
+      "priceValue": 0,
+      "lat": 41.0003,
+      "lng": -74.1726,
+      "url": "https://www.mybergen.com/bergen-county-nj-holiday-events/"
+    },
+    {
       "id": "mybergen-2026-12-06-fairlawn-winter-wonderland",
       "title": "Winter Wonderland ב-Fair Lawn",
       "summary": "חגיגת חורף של העיר ב-Borough Hall עם שקיות מתנה בחינם (כל עוד יש במלאי).",
@@ -352,6 +310,20 @@
       "url": "https://www.meetup.com/find/us--nj--glen-rock/outdoor-activities"
     },
     {
+      "id": "mommypoppins-2026-12-06-carl-schurz-tree-lighting",
+      "title": "הדלקת עץ בקרל שורץ פארק",
+      "summary": "מקהלה, תזמורת כלי נשיפה ושוקו חם בחינם באפר איסט סייד.",
+      "category": "תרבות",
+      "when": "ראשון 17:00-18:00",
+      "date": "2026-12-06",
+      "where": "Carl Schurz Park, מנהטן · אוטובוס/רכבת",
+      "price": "חינם",
+      "priceValue": 0,
+      "lat": 40.7752,
+      "lng": -73.9439,
+      "url": "https://mommypoppins.com/new-york-city-kids/fairs-festivals/30-free-holiday-events-for-families-and-kids-in-nyc"
+    },
+    {
       "id": "mybergen-2026-12-07-fairlawn-menorah-lighting",
       "title": "הדלקת נרות חנוכה בקהילה ב-Fair Lawn",
       "summary": "הדלקת חנוכייה וחגיגה קהילתית בחינם, כמה דקות מהבית - דרך קלה להכיר את הקהילה היהודית באזור.",
@@ -364,6 +336,20 @@
       "lat": 40.9358,
       "lng": -74.119,
       "url": "https://www.mybergen.com/bergen-county-nj-holiday-events/"
+    },
+    {
+      "id": "mommypoppins-2026-12-08-washington-square-tree-lighting",
+      "title": "הדלקת עץ ושירה בוושינגטון סקוור",
+      "summary": "הדלקת העץ בפארק וושינגטון סקוור עם שירת קרולים משותפת, ערב חינם בגריניץ׳ וילג׳.",
+      "category": "יציאות",
+      "when": "שלישי 18:00",
+      "date": "2026-12-08",
+      "where": "Washington Square Park, מנהטן · אוטובוס/רכבת",
+      "price": "חינם",
+      "priceValue": 0,
+      "lat": 40.7308,
+      "lng": -73.9973,
+      "url": "https://www.nycforfree.co/"
     },
     {
       "id": "mommypoppins-2026-12-09-hudson-yards-menorah",
@@ -450,6 +436,20 @@
       "url": "https://mommypoppins.com/new-york-city-kids/fairs-festivals/30-free-holiday-events-for-families-and-kids-in-nyc"
     },
     {
+      "id": "mommypoppins-2026-12-13-sutton-sing-along",
+      "title": "Sutton Seasonal Sing-Along",
+      "summary": "שירה משותפת עם שוקו חם והצגת אורות במידטאון איסט, חינם.",
+      "category": "תרבות",
+      "when": "ראשון 17:00-17:45",
+      "date": "2026-12-13",
+      "where": "Sutton Place, מנהטן · אוטובוס/רכבת",
+      "price": "חינם",
+      "priceValue": 0,
+      "lat": 40.7573,
+      "lng": -73.9604,
+      "url": "https://mommypoppins.com/new-york-city-kids/fairs-festivals/30-free-holiday-events-for-families-and-kids-in-nyc"
+    },
+    {
       "id": "thejewishmuseum-2026-12-17-free-third-thursday",
       "title": "The Jewish Museum – חמישי שלישי חינם",
       "summary": "כניסה חינם למוזיאון היהודי בחמישי השלישי בחודש, 17:00–20:00, אחרי העבודה.",
@@ -462,6 +462,34 @@
       "lat": 40.7853,
       "lng": -73.957,
       "url": "https://www.thejewishmuseum.org/visit"
+    },
+    {
+      "id": "mommypoppins-2026-12-17-city-singing-at-christmas",
+      "title": "A City Singing at Christmas",
+      "summary": "ערב קרולים בקתדרלת St. Patrick's עם מקהלת Young People's Chorus, הקהל מוזמן לשיר, חינם.",
+      "category": "תרבות",
+      "when": "חמישי 19:00",
+      "date": "2026-12-17",
+      "where": "St. Patrick's Cathedral, מנהטן · אוטובוס/רכבת",
+      "price": "חינם",
+      "priceValue": 0,
+      "lat": 40.7585,
+      "lng": -73.976,
+      "url": "https://mommypoppins.com/new-york-city-kids/fairs-festivals/30-free-holiday-events-for-families-and-kids-in-nyc"
+    },
+    {
+      "id": "timeout-2026-12-18-brooklyn-tabernacle-christmas",
+      "title": "Christmas with the Brooklyn Tabernacle",
+      "summary": "קונצרט חג גוספל חינם בברוקלין, שלוש הופעות בסוף השבוע.",
+      "category": "תרבות",
+      "when": "שישי 19:30",
+      "date": "2026-12-18",
+      "where": "17 Smith St, ברוקלין · רכבת",
+      "price": "חינם",
+      "priceValue": 0,
+      "lat": 40.6925,
+      "lng": -73.9899,
+      "url": "https://www.nycforfree.co/events"
     },
     {
       "id": "ikea-2026-12-21-sleeper-sofas",
@@ -477,39 +505,17 @@
       "url": "https://www.ikea.com/us/en/offers/"
     },
     {
-      "id": "ikea-2026-12-21-desks",
-      "title": "IKEA – 20% על שולחנות כתיבה נבחרים",
-      "summary": "הנחה למצטרפי IKEA Family על שולחנות עבודה, שימושי לדירה חדשה.",
+      "id": "ikea-2026-12-21-hemnes-daybeds",
+      "title": "IKEA: 15% הנחה על מיטות יום HEMNES",
+      "summary": "מיטת יום שהופכת לספה/מיטה אורחים, בהנחה לחברי IKEA Family.",
       "category": "מבצעים",
       "when": "עד 21 בדצמבר",
       "date": "2026-12-21",
-      "where": "IKEA Elizabeth · כ-40 דק׳ נסיעה",
-      "price": "-20%",
+      "where": "IKEA Elizabeth · 25 דק׳ נסיעה",
+      "price": "-15%",
+      "lat": 40.654,
+      "lng": -74.184,
       "url": "https://www.ikea.com/us/en/offers/"
-    },
-    {
-      "id": "ikea-2026-12-24-billy-bookcase",
-      "title": "ספרייה BILLY ב-IKEA במחיר מבצע",
-      "summary": "ספריית BILLY לבנה ב-$65 במקום $79 (מחיר IKEA Family), פריט בסיס זול לדירה חדשה.",
-      "category": "מבצעים",
-      "when": "עד 24 בדצמבר",
-      "date": "2026-12-24",
-      "where": "IKEA · אונליין או בחנות",
-      "price": "$65",
-      "priceValue": 65,
-      "url": "https://www.ikea.com/us/en/offers/"
-    },
-    {
-      "id": "fox5ny-2026-12-24-walmart-holiday-basket",
-      "title": "Walmart: סל ארוחת חג ל-10 ב-$35",
-      "summary": "Holiday Meal Basket בכ-$3.50 לאדם, בחנות או אונליין.",
-      "category": "אוכל",
-      "when": "עד 24 בדצמבר",
-      "date": "2026-12-24",
-      "where": "Walmart · סניפים באזור",
-      "price": "$35",
-      "priceValue": 35,
-      "url": "https://www.fox5ny.com/news/thanksgiving-meal-deals-2026-where-get-dinner-what-costs-when-order"
     },
     {
       "id": "timeout-2026-12-ongoing-bryant-park-winter-village",
@@ -523,6 +529,18 @@
       "lat": 40.7536,
       "lng": -73.9832,
       "url": "https://www.timeout.com/newyork/things-to-do/things-to-do-in-nyc-this-weekend"
+    },
+    {
+      "id": "ikea-2026-12-21-dining-chairs",
+      "title": "IKEA: 20% הנחה על כל כיסאות האוכל",
+      "summary": "מבצע לחברי IKEA Family על כיסאות אוכל, שווה לריהוט דירה בזול.",
+      "category": "מבצעים",
+      "when": "בתוקף עכשיו",
+      "where": "IKEA Elizabeth / Paramus · 20-25 דק׳ נסיעה",
+      "price": "-20%",
+      "lat": 40.654,
+      "lng": -74.184,
+      "url": "https://www.ikea.com/us/en/offers/"
     }
   ]
 }

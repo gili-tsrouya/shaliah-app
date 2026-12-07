@@ -1,132 +1,6 @@
 {
-  "updatedAt": "2026-12-06T11:15:37.816Z",
+  "updatedAt": "2026-12-07T11:15:03.770Z",
   "items": [
-    {
-      "id": "mybergen-2026-12-06-fairlawn-winter-wonderland",
-      "title": "Winter Wonderland ב-Fair Lawn",
-      "summary": "חגיגת חורף של העיר ב-Borough Hall עם שקיות מתנה בחינם (כל עוד יש במלאי).",
-      "category": "יציאות",
-      "when": "ראשון 18:30",
-      "date": "2026-12-06",
-      "where": "Fair Lawn Borough Hall · 5 דק׳ נסיעה",
-      "price": "חינם",
-      "priceValue": 0,
-      "lat": 40.9358,
-      "lng": -74.119,
-      "url": "https://www.mybergen.com/bergen-county-nj-holiday-events/"
-    },
-    {
-      "id": "thelocalgirl-2026-12-06-hoboken-menorah-gelt",
-      "title": "הדלקת חנוכייה גדולה והפלת גלט בהובוקן",
-      "summary": "הדלקת נר ראשונה בחגיגה קהילתית חינם בעיריית הובוקן, עם הפלת גלט - מפגש יהודי קל.",
-      "category": "קהילה",
-      "when": "ראשון 6 בדצמבר 17:00-18:00",
-      "date": "2026-12-06",
-      "where": "Hoboken City Hall, 94 Washington St · כ-25 דק׳ נסיעה",
-      "price": "חינם",
-      "priceValue": 0,
-      "lat": 40.744,
-      "lng": -74.0324,
-      "url": "https://thelocalgirl.com/newjersey/hanukkah-festivals-events-new-jersey-2026/"
-    },
-    {
-      "id": "mommypoppins-2026-12-06-seaport-menorah",
-      "title": "הדלקת חנוכייה בסיפורט עם Chanukah Balloon Bash",
-      "summary": "הדלקת נרות חנוכה בסאות' סטריט סיפורט, חינם, הזדמנות לפגוש קהילה יהודית.",
-      "category": "קהילה",
-      "when": "ראשון 15:00-17:00",
-      "date": "2026-12-06",
-      "where": "South Street Seaport, Manhattan · רכבת 2/3/4/5 ל-Fulton",
-      "price": "חינם",
-      "priceValue": 0,
-      "lat": 40.7066,
-      "lng": -74.0036,
-      "url": "https://mommypoppins.com/new-york-city-kids/fairs-festivals/30-free-holiday-events-for-families-and-kids-in-nyc"
-    },
-    {
-      "id": "mybergen-2026-12-06-wayne-pal-antiques",
-      "title": "שוק עתיקות ואספנות ב-Wayne PAL",
-      "summary": "שוק עתיקות ואספנות לשוטטות בבוקר של יום ראשון, כניסה $2 בלבד.",
-      "category": "יציאות",
-      "when": "ראשון 9:00-14:30",
-      "date": "2026-12-06",
-      "where": "Wayne PAL, 1 PAL Dr., Wayne · 20 דק׳ נסיעה",
-      "price": "$2",
-      "priceValue": 2,
-      "lat": 40.9254,
-      "lng": -74.2765,
-      "url": "https://www.mybergen.com/bergen-county-nj-holiday-events/"
-    },
-    {
-      "id": "mybergen-2026-12-06-wayne-valley-craft-show",
-      "title": "יריד מלאכה לחגים ב-Wayne Valley",
-      "summary": "יריד מלאכה לחגים עם דוכני יוצרים מקומיים, כניסה $3 - רעיונות למתנות בזול.",
-      "category": "מבצעים",
-      "when": "ראשון 10:00-17:00",
-      "date": "2026-12-06",
-      "where": "Wayne Valley, 551 Valley Rd., Wayne · 20 דק׳ נסיעה",
-      "price": "$3",
-      "priceValue": 3,
-      "lat": 40.94,
-      "lng": -74.25,
-      "url": "https://www.mybergen.com/bergen-county-nj-holiday-events/"
-    },
-    {
-      "id": "mommypoppins-2026-12-06-bright-lights-big-menorah",
-      "title": "Bright Lights Big Menorah",
-      "summary": "הדלקת נרות חנוכה ציבורית בסאטון פלייס שבמנהטן, אווירה קהילתית וחינם.",
-      "category": "קהילה",
-      "when": "ראשון",
-      "date": "2026-12-06",
-      "where": "Sutton Place, Manhattan · אוטובוס/רכבת",
-      "price": "חינם",
-      "priceValue": 0,
-      "lat": 40.758,
-      "lng": -73.96,
-      "url": "https://mommypoppins.com/new-york-city-kids/fairs-festivals/30-free-holiday-events-for-families-and-kids-in-nyc"
-    },
-    {
-      "id": "nycforfree-2026-12-06-holiday-nostalgia-rides",
-      "title": "Holiday Nostalgia Rides - רכבות תחתית וינטאג׳",
-      "summary": "נסיעה ברכבות תחתית ישנות של מוזיאון התחבורה, בתשלום רגיל של כרטיס נסיעה בלבד.",
-      "category": "תרבות",
-      "when": "ראשון 10:00-17:00",
-      "date": "2026-12-06",
-      "where": "2nd Ave–Houston St, Manhattan · רכבת",
-      "price": "$3",
-      "priceValue": 3,
-      "lat": 40.7236,
-      "lng": -73.9897,
-      "url": "https://www.nycforfree.co/"
-    },
-    {
-      "id": "meetup-2026-12-06-gw-bridge-sunday-run",
-      "title": "ריצת יום ראשון על גשר ג׳ורג׳ וושינגטון",
-      "summary": "ריצה חברתית שבועית של Palisades Running Club - דרך קלה להכיר אנשים ולהתחיל את הבוקר בתנועה.",
-      "category": "ספורט",
-      "when": "ראשון 08:00",
-      "date": "2026-12-06",
-      "where": "Allison Park, Englewood Cliffs · 15 דק׳ נסיעה",
-      "price": "חינם",
-      "priceValue": 0,
-      "lat": 40.8847,
-      "lng": -73.9526,
-      "url": "https://www.meetup.com/find/us--nj--glen-rock/outdoor-activities"
-    },
-    {
-      "id": "mommypoppins-2026-12-06-carl-schurz-tree-lighting",
-      "title": "הדלקת עץ בקרל שורץ פארק",
-      "summary": "מקהלה, תזמורת כלי נשיפה ושוקו חם בחינם באפר איסט סייד.",
-      "category": "תרבות",
-      "when": "ראשון 17:00-18:00",
-      "date": "2026-12-06",
-      "where": "Carl Schurz Park, מנהטן · אוטובוס/רכבת",
-      "price": "חינם",
-      "priceValue": 0,
-      "lat": 40.7752,
-      "lng": -73.9439,
-      "url": "https://mommypoppins.com/new-york-city-kids/fairs-festivals/30-free-holiday-events-for-families-and-kids-in-nyc"
-    },
     {
       "id": "mybergen-2026-12-07-fairlawn-menorah-lighting",
       "title": "הדלקת נרות חנוכה בקהילה ב-Fair Lawn",
@@ -154,6 +28,20 @@
       "lat": 40.7308,
       "lng": -73.9973,
       "url": "https://www.nycforfree.co/"
+    },
+    {
+      "id": "mommypoppins-2026-12-08-grand-army-plaza-menorah",
+      "title": "הדלקת החנוכייה הענקית בגרנד ארמי פלאזה",
+      "summary": "החנוכייה הגדולה בעולם בפינת Fifth Ave ו-59th, הדלקה בכל ערב עד יום ה׳ - מפגש יהודי קל ובחינם.",
+      "category": "קהילה",
+      "when": "עד יום ו׳, שעות משתנות",
+      "date": "2026-12-08",
+      "where": "Grand Army Plaza, Manhattan · אוטובוס/רכבת מ-Port Authority",
+      "price": "חינם",
+      "priceValue": 0,
+      "lat": 40.7644,
+      "lng": -73.9731,
+      "url": "https://mommypoppins.com/new-york-city-kids/fairs-festivals/30-free-holiday-events-for-families-and-kids-in-nyc"
     },
     {
       "id": "mommypoppins-2026-12-09-hudson-yards-menorah",
@@ -324,6 +212,20 @@
       "url": "https://mommypoppins.com/new-york-city-kids/fairs-festivals/30-free-holiday-events-for-families-and-kids-in-nyc"
     },
     {
+      "id": "mommypoppins-2026-12-17-broadway-under-the-stars",
+      "title": "Broadway Under the Stars",
+      "summary": "הופעות ברודווי חינם בחוץ ב-Columbus Circle - אחר הצהריים של שירה ותחושת חג.",
+      "category": "תרבות",
+      "when": "חמישי 17:00",
+      "date": "2026-12-17",
+      "where": "The Shops at Columbus Circle, Manhattan · אוטובוס מ-Port Authority",
+      "price": "חינם",
+      "priceValue": 0,
+      "lat": 40.7685,
+      "lng": -73.9819,
+      "url": "https://mommypoppins.com/new-york-city-kids/fairs-festivals/30-free-holiday-events-for-families-and-kids-in-nyc"
+    },
+    {
       "id": "timeout-2026-12-18-brooklyn-tabernacle-christmas",
       "title": "Christmas with the Brooklyn Tabernacle",
       "summary": "קונצרט חג גוספל חינם בברוקלין, שלוש הופעות בסוף השבוע.",
@@ -429,13 +331,40 @@
     {
       "id": "ikea-2026-12-21-billy-bookcase",
       "title": "IKEA: ספריית BILLY לבנה ב-$65 במקום $79",
-      "summary": "מבצע על ארון ספרים בסיסי לדירה, תקף באתר ובחנות.",
+      "summary": "ספריית BILLY לבנה ב-$65 במקום $79 עבור חברי IKEA Family (חינם להצטרפות), עד 10.1.27.",
       "category": "מבצעים",
-      "when": "עד 10.1.27",
+      "when": "עד 10 בינואר",
       "where": "IKEA, Elizabeth NJ / אונליין",
-      "price": "-18%",
+      "price": "$65",
       "priceValue": 65,
       "url": "https://www.ikea.com/us/en/offers/"
+    },
+    {
+      "id": "ikea-2026-12-21-desks",
+      "title": "IKEA: שולחנות כתיבה נבחרים -20%",
+      "summary": "שולחנות עבודה נבחרים בהנחה לחברי IKEA Family (הצטרפות חינם) - שימושי לדירה.",
+      "category": "מבצעים",
+      "when": "עד 21 בדצמבר",
+      "price": "-20%",
+      "url": "https://www.ikea.com/us/en/offers/last-chance"
+    },
+    {
+      "id": "ikea-2026-12-21-floor-lamps",
+      "title": "IKEA: מנורות רצפה נבחרות -20%",
+      "summary": "מנורות עמידה נבחרות בהנחה לחברי IKEA Family עד 21 בדצמבר.",
+      "category": "מבצעים",
+      "when": "עד 21 בדצמבר",
+      "price": "-20%",
+      "url": "https://www.ikea.com/us/en/offers/last-chance"
+    },
+    {
+      "id": "ikea-2026-12-21-dressers",
+      "title": "IKEA: שידות ומגירות נבחרות -20%",
+      "summary": "שידות ומגירות אחסון בהנחה לחברי IKEA Family עד 21 בדצמבר.",
+      "category": "מבצעים",
+      "when": "עד 21 בדצמבר",
+      "price": "-20%",
+      "url": "https://www.ikea.com/us/en/offers/last-chance"
     }
   ]
 }

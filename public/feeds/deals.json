@@ -1,20 +1,6 @@
 {
-  "updatedAt": "2026-12-07T11:15:03.770Z",
+  "updatedAt": "2026-12-08T11:14:58.591Z",
   "items": [
-    {
-      "id": "mybergen-2026-12-07-fairlawn-menorah-lighting",
-      "title": "הדלקת נרות חנוכה בקהילה ב-Fair Lawn",
-      "summary": "הדלקת חנוכייה וחגיגה קהילתית בחינם, כמה דקות מהבית - דרך קלה להכיר את הקהילה היהודית באזור.",
-      "category": "קהילה",
-      "when": "שני 19:00-20:00",
-      "date": "2026-12-07",
-      "where": "Fair Lawn Borough Hall · 5 דק׳ נסיעה",
-      "price": "חינם",
-      "priceValue": 0,
-      "lat": 40.9358,
-      "lng": -74.119,
-      "url": "https://www.mybergen.com/bergen-county-nj-holiday-events/"
-    },
     {
       "id": "mommypoppins-2026-12-08-washington-square-tree-lighting",
       "title": "הדלקת עץ ושירה בוושינגטון סקוור",
@@ -42,6 +28,20 @@
       "lat": 40.7644,
       "lng": -73.9731,
       "url": "https://mommypoppins.com/new-york-city-kids/fairs-festivals/30-free-holiday-events-for-families-and-kids-in-nyc"
+    },
+    {
+      "id": "chabadilfl-2026-12-08-fairlawn-chanukah-parade",
+      "title": "מצעד חנוכה בפייר לון (Light Up Fair Lawn)",
+      "summary": "מצעד מכוניות וחגיגת חנוכה עם המרכז הישראלי של חב״ד, ממש בעיר - הזדמנות להכיר ישראלים בסביבה.",
+      "category": "קהילה",
+      "when": "שלישי 17:30",
+      "date": "2026-12-08",
+      "where": "Memorial Park, Fair Lawn · 5 דק׳ נסיעה",
+      "price": "חינם",
+      "priceValue": 0,
+      "lat": 40.9395,
+      "lng": -74.117,
+      "url": "https://chabadilfl.com/parade"
     },
     {
       "id": "mommypoppins-2026-12-09-hudson-yards-menorah",

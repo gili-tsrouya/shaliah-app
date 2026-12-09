@@ -1,48 +1,6 @@
 {
-  "updatedAt": "2026-12-08T11:14:58.591Z",
+  "updatedAt": "2026-12-09T11:15:16.819Z",
   "items": [
-    {
-      "id": "mommypoppins-2026-12-08-washington-square-tree-lighting",
-      "title": "הדלקת עץ ושירה בוושינגטון סקוור",
-      "summary": "הדלקת העץ בפארק וושינגטון סקוור עם שירת קרולים משותפת, ערב חינם בגריניץ׳ וילג׳.",
-      "category": "יציאות",
-      "when": "שלישי 18:00",
-      "date": "2026-12-08",
-      "where": "Washington Square Park, מנהטן · אוטובוס/רכבת",
-      "price": "חינם",
-      "priceValue": 0,
-      "lat": 40.7308,
-      "lng": -73.9973,
-      "url": "https://www.nycforfree.co/"
-    },
-    {
-      "id": "mommypoppins-2026-12-08-grand-army-plaza-menorah",
-      "title": "הדלקת החנוכייה הענקית בגרנד ארמי פלאזה",
-      "summary": "החנוכייה הגדולה בעולם בפינת Fifth Ave ו-59th, הדלקה בכל ערב עד יום ה׳ - מפגש יהודי קל ובחינם.",
-      "category": "קהילה",
-      "when": "עד יום ו׳, שעות משתנות",
-      "date": "2026-12-08",
-      "where": "Grand Army Plaza, Manhattan · אוטובוס/רכבת מ-Port Authority",
-      "price": "חינם",
-      "priceValue": 0,
-      "lat": 40.7644,
-      "lng": -73.9731,
-      "url": "https://mommypoppins.com/new-york-city-kids/fairs-festivals/30-free-holiday-events-for-families-and-kids-in-nyc"
-    },
-    {
-      "id": "chabadilfl-2026-12-08-fairlawn-chanukah-parade",
-      "title": "מצעד חנוכה בפייר לון (Light Up Fair Lawn)",
-      "summary": "מצעד מכוניות וחגיגת חנוכה עם המרכז הישראלי של חב״ד, ממש בעיר - הזדמנות להכיר ישראלים בסביבה.",
-      "category": "קהילה",
-      "when": "שלישי 17:30",
-      "date": "2026-12-08",
-      "where": "Memorial Park, Fair Lawn · 5 דק׳ נסיעה",
-      "price": "חינם",
-      "priceValue": 0,
-      "lat": 40.9395,
-      "lng": -74.117,
-      "url": "https://chabadilfl.com/parade"
-    },
     {
       "id": "mommypoppins-2026-12-09-hudson-yards-menorah",
       "title": "הדלקת חנוכייה ב-Hudson Yards",
@@ -112,6 +70,20 @@
       "lat": 40.6494,
       "lng": -73.9506,
       "url": "https://www.timeout.com/newyork/things-to-do/things-to-do-in-nyc-this-weekend"
+    },
+    {
+      "id": "thejewishmuseum-2026-12-12-free-saturday",
+      "title": "שבת חינם במוזיאון היהודי",
+      "summary": "כל שבת הכניסה למוזיאון היהודי בניו יורק חינם, 11:00–18:00.",
+      "category": "תרבות",
+      "when": "שבת 11:00–18:00",
+      "date": "2026-12-12",
+      "where": "The Jewish Museum, Fifth Ave, מנהטן · אוטובוס/רכבת",
+      "price": "חינם",
+      "priceValue": 0,
+      "lat": 40.7855,
+      "lng": -73.9575,
+      "url": "https://www.thejewishmuseum.org/visit"
     },
     {
       "id": "mommypoppins-2026-12-13-unsilent-night",
@@ -184,6 +156,20 @@
       "url": "https://www.mybergen.com/bergen-county-nj-holiday-events/"
     },
     {
+      "id": "timeout-2026-12-16-carols-cocoa",
+      "title": "Carols & Cocoa ב-Manhattan West",
+      "summary": "שירת קרולים וקקאו חינם בצהריים בלב מנהטן.",
+      "category": "יציאות",
+      "when": "רביעי 11:30–14:00",
+      "date": "2026-12-16",
+      "where": "385 9th Ave, מנהטן · אוטובוס/רכבת",
+      "price": "חינם",
+      "priceValue": 0,
+      "lat": 40.7529,
+      "lng": -73.9985,
+      "url": "https://www.timeout.com/newyork/things-to-do/things-to-do-in-nyc-this-weekend"
+    },
+    {
       "id": "thejewishmuseum-2026-12-17-free-third-thursday",
       "title": "The Jewish Museum – חמישי שלישי חינם",
       "summary": "כניסה חינם למוזיאון היהודי בחמישי השלישי בחודש, 17:00–20:00, אחרי העבודה.",
@@ -226,6 +212,20 @@
       "url": "https://mommypoppins.com/new-york-city-kids/fairs-festivals/30-free-holiday-events-for-families-and-kids-in-nyc"
     },
     {
+      "id": "timeout-2026-12-17-momath-free-play",
+      "title": "MoMath Free Play",
+      "summary": "כניסה חופשית למוזיאון המתמטיקה, חוויה אינטראקטיבית וקלילה אחרי העבודה.",
+      "category": "תרבות",
+      "when": "חמישי 15:00–19:00",
+      "date": "2026-12-17",
+      "where": "MoMath, 635 Sixth Ave, מנהטן · אוטובוס/רכבת",
+      "price": "חינם",
+      "priceValue": 0,
+      "lat": 40.7437,
+      "lng": -73.9917,
+      "url": "https://www.timeout.com/newyork/things-to-do/things-to-do-in-nyc-this-weekend"
+    },
+    {
       "id": "timeout-2026-12-18-brooklyn-tabernacle-christmas",
       "title": "Christmas with the Brooklyn Tabernacle",
       "summary": "קונצרט חג גוספל חינם בברוקלין, שלוש הופעות בסוף השבוע.",
@@ -247,7 +247,7 @@
       "when": "ראשון 14:00",
       "date": "2026-12-20",
       "where": "Puffin Cultural Forum, 20 Puffin Way, Teaneck · 12 דק׳ נסיעה",
-      "price": "0",
+      "price": "$10 תרומה מומלצת",
       "priceValue": 10,
       "lat": 40.8886,
       "lng": -74.0116,
@@ -278,6 +278,20 @@
       "lat": 40.654,
       "lng": -74.184,
       "url": "https://www.ikea.com/us/en/offers/"
+    },
+    {
+      "id": "timeout-2026-12-21-winter-ramble",
+      "title": "Winter Ramble בלינקולן סקוור",
+      "summary": "תהלוכת חורף חינם עם אורות ומוזיקה ליד לינקולן סנטר.",
+      "category": "יציאות",
+      "when": "שני 17:00–20:00",
+      "date": "2026-12-21",
+      "where": "Lincoln Square, מנהטן · אוטובוס/רכבת",
+      "price": "חינם",
+      "priceValue": 0,
+      "lat": 40.7736,
+      "lng": -73.9826,
+      "url": "https://www.timeout.com/newyork/things-to-do/things-to-do-in-nyc-this-weekend"
     },
     {
       "id": "timeout-2026-12-ongoing-bryant-park-winter-village",
@@ -316,19 +330,6 @@
       "url": "https://www.timeout.com/newyork/things-to-do/things-to-do-in-new-york-this-week"
     },
     {
-      "id": "timeout-2026-12-05-bpl-unbound",
-      "title": "Unbound של Christopher Myers בספרייה של ברוקלין",
-      "summary": "תערוכה חינמית בספרייה המרכזית של ברוקלין, מוצגת עד 27 בדצמבר.",
-      "category": "תרבות",
-      "when": "עד 27.12",
-      "where": "Brooklyn Public Library, Central Library · רכבת/אוטובוס מ-NJ",
-      "price": "חינם",
-      "priceValue": 0,
-      "lat": 40.6724,
-      "lng": -73.968,
-      "url": "https://www.timeout.com/newyork/things-to-do/things-to-do-in-new-york-this-week"
-    },
-    {
       "id": "ikea-2026-12-21-billy-bookcase",
       "title": "IKEA: ספריית BILLY לבנה ב-$65 במקום $79",
       "summary": "ספריית BILLY לבנה ב-$65 במקום $79 עבור חברי IKEA Family (חינם להצטרפות), עד 10.1.27.",
@@ -338,33 +339,6 @@
       "price": "$65",
       "priceValue": 65,
       "url": "https://www.ikea.com/us/en/offers/"
-    },
-    {
-      "id": "ikea-2026-12-21-desks",
-      "title": "IKEA: שולחנות כתיבה נבחרים -20%",
-      "summary": "שולחנות עבודה נבחרים בהנחה לחברי IKEA Family (הצטרפות חינם) - שימושי לדירה.",
-      "category": "מבצעים",
-      "when": "עד 21 בדצמבר",
-      "price": "-20%",
-      "url": "https://www.ikea.com/us/en/offers/last-chance"
-    },
-    {
-      "id": "ikea-2026-12-21-floor-lamps",
-      "title": "IKEA: מנורות רצפה נבחרות -20%",
-      "summary": "מנורות עמידה נבחרות בהנחה לחברי IKEA Family עד 21 בדצמבר.",
-      "category": "מבצעים",
-      "when": "עד 21 בדצמבר",
-      "price": "-20%",
-      "url": "https://www.ikea.com/us/en/offers/last-chance"
-    },
-    {
-      "id": "ikea-2026-12-21-dressers",
-      "title": "IKEA: שידות ומגירות נבחרות -20%",
-      "summary": "שידות ומגירות אחסון בהנחה לחברי IKEA Family עד 21 בדצמבר.",
-      "category": "מבצעים",
-      "when": "עד 21 בדצמבר",
-      "price": "-20%",
-      "url": "https://www.ikea.com/us/en/offers/last-chance"
     }
   ]
 }

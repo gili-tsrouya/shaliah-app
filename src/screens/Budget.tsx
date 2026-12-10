@@ -6,13 +6,14 @@ import { TRIP_CATEGORY, TRIP_KINDS, activeTrips, netOf, tripByKind, tripDates, t
 import { Bar, Fab, SelfTabs, Sheet, money } from '../components/ui'
 import { WalletInbox, WalletSetup } from '../components/WalletCharges'
 import { Icon } from '../components/Icon'
-import type { Category, Trip } from '../lib/types'
+import type { Category, Expense, Trip } from '../lib/types'
 
 export function Budget() {
   const { settings, setSettings, categories, setCategories, expenses, setExpenses, owed, setOwed, profile, trips } = useStore()
   const [adding, setAdding] = useState(false)
   const [editing, setEditing] = useState<Category | 'total' | null>(null)
   const [tripOpen, setTripOpen] = useState<Trip | null>(null)
+  const [editingExp, setEditingExp] = useState<Expense | null>(null)
   // 0 = this month, 1 = last month, …: every expense is kept, so any past month can be looked at
   const [back, setBack] = useState(0)
   const [showAll, setShowAll] = useState(false)
@@ -125,10 +126,11 @@ export function Budget() {
         {recent.length === 0 && <p className="empty">{isNow ? 'עוד לא הוספת הוצאות החודש' : 'אין הוצאות בחודש הזה'}</p>}
         {recent.map((e) => (
           <div key={e.id} className="card" style={{ flexDirection: 'row', alignItems: 'center', padding: '8px 14px' }}>
-            <span className="col" style={{ gap: 0, flex: 1 }}>
+            <button className="col" aria-label={`עריכת ${e.note || labelOf(e)}`} onClick={() => setEditingExp(e)}
+              style={{ all: 'unset', cursor: 'pointer', display: 'flex', flexDirection: 'column', gap: 0, flex: 1 }}>
               <span>{e.note || labelOf(e)}</span>
               <span className="muted small">{formatDay(e.date)} · {e.refund ? 'החזר' : labelOf(e)}</span>
-            </span>
+            </button>
             <span className="bold ltr" style={{ color: e.refund ? 'var(--ok)' : undefined }}>{e.refund ? '+' : '-'}{money(e.amount)}</span>
             <button className="icon-btn" style={{ border: 'none' }} aria-label="מחק"
               onClick={() => setExpenses((xs) => xs.filter((x) => x.id !== e.id))}><Icon name="trash" size={18} /></button>
@@ -142,7 +144,8 @@ export function Budget() {
       <Fab label="הוצאה" onClick={() => setAdding(true)} />
 
       {adding && <AddSheet today={today} onClose={() => setAdding(false)} />}
-      {tripOpen && <TripSheet trip={tripOpen} onClose={() => setTripOpen(null)} />}
+      {tripOpen && <TripSheet trip={tripOpen} onClose={() => setTripOpen(null)} onEdit={(e) => { setTripOpen(null); setEditingExp(e) }} />}
+      {editingExp && <AddSheet today={today} expense={editingExp} onClose={() => setEditingExp(null)} />}
 
       {editing === 'total' && (
         <Sheet title="מלגה חודשית" onClose={() => setEditing(null)}>
@@ -183,15 +186,17 @@ export function Budget() {
   )
 }
 
-// One sheet for both: a new expense (optionally someone owes part of it) or money that came back
-function AddSheet({ today, onClose }: { today: string; onClose: () => void }) {
+// One sheet for both: a new expense (optionally someone owes part of it) or money that came back.
+// With `expense` it edits one already saved (any month): amount, what, date, category, or moving it into a trip.
+function AddSheet({ today, onClose, expense }: { today: string; onClose: () => void; expense?: Expense }) {
   const { categories, setExpenses, owed, setOwed, trips } = useStore()
-  const active = activeTrips(trips)
+  // an old expense can go into any trip, also one that is over
+  const active = expense ? trips.filter((t) => !t.archived || t.id === expense.tripId) : activeTrips(trips)
   // on a trip's days, a new expense goes to the trip unless she switches it
-  const [dest, setDest] = useState(() => tripOn(trips, today)?.id ?? '')
-  const [kind, setKind] = useState('food')
-  const [refund, setRefund] = useState(false)
-  const [amount, setAmount] = useState('')
+  const [dest, setDest] = useState(() => (expense ? expense.tripId ?? '' : tripOn(trips, today)?.id ?? ''))
+  const [kind, setKind] = useState(expense?.tripKind ?? 'food')
+  const [refund, setRefund] = useState(!!expense?.refund)
+  const [amount, setAmount] = useState(expense ? String(expense.amount) : '')
   const [split, setSplit] = useState(false)
   const [share, setShare] = useState<'half' | 'third' | 'custom'>('half')
   const [fromOwed, setFromOwed] = useState<string | null>(null)
@@ -199,7 +204,7 @@ function AddSheet({ today, onClose }: { today: string; onClose: () => void }) {
   const shareValue = share === 'half' ? value / 2 : share === 'third' ? value / 3 : 0
 
   return (
-    <Sheet title={refund ? 'קיבלתי כסף בחזרה' : 'הוצאה חדשה'} onClose={onClose}>
+    <Sheet title={expense ? (refund ? 'עריכת החזר' : 'עריכת הוצאה') : refund ? 'קיבלתי כסף בחזרה' : 'הוצאה חדשה'} onClose={onClose}>
       <form className="col" style={{ gap: 14 }} onSubmit={(ev) => {
         ev.preventDefault()
         const f = new FormData(ev.currentTarget)
@@ -208,6 +213,12 @@ function AddSheet({ today, onClose }: { today: string; onClose: () => void }) {
         const trip = dest ? { tripId: dest, tripKind: kind } : {}
         const note = String(f.get('note') || '')
         const date = String(f.get('date'))
+        if (expense) {
+          setExpenses((xs) => xs.map((x) => (x.id !== expense.id ? x
+            : { ...x, amount: value, categoryId, note, date, refund: refund || undefined, tripId: dest || undefined, tripKind: dest ? kind : undefined })))
+          onClose()
+          return
+        }
         setExpenses((xs) => [...xs, { id: newId(), amount: value, categoryId, note, date, refund: refund || undefined, ...trip }])
         if (refund && fromOwed) setOwed((os) => os.filter((o) => o.id !== fromOwed))
         if (!refund && split) {
@@ -239,16 +250,16 @@ function AddSheet({ today, onClose }: { today: string; onClose: () => void }) {
           </div>
         ) : (
           <label className="field">{refund ? 'לקזז מקטגוריה' : 'קטגוריה'}
-            <select name="cat" defaultValue={fromOwed ? owed.find((o) => o.id === fromOwed)?.categoryId : undefined}
+            <select name="cat" defaultValue={fromOwed ? owed.find((o) => o.id === fromOwed)?.categoryId : expense && !expense.tripId ? expense.categoryId : undefined}
               key={fromOwed ?? 'none'}>{categories.map((c) => <option key={c.id} value={c.id}>{c.name}</option>)}</select>
           </label>
         )}
         <label className="field">{refund ? 'ממי ועל מה?' : 'על מה?'}
-          <input name="note" placeholder={refund ? 'למשל: נועה החזירה על הפיצה' : 'למשל: פיצה עם נועה'} />
+          <input name="note" defaultValue={expense?.note} placeholder={refund ? 'למשל: נועה החזירה על הפיצה' : 'למשל: פיצה עם נועה'} />
         </label>
-        <label className="field">תאריך<input name="date" type="date" defaultValue={today} required /></label>
+        <label className="field">תאריך<input name="date" type="date" defaultValue={expense?.date ?? today} required /></label>
 
-        {!refund && (
+        {!refund && !expense && (
           <div className="card" style={{ background: split ? 'var(--ground)' : undefined, gap: 10 }}>
             <button type="button" role="switch" aria-checked={split} onClick={() => setSplit(!split)}
               style={{ all: 'unset', cursor: 'pointer', display: 'flex', alignItems: 'center', gap: 10 }}>
@@ -277,7 +288,7 @@ function AddSheet({ today, onClose }: { today: string; onClose: () => void }) {
           </div>
         )}
 
-        {refund && owed.length > 0 && (
+        {refund && !expense && owed.length > 0 && (
           <div className="col" style={{ gap: 6 }}>
             <span className="small bold muted">מתוך "חייבים לי" (לא חובה)</span>
             {owed.map((o) => (
@@ -299,7 +310,10 @@ function AddSheet({ today, onClose }: { today: string; onClose: () => void }) {
           style={{ all: 'unset', cursor: 'pointer', alignSelf: 'center', minHeight: 36, display: 'flex', alignItems: 'center', gap: 6, fontSize: 14, color: 'var(--ok)' }}>
           <Icon name="undo" size={16} /> {refund ? 'זו בעצם הוצאה' : 'זה כסף שקיבלתי בחזרה? (החזר)'}
         </button>
-        <button className="btn block" type="submit" style={{ minHeight: 52, background: refund ? 'var(--ok)' : undefined }}>{refund ? 'שמור החזר' : 'שמור הוצאה'}</button>
+        <button className="btn block" type="submit" style={{ minHeight: 52, background: refund ? 'var(--ok)' : undefined }}>{expense ? 'שמירת השינויים' : refund ? 'שמור החזר' : 'שמור הוצאה'}</button>
+        {expense && (
+          <button type="button" className="btn danger block" onClick={() => { setExpenses((xs) => xs.filter((x) => x.id !== expense.id)); onClose() }}>מחיקת ההוצאה</button>
+        )}
       </form>
     </Sheet>
   )
@@ -336,7 +350,7 @@ function TripsSection({ onOpen }: { onOpen: (t: Trip) => void }) {
   )
 }
 
-function TripSheet({ trip, onClose }: { trip: Trip; onClose: () => void }) {
+function TripSheet({ trip, onClose, onEdit }: { trip: Trip; onClose: () => void; onEdit: (e: Expense) => void }) {
   const { trips, setTrips, expenses, setExpenses } = useStore()
   const [edit, setEdit] = useState(!trip.id)
   const current = trips.find((t) => t.id === trip.id) ?? trip
@@ -386,13 +400,14 @@ function TripSheet({ trip, onClose }: { trip: Trip; onClose: () => void }) {
         )}
         <div className="col" style={{ gap: 6 }}>
           <span className="section-label">הוצאות</span>
-          {rows.length === 0 && <span className="muted small">עוד אין. מוסיפים מ"+ הוצאה" ובוחרים את הטיול.</span>}
+          {rows.length === 0 && <span className="muted small">עוד אין. מוסיפים מ"+ הוצאה", או לוחצים על הוצאה קיימת ברשימת התנועות ומעבירים אותה לטיול.</span>}
           {rows.map((e) => (
             <div key={e.id} className="card" style={{ flexDirection: 'row', alignItems: 'center', padding: '8px 14px' }}>
-              <span className="col" style={{ gap: 0, flex: 1 }}>
+              <button aria-label={`עריכת ${e.note || tripKindLabel(e.tripKind)}`} onClick={() => onEdit(e)}
+                style={{ all: 'unset', cursor: 'pointer', display: 'flex', flexDirection: 'column', gap: 0, flex: 1 }}>
                 <span>{e.note || tripKindLabel(e.tripKind)}</span>
                 <span className="muted small">{formatDay(e.date)} · {e.refund ? 'החזר' : tripKindLabel(e.tripKind)}</span>
-              </span>
+              </button>
               <span className="bold ltr" style={{ color: e.refund ? 'var(--ok)' : undefined }}>{e.refund ? '+' : '-'}{money(e.amount)}</span>
               <button className="icon-btn" style={{ border: 'none' }} aria-label="מחק" onClick={() => setExpenses((xs) => xs.filter((x) => x.id !== e.id))}><Icon name="trash" size={18} /></button>
             </div>

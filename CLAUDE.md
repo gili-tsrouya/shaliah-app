@@ -36,6 +36,8 @@ Tabs: היום (#/home), יומן (#/calendar), משימות (#/tasks), גילו
   name, optional budget and dates, `archived`): an expense with `tripId` (+ `tripKind`, categoryId `trip`) belongs to the trip
   and ALSO counts in the monthly totals (her card is debit; shown there as one "✈ טיולים" line, labelled ✈ <trip> in the list). On a trip's dates "+ הוצאה" and Apple Pay
   charges default to the trip; owed money keeps `tripId` so the refund goes back to the trip.
+  Any saved expense (any month, monthly list or trip panel) opens in the same sheet for editing: amount, what, date, category,
+  or moving it into / out of a trip (also a finished one); the sheet can delete it too.
 - Stay in touch: photo, ring color by on-time score, last-8 history dots, priority sort, optional phone with WhatsApp (wa.me) and FaceTime video/audio links.
   Morning "who to call" notification (`src/lib/push.ts`, `public/push-sw.js`). Signed in (the normal way): the app registers its
   push subscription, time and time zone with `set_push_reminder`; pg_cron checks every 5 minutes and the `push-reminder`

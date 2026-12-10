@@ -5,13 +5,17 @@ import { daysBetween, daysLeftInMonth, monthKey, todayISO } from './dates'
 
 // savingGoal is set aside first, so the daily pace only spreads what is left after it
 export function budgetSummary(expenses: Expense[], monthlyBudget: number, today = todayISO(), savingGoal = 0) {
-  const month = monthKey(today)
-  const thisMonth = expenses.filter((e) => monthKey(e.date) === month)
+  return monthSummary(expenses, monthlyBudget, monthKey(today), today, savingGoal)
+}
+
+// Any month, past or current. Trip expenses have their own budget and are left out.
+export function monthSummary(expenses: Expense[], monthlyBudget: number, month: string, today = todayISO(), savingGoal = 0) {
+  const thisMonth = expenses.filter((e) => !e.tripId && monthKey(e.date) === month)
   const gross = thisMonth.filter((e) => !e.refund).reduce((s, e) => s + e.amount, 0)
   const refunds = thisMonth.filter((e) => e.refund).reduce((s, e) => s + e.amount, 0)
   const spent = gross - refunds
   const remaining = monthlyBudget - spent
-  const daysLeft = daysLeftInMonth(today)
+  const daysLeft = monthKey(today) === month ? daysLeftInMonth(today) : 1
   return { thisMonth, gross, refunds, spent, remaining, daysLeft, perDay: Math.max(0, remaining - savingGoal) / daysLeft }
 }
 

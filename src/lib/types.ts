@@ -88,6 +88,19 @@ export interface Expense {
   note: string
   date: string
   refund?: boolean // money that came back; reduces net spending
+  // A trip expense belongs to that trip and is kept out of the monthly budget; categoryId is then 'trip'
+  tripId?: string
+  tripKind?: string // see TRIP_KINDS in src/lib/trips.ts
+}
+
+// A trip with its own budget (src/lib/trips.ts)
+export interface Trip {
+  id: string
+  name: string
+  budget?: number
+  from?: string
+  to?: string
+  archived?: boolean
 }
 
 // Shopping list (src/lib/shopping.ts)
@@ -109,6 +122,8 @@ export interface Owed {
   amount: number
   categoryId: string
   date: string
+  tripId?: string // when it was paid on a trip, the money back goes to that trip
+  tripKind?: string
 }
 
 // g = talked on time, y = a bit late, r = very late

@@ -31,6 +31,11 @@ Tabs: היום (#/home), יומן (#/calendar), משימות (#/tasks), גילו
 - Home: weather (Open-Meteo, location from agent settings) + what-to-wear icon, budget card, who to call, today/tomorrow events, agent picks, task counts.
 - Cheap finds: agent settings panel (distance, max price, topics, free text; saved to `public/agent-settings.json` through the GitHub API with a token the user pastes once), list/map toggle (Leaflet + OpenStreetMap, pins need `lat`/`lng`).
 - Budget: one "+ הוצאה" sheet with optional "someone owes me" split and a refund mode; "חייבים לי" list; refunds reduce net spending.
+  Past months: arrows on the summary card (`monthSummary` in `src/lib/derive.ts`); every expense is kept, so any month back to
+  the first expense can be viewed (category plans and the stipend shown are today's). Trips (`src/lib/trips.ts`, key `trips`:
+  name, optional budget and dates, `archived`): an expense with `tripId` (+ `tripKind`, categoryId `trip`) belongs to the trip
+  and is left out of every monthly total (budget, Home, look-back, monthly summary). On a trip's dates "+ הוצאה" and Apple Pay
+  charges default to the trip; owed money keeps `tripId` so the refund goes back to the trip.
 - Stay in touch: photo, ring color by on-time score, last-8 history dots, priority sort, optional phone with WhatsApp (wa.me) and FaceTime video/audio links.
   Morning "who to call" notification (`src/lib/push.ts`, `public/push-sw.js`). Signed in (the normal way): the app registers its
   push subscription, time and time zone with `set_push_reminder`; pg_cron checks every 5 minutes and the `push-reminder`

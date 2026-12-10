@@ -1,27 +1,38 @@
 import { useState } from 'react'
 import { useStore, newId } from '../lib/store'
-import { budgetSummary, spentInCategory } from '../lib/derive'
-import { MONTHS, formatDay, fromISO, todayISO } from '../lib/dates'
+import { monthSummary, spentInCategory } from '../lib/derive'
+import { MONTHS, formatDay, fromISO, monthKey, todayISO } from '../lib/dates'
+import { TRIP_CATEGORY, TRIP_KINDS, activeTrips, netOf, tripByKind, tripDates, tripExpenses, tripKindLabel, tripOn } from '../lib/trips'
 import { Bar, Fab, SelfTabs, Sheet, money } from '../components/ui'
 import { WalletInbox, WalletSetup } from '../components/WalletCharges'
 import { Icon } from '../components/Icon'
-import type { Category } from '../lib/types'
+import type { Category, Trip } from '../lib/types'
 
 export function Budget() {
   const { settings, setSettings, categories, setCategories, expenses, setExpenses, owed, setOwed, profile } = useStore()
   const [adding, setAdding] = useState(false)
   const [editing, setEditing] = useState<Category | 'total' | null>(null)
+  const [tripOpen, setTripOpen] = useState<Trip | null>(null)
+  // 0 = this month, 1 = last month, …: every expense is kept, so any past month can be looked at
+  const [back, setBack] = useState(0)
+  const [showAll, setShowAll] = useState(false)
   const today = todayISO()
-  const b = budgetSummary(expenses, settings.monthlyBudget, today, profile.savingGoal)
-  const now = fromISO(today)
+  const shown = new Date(fromISO(today).getFullYear(), fromISO(today).getMonth() - back, 1)
+  const month = monthKey(`${shown.getFullYear()}-${String(shown.getMonth() + 1).padStart(2, '0')}-01`)
+  const firstMonth = expenses.reduce((m, e) => (!e.tripId && e.date < m ? e.date : m), today).slice(0, 7)
+  const b = monthSummary(expenses, settings.monthlyBudget, month, today, profile.savingGoal)
+  const isNow = back === 0
   const planned = categories.reduce((s, c) => s + c.plan, 0)
   const catName = (id: string) => categories.find((c) => c.id === id)?.name ?? 'אחר'
-  const recent = [...b.thisMonth].sort((a, z) => z.date.localeCompare(a.date)).slice(0, 8)
+  const sorted = [...b.thisMonth].sort((a, z) => z.date.localeCompare(a.date))
+  const recent = showAll ? sorted : sorted.slice(0, 8)
+  const goMonth = (n: number) => { setBack(n); setShowAll(false) }
 
   const receive = (id: string) => {
     const o = owed.find((x) => x.id === id)
     if (!o) return
-    setExpenses((xs) => [...xs, { id: newId(), amount: o.amount, categoryId: o.categoryId, note: `${o.who} החזיר/ה — ${o.what}`, date: today, refund: true }])
+    setExpenses((xs) => [...xs, { id: newId(), amount: o.amount, categoryId: o.categoryId, note: `${o.who} החזיר/ה — ${o.what}`, date: today, refund: true,
+      ...(o.tripId ? { tripId: o.tripId, tripKind: o.tripKind } : {}) }])
     setOwed((os) => os.filter((x) => x.id !== id))
   }
 
@@ -34,18 +45,26 @@ export function Budget() {
 
       <section className="card" style={{ gap: 10, padding: 16 }}>
         <div className="between">
-          <span className="bold">{MONTHS[now.getMonth()]} {now.getFullYear()}</span>
-          <button className="chip" onClick={() => setEditing('total')}>מלגה: {money(settings.monthlyBudget)} <Icon name="edit" size={14} /></button>
+          <span className="row" style={{ gap: 2 }}>
+            <button className="icon-btn" style={{ border: 0, background: 'transparent', width: 32, height: 32 }} aria-label="החודש הקודם"
+              disabled={month <= firstMonth} onClick={() => goMonth(back + 1)}><Icon name="chevronR" size={18} /></button>
+            <span className="bold">{MONTHS[shown.getMonth()]} {shown.getFullYear()}</span>
+            {!isNow && <button className="icon-btn" style={{ border: 0, background: 'transparent', width: 32, height: 32 }} aria-label="החודש הבא"
+              onClick={() => goMonth(back - 1)}><Icon name="chevronL" size={18} /></button>}
+          </span>
+          {isNow
+            ? <button className="chip" onClick={() => setEditing('total')}>מלגה: {money(settings.monthlyBudget)} <Icon name="edit" size={14} /></button>
+            : <button className="text-btn small" onClick={() => goMonth(0)}>לחודש הנוכחי</button>}
         </div>
         <div className="row" style={{ alignItems: 'baseline' }}>
           <span className="big-num ltr" style={{ fontSize: 34 }}>{money(b.spent)}</span>
-          <span className="muted">הוצאת עד עכשיו</span>
+          <span className="muted">{isNow ? 'הוצאת עד עכשיו' : 'הוצאת בחודש הזה'}</span>
         </div>
         {b.refunds > 0 && <span className="small" style={{ color: 'var(--ok)' }}>כולל {money(b.refunds)} שקיבלת בחזרה</span>}
         <Bar pct={(b.spent / settings.monthlyBudget) * 100} color={b.spent > settings.monthlyBudget ? 'var(--danger)' : 'var(--ink)'} />
         <div className="between small muted">
-          <span>נשאר: <b style={{ color: b.remaining < 0 ? 'var(--danger)' : 'var(--ok)' }}>{money(b.remaining)}</b></span>
-          <span>קצב יומי מומלץ{profile.savingGoal ? ' (אחרי חיסכון)' : ''}: <b style={{ color: 'var(--ink)' }}>{money(b.perDay)}</b></span>
+          <span>{isNow ? 'נשאר' : b.remaining < 0 ? 'חרגת ב' : 'נשאר בסוף החודש'}: <b style={{ color: b.remaining < 0 ? 'var(--danger)' : 'var(--ok)' }}>{money(Math.abs(b.remaining))}</b></span>
+          {isNow && <span>קצב יומי מומלץ{profile.savingGoal ? ' (אחרי חיסכון)' : ''}: <b style={{ color: 'var(--ink)' }}>{money(b.perDay)}</b></span>}
         </div>
       </section>
 
@@ -67,13 +86,15 @@ export function Budget() {
             )
           })}
         </div>
-        <button className="btn light" onClick={() => setEditing({ id: '', name: '', plan: 0 })}>+ קטגוריה חדשה</button>
-        <span className="muted small">
+        {isNow && <button className="btn light" onClick={() => setEditing({ id: '', name: '', plan: 0 })}>+ קטגוריה חדשה</button>}
+        {isNow && <span className="muted small">
           {planned === settings.monthlyBudget ? 'כל המלגה מחולקת לקטגוריות'
             : planned < settings.monthlyBudget ? `לא מתוכנן עדיין: ${money(settings.monthlyBudget - planned)}`
             : `תכננת ${money(planned - settings.monthlyBudget)} יותר מהמלגה`}
-        </span>
+        </span>}
       </section>
+
+      <TripsSection onOpen={setTripOpen} />
 
       <section className="col" style={{ gap: 8 }}>
         <h2>חייבים לי</h2>
@@ -91,8 +112,8 @@ export function Budget() {
       </section>
 
       <section className="col" style={{ gap: 8 }}>
-        <h2>תנועות אחרונות</h2>
-        {recent.length === 0 && <p className="empty">עוד לא הוספת הוצאות החודש</p>}
+        <h2>{isNow ? 'תנועות אחרונות' : `כל התנועות ב${MONTHS[shown.getMonth()]}`}</h2>
+        {recent.length === 0 && <p className="empty">{isNow ? 'עוד לא הוספת הוצאות החודש' : 'אין הוצאות בחודש הזה'}</p>}
         {recent.map((e) => (
           <div key={e.id} className="card" style={{ flexDirection: 'row', alignItems: 'center', padding: '8px 14px' }}>
             <span className="col" style={{ gap: 0, flex: 1 }}>
@@ -104,6 +125,7 @@ export function Budget() {
               onClick={() => setExpenses((xs) => xs.filter((x) => x.id !== e.id))}><Icon name="trash" size={18} /></button>
           </div>
         ))}
+        {sorted.length > recent.length && <button className="text-btn" onClick={() => setShowAll(true)}>עוד {sorted.length - recent.length} תנועות</button>}
       </section>
 
       <WalletSetup />
@@ -111,6 +133,7 @@ export function Budget() {
       <Fab label="הוצאה" onClick={() => setAdding(true)} />
 
       {adding && <AddSheet today={today} onClose={() => setAdding(false)} />}
+      {tripOpen && <TripSheet trip={tripOpen} onClose={() => setTripOpen(null)} />}
 
       {editing === 'total' && (
         <Sheet title="מלגה חודשית" onClose={() => setEditing(null)}>
@@ -153,7 +176,11 @@ export function Budget() {
 
 // One sheet for both: a new expense (optionally someone owes part of it) or money that came back
 function AddSheet({ today, onClose }: { today: string; onClose: () => void }) {
-  const { categories, setExpenses, owed, setOwed } = useStore()
+  const { categories, setExpenses, owed, setOwed, trips } = useStore()
+  const active = activeTrips(trips)
+  // on a trip's days, a new expense goes to the trip unless she switches it
+  const [dest, setDest] = useState(() => tripOn(trips, today)?.id ?? '')
+  const [kind, setKind] = useState('food')
   const [refund, setRefund] = useState(false)
   const [amount, setAmount] = useState('')
   const [split, setSplit] = useState(false)
@@ -168,15 +195,17 @@ function AddSheet({ today, onClose }: { today: string; onClose: () => void }) {
         ev.preventDefault()
         const f = new FormData(ev.currentTarget)
         if (!value) return
-        const categoryId = String(f.get('cat'))
+        const categoryId = dest ? TRIP_CATEGORY : String(f.get('cat'))
+        const trip = dest ? { tripId: dest, tripKind: kind } : {}
         const note = String(f.get('note') || '')
         const date = String(f.get('date'))
-        setExpenses((xs) => [...xs, { id: newId(), amount: value, categoryId, note, date, refund: refund || undefined }])
+        setExpenses((xs) => [...xs, { id: newId(), amount: value, categoryId, note, date, refund: refund || undefined, ...trip }])
         if (refund && fromOwed) setOwed((os) => os.filter((o) => o.id !== fromOwed))
         if (!refund && split) {
           const who = String(f.get('who') || '').trim() || 'מישהו'
           const part = share === 'custom' ? Number(f.get('custom')) || 0 : Math.round(shareValue * 100) / 100
-          if (part > 0) setOwed((os) => [...os, { id: newId(), who, what: note || categories.find((c) => c.id === categoryId)?.name || '', amount: part, categoryId, date }])
+          const what = note || (dest ? tripKindLabel(kind) : categories.find((c) => c.id === categoryId)?.name) || ''
+          if (part > 0) setOwed((os) => [...os, { id: newId(), who, what, amount: part, categoryId, date, ...trip }])
         }
         onClose()
       }}>
@@ -185,10 +214,26 @@ function AddSheet({ today, onClose }: { today: string; onClose: () => void }) {
             onChange={(e) => setAmount(e.target.value)}
             style={{ textAlign: 'center', fontSize: 30, fontWeight: 800, color: refund ? 'var(--ok)' : undefined, width: '100%' }} />
         </label>
-        <label className="field">{refund ? 'לקזז מקטגוריה' : 'קטגוריה'}
-          <select name="cat" defaultValue={fromOwed ? owed.find((o) => o.id === fromOwed)?.categoryId : undefined}
-            key={fromOwed ?? 'none'}>{categories.map((c) => <option key={c.id} value={c.id}>{c.name}</option>)}</select>
-        </label>
+        {active.length > 0 && (
+          <div className="segmented" role="radiogroup" aria-label="לאיזה תקציב">
+            <button type="button" role="radio" aria-checked={!dest} className={!dest ? 'on' : ''} onClick={() => setDest('')}>תקציב חודשי</button>
+            {active.map((t) => (
+              <button type="button" role="radio" key={t.id} aria-checked={dest === t.id} className={dest === t.id ? 'on' : ''} onClick={() => setDest(t.id)}>✈ {t.name}</button>
+            ))}
+          </div>
+        )}
+        {dest ? (
+          <div className="chips" style={{ gap: 6 }} role="radiogroup" aria-label="על מה בטיול">
+            {TRIP_KINDS.map((k) => (
+              <button type="button" key={k.id} role="radio" aria-checked={kind === k.id} className={`chip small ${kind === k.id ? 'on' : ''}`} onClick={() => setKind(k.id)}>{k.label}</button>
+            ))}
+          </div>
+        ) : (
+          <label className="field">{refund ? 'לקזז מקטגוריה' : 'קטגוריה'}
+            <select name="cat" defaultValue={fromOwed ? owed.find((o) => o.id === fromOwed)?.categoryId : undefined}
+              key={fromOwed ?? 'none'}>{categories.map((c) => <option key={c.id} value={c.id}>{c.name}</option>)}</select>
+          </label>
+        )}
         <label className="field">{refund ? 'ממי ועל מה?' : 'על מה?'}
           <input name="note" placeholder={refund ? 'למשל: נועה החזירה על הפיצה' : 'למשל: פיצה עם נועה'} />
         </label>
@@ -228,7 +273,11 @@ function AddSheet({ today, onClose }: { today: string; onClose: () => void }) {
             <span className="small bold muted">מתוך "חייבים לי" (לא חובה)</span>
             {owed.map((o) => (
               <button type="button" key={o.id} aria-pressed={fromOwed === o.id}
-                onClick={() => { const on = fromOwed !== o.id; setFromOwed(on ? o.id : null); if (on) setAmount(String(o.amount)) }}
+                onClick={() => {
+                  const on = fromOwed !== o.id
+                  setFromOwed(on ? o.id : null)
+                  if (on) { setAmount(String(o.amount)); setDest(o.tripId && active.some((t) => t.id === o.tripId) ? o.tripId : ''); if (o.tripKind) setKind(o.tripKind) }
+                }}
                 className="card" style={{ flexDirection: 'row', alignItems: 'center', padding: '10px 12px', textAlign: 'start', ...(fromOwed === o.id ? { background: 'var(--personal-bg)', borderColor: 'var(--ok)', color: 'var(--ok)' } : {}) }}>
                 <span style={{ flex: 1 }}>{o.who} · {o.what}</span>
                 <span className="bold ltr">{money(o.amount)}</span>
@@ -243,6 +292,110 @@ function AddSheet({ today, onClose }: { today: string; onClose: () => void }) {
         </button>
         <button className="btn block" type="submit" style={{ minHeight: 52, background: refund ? 'var(--ok)' : undefined }}>{refund ? 'שמור החזר' : 'שמור הוצאה'}</button>
       </form>
+    </Sheet>
+  )
+}
+
+// Trips: each with its own budget, outside the monthly stipend
+function TripsSection({ onOpen }: { onOpen: (t: Trip) => void }) {
+  const { trips, expenses } = useStore()
+  const [showOld, setShowOld] = useState(false)
+  const list = showOld ? trips : activeTrips(trips)
+  const old = trips.length - activeTrips(trips).length
+  return (
+    <section className="col" style={{ gap: 8 }}>
+      <div className="section-head"><h2>טיולים</h2>{old > 0 && <button className="text-btn small" onClick={() => setShowOld(!showOld)}>{showOld ? 'רק פעילים' : `טיולים קודמים (${old})`}</button>}</div>
+      {list.map((t) => {
+        const spent = netOf(tripExpenses(expenses, t.id))
+        return (
+          <button key={t.id} className="card link-card" onClick={() => onOpen(t)} style={{ gap: 8, border: 0, font: 'inherit', textAlign: 'start', color: 'inherit', opacity: t.archived ? 0.6 : 1 }}>
+            <span className="between">
+              <span className="bold" style={{ fontSize: 17 }}>✈ {t.name}</span>
+              <span className="small muted">{tripDates(t)}</span>
+            </span>
+            <span className="between" style={{ alignItems: 'baseline' }}>
+              <span className="big-num ltr" style={{ fontSize: 24 }}>{money(spent)}</span>
+              {t.budget ? <span className="muted small">מתוך <span className="ltr">{money(t.budget)}</span></span> : <span className="muted small">בלי תקציב קבוע</span>}
+            </span>
+            {t.budget ? <Bar pct={(spent / t.budget) * 100} color={spent > t.budget ? 'var(--danger)' : undefined} /> : null}
+          </button>
+        )
+      })}
+      <button className="btn light" onClick={() => onOpen({ id: '', name: '' })}>+ טיול חדש</button>
+      <span className="muted small">הוצאות של טיול לא נספרות בתקציב החודשי. מוסיפים אותן מ"+ הוצאה".</span>
+    </section>
+  )
+}
+
+function TripSheet({ trip, onClose }: { trip: Trip; onClose: () => void }) {
+  const { trips, setTrips, expenses, setExpenses } = useStore()
+  const [edit, setEdit] = useState(!trip.id)
+  const current = trips.find((t) => t.id === trip.id) ?? trip
+  const rows = tripExpenses(expenses, trip.id).sort((a, z) => z.date.localeCompare(a.date))
+  const spent = netOf(rows)
+  if (edit) {
+    return (
+      <Sheet title={trip.id ? 'עריכת טיול' : 'טיול חדש'} onClose={onClose}>
+        <form className="col" style={{ gap: 14 }} onSubmit={(ev) => {
+          ev.preventDefault()
+          const f = new FormData(ev.currentTarget)
+          const next: Trip = { ...current, id: current.id || newId(), name: String(f.get('name')).trim(),
+            budget: Number(f.get('budget')) || undefined, from: String(f.get('from') || '') || undefined, to: String(f.get('to') || '') || undefined }
+          setTrips((ts) => (current.id ? ts.map((t) => (t.id === current.id ? next : t)) : [...ts, next]))
+          if (current.id) setEdit(false)
+          else onClose()
+        }}>
+          <label className="field">לאן?<input name="name" defaultValue={current.name} placeholder="למשל: מקסיקו" required /></label>
+          <label className="field">תקציב לטיול ($, לא חובה)<input name="budget" type="number" inputMode="decimal" defaultValue={current.budget || ''} /></label>
+          <div className="grid2" style={{ gap: 10, display: 'grid', gridTemplateColumns: '1fr 1fr' }}>
+            <label className="field">מתאריך<input name="from" type="date" defaultValue={current.from} /></label>
+            <label className="field">עד<input name="to" type="date" defaultValue={current.to} /></label>
+          </div>
+          <span className="muted small">בימים של הטיול, הוצאה חדשה תיכנס אליו מעצמה (אפשר להחליף).</span>
+          <button className="btn block" type="submit">שמור</button>
+        </form>
+      </Sheet>
+    )
+  }
+  return (
+    <Sheet title={`✈ ${current.name}`} onClose={onClose}>
+      <div className="col" style={{ gap: 14 }}>
+        <div className="col" style={{ gap: 6 }}>
+          <span className="row" style={{ alignItems: 'baseline', gap: 8 }}>
+            <span className="big-num ltr" style={{ fontSize: 30 }}>{money(spent)}</span>
+            <span className="muted">{current.budget ? <>מתוך <span className="ltr">{money(current.budget)}</span></> : 'עד עכשיו'}</span>
+          </span>
+          {current.budget ? <Bar pct={(spent / current.budget) * 100} color={spent > current.budget ? 'var(--danger)' : undefined} /> : null}
+          {current.budget ? <span className="small muted">{spent <= current.budget ? `נשארו ${money(current.budget - spent)}` : `חרגת ב-${money(spent - current.budget)}`}</span> : null}
+        </div>
+        {tripByKind(rows).length > 0 && (
+          <div className="group">
+            {tripByKind(rows).map((k) => (
+              <div key={k.id} className="group-row between"><span>{k.label}</span><span className="ltr bold">{money(k.amount)}</span></div>
+            ))}
+          </div>
+        )}
+        <div className="col" style={{ gap: 6 }}>
+          <span className="section-label">הוצאות</span>
+          {rows.length === 0 && <span className="muted small">עוד אין. מוסיפים מ"+ הוצאה" ובוחרים את הטיול.</span>}
+          {rows.map((e) => (
+            <div key={e.id} className="card" style={{ flexDirection: 'row', alignItems: 'center', padding: '8px 14px' }}>
+              <span className="col" style={{ gap: 0, flex: 1 }}>
+                <span>{e.note || tripKindLabel(e.tripKind)}</span>
+                <span className="muted small">{formatDay(e.date)} · {e.refund ? 'החזר' : tripKindLabel(e.tripKind)}</span>
+              </span>
+              <span className="bold ltr" style={{ color: e.refund ? 'var(--ok)' : undefined }}>{e.refund ? '+' : '-'}{money(e.amount)}</span>
+              <button className="icon-btn" style={{ border: 'none' }} aria-label="מחק" onClick={() => setExpenses((xs) => xs.filter((x) => x.id !== e.id))}><Icon name="trash" size={18} /></button>
+            </div>
+          ))}
+        </div>
+        <div className="row" style={{ gap: 8, justifyContent: 'center' }}>
+          <button className="chip" onClick={() => setEdit(true)}>עריכת פרטים</button>
+          <button className="chip" onClick={() => { setTrips((ts) => ts.map((t) => (t.id === current.id ? { ...t, archived: !t.archived } : t))); onClose() }}>
+            {current.archived ? 'להחזיר לטיולים פעילים' : 'הטיול נגמר'}
+          </button>
+        </div>
+      </div>
     </Sheet>
   )
 }

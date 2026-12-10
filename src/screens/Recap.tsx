@@ -37,7 +37,7 @@ export function Recap() {
 
   const happened = events.filter((e) => e.kind !== 'vacation' && within(e.date))
   const byCategory = [...happened.reduce((m, e) => m.set(e.work, (m.get(e.work) ?? 0) + 1), new Map<string, number>()).entries()].sort((a, b) => b[1] - a[1])
-  const spentRows = expenses.filter((x) => within(x.date))
+  const spentRows = expenses.filter((x) => !x.tripId && within(x.date))
   const spent = spentRows.reduce((s, x) => s + (x.refund ? -x.amount : x.amount), 0)
   const topSpend = [...spentRows.reduce((m, x) => m.set(x.categoryId, (m.get(x.categoryId) ?? 0) + (x.refund ? -x.amount : x.amount)), new Map<string, number>()).entries()]
     .sort((a, b) => b[1] - a[1])[0]

@@ -37,7 +37,7 @@ export function Wrapped() {
         body: `עם ${calls.byPerson.length === 1 ? top.name : `${calls.byPerson.length} אנשים`}.${calls.byPerson.length > 1 && top.n > 1 ? ` הכי הרבה עם ${top.name} (${top.n}).` : ''}`, bg: '#15803D', fg: '#FFFFFF' })
     }
 
-    const rows = expenses.filter((x) => inMonth(x.date))
+    const rows = expenses.filter((x) => !x.tripId && inMonth(x.date))
     if (rows.length && settings.monthlyBudget > 0) {
       const spent = rows.reduce((s, x) => s + (x.refund ? -x.amount : x.amount), 0)
       const left = settings.monthlyBudget - spent

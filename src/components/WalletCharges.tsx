@@ -4,12 +4,13 @@ import { maybeSignedIn } from '../lib/cloud'
 import { formatDay } from '../lib/dates'
 import { chargeExpense, keyStatus, listCharges, merchantKey, newKey, resolveCharges, revokeKey, shortcutUrl, suggestCategory, type WalletCharge } from '../lib/wallet'
 import { Icon } from './Icon'
+import { TRIP_CATEGORY, activeTrips, tripOn } from '../lib/trips'
 
 const usd = (n: number) => '$' + n.toLocaleString('en-US', { minimumFractionDigits: Number.isInteger(n) ? 0 : 2, maximumFractionDigits: 2 })
 
 // New Apple Pay charges waiting to be booked into the budget
 export function WalletInbox() {
-  const { categories, setExpenses, merchantCategories, setMerchantCategories } = useStore()
+  const { categories, setExpenses, merchantCategories, setMerchantCategories, trips } = useStore()
   const [charges, setCharges] = useState<WalletCharge[]>([])
   const [picked, setPicked] = useState<Record<string, string>>({})
   const [error, setError] = useState('')
@@ -29,14 +30,24 @@ export function WalletInbox() {
     }
   }, [])
 
-  const categoryOf = (c: WalletCharge) => picked[c.id] ?? suggestCategory(c.merchant, merchantCategories, categories)
+  // a category id, or "trip:<id>" for a trip; a charge made during a trip goes to the trip by default
+  const categoryOf = (c: WalletCharge) => {
+    if (picked[c.id]) return picked[c.id]
+    const trip = tripOn(trips, c.charged_at.slice(0, 10))
+    return trip ? `trip:${trip.id}` : suggestCategory(c.merchant, merchantCategories, categories)
+  }
+  const toExpense = (c: WalletCharge) => {
+    const choice = categoryOf(c)
+    if (!choice.startsWith('trip:')) return chargeExpense(c, choice)
+    return { ...chargeExpense(c, TRIP_CATEGORY), tripId: choice.slice(5), tripKind: 'other' }
+  }
 
   const book = useCallback(async (list: WalletCharge[], add: boolean) => {
     setError('')
     if (add) {
-      const expenses = list.map((c) => chargeExpense(c, categoryOf(c)))
+      const expenses = list.map(toExpense)
       setExpenses((xs) => [...xs, ...expenses.filter((e) => !xs.some((x) => x.id === e.id))])
-      setMerchantCategories((m) => ({ ...m, ...Object.fromEntries(list.filter((c) => c.merchant).map((c) => [merchantKey(c.merchant), categoryOf(c)])) }))
+      setMerchantCategories((m) => ({ ...m, ...Object.fromEntries(list.filter((c) => c.merchant && !categoryOf(c).startsWith('trip:')).map((c) => [merchantKey(c.merchant), categoryOf(c)])) }))
     }
     // Off the server only after it is in the budget; if this fails it is offered again, and cannot be added twice
     try {
@@ -46,7 +57,7 @@ export function WalletInbox() {
       setError(add ? 'נוסף לתקציב, אבל לא הצלחתי לעדכן את החשבון. זה לא יתווסף פעמיים.' : 'לא הצלחתי לדלג. נסי שוב.')
     }
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [picked, merchantCategories, categories])
+  }, [picked, merchantCategories, categories, trips])
 
   if (!charges.length) return null
   return (
@@ -68,6 +79,11 @@ export function WalletInbox() {
               <select id={`cat-${c.id}`} value={categoryOf(c)} onChange={(e) => setPicked((p) => ({ ...p, [c.id]: e.target.value }))}
                 style={{ flex: 1, minWidth: 0, minHeight: 40, borderRadius: 10, border: '1px solid var(--border)', background: 'var(--surface)', padding: '0 8px', fontSize: 15 }}>
                 {categories.map((cat) => <option key={cat.id} value={cat.id}>{cat.name}</option>)}
+                {activeTrips(trips).length > 0 && (
+                  <optgroup label="טיולים">
+                    {activeTrips(trips).map((t) => <option key={t.id} value={`trip:${t.id}`}>✈ {t.name}</option>)}
+                  </optgroup>
+                )}
               </select>
               <button className="chip on" onClick={() => book([c], true)}>הוספה</button>
               <button className="chip" onClick={() => book([c], false)}>דילוג</button>

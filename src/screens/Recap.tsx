@@ -37,7 +37,7 @@ export function Recap() {
 
   const happened = events.filter((e) => e.kind !== 'vacation' && within(e.date))
   const byCategory = [...happened.reduce((m, e) => m.set(e.work, (m.get(e.work) ?? 0) + 1), new Map<string, number>()).entries()].sort((a, b) => b[1] - a[1])
-  const spentRows = expenses.filter((x) => !x.tripId && within(x.date))
+  const spentRows = expenses.filter((x) => within(x.date))
   const spent = spentRows.reduce((s, x) => s + (x.refund ? -x.amount : x.amount), 0)
   const topSpend = [...spentRows.reduce((m, x) => m.set(x.categoryId, (m.get(x.categoryId) ?? 0) + (x.refund ? -x.amount : x.amount)), new Map<string, number>()).entries()]
     .sort((a, b) => b[1] - a[1])[0]
@@ -111,7 +111,7 @@ export function Recap() {
           <span className="muted">הוצאות</span>
           <span className="big-num ltr">{money(spent)}</span>
           {monthShare !== null && <span style={{ fontSize: 14 }}>{monthShare}% מהתקציב החודשי ({money(settings.monthlyBudget)})</span>}
-          {topSpend && topSpend[1] > 0 && <span style={{ fontSize: 14 }}>הכי הרבה על: {categories.find((c) => c.id === topSpend[0])?.name ?? 'אחר'} ({money(topSpend[1])})</span>}
+          {topSpend && topSpend[1] > 0 && <span style={{ fontSize: 14 }}>הכי הרבה על: {categories.find((c) => c.id === topSpend[0])?.name ?? (topSpend[0] === 'trip' ? 'טיולים' : 'אחר')} ({money(topSpend[1])})</span>}
         </section>
       )}
 

@@ -9,7 +9,7 @@ import { Icon } from '../components/Icon'
 import type { Category, Trip } from '../lib/types'
 
 export function Budget() {
-  const { settings, setSettings, categories, setCategories, expenses, setExpenses, owed, setOwed, profile } = useStore()
+  const { settings, setSettings, categories, setCategories, expenses, setExpenses, owed, setOwed, profile, trips } = useStore()
   const [adding, setAdding] = useState(false)
   const [editing, setEditing] = useState<Category | 'total' | null>(null)
   const [tripOpen, setTripOpen] = useState<Trip | null>(null)
@@ -19,11 +19,14 @@ export function Budget() {
   const today = todayISO()
   const shown = new Date(fromISO(today).getFullYear(), fromISO(today).getMonth() - back, 1)
   const month = monthKey(`${shown.getFullYear()}-${String(shown.getMonth() + 1).padStart(2, '0')}-01`)
-  const firstMonth = expenses.reduce((m, e) => (!e.tripId && e.date < m ? e.date : m), today).slice(0, 7)
+  const firstMonth = expenses.reduce((m, e) => (e.date < m ? e.date : m), today).slice(0, 7)
   const b = monthSummary(expenses, settings.monthlyBudget, month, today, profile.savingGoal)
   const isNow = back === 0
   const planned = categories.reduce((s, c) => s + c.plan, 0)
+  const tripName = (id?: string) => trips.find((t) => t.id === id)?.name ?? 'טיול'
   const catName = (id: string) => categories.find((c) => c.id === id)?.name ?? 'אחר'
+  const labelOf = (e: { categoryId: string; tripId?: string }) => (e.tripId ? `✈ ${tripName(e.tripId)}` : catName(e.categoryId))
+  const onTrips = b.thisMonth.filter((e) => e.tripId)
   const sorted = [...b.thisMonth].sort((a, z) => z.date.localeCompare(a.date))
   const recent = showAll ? sorted : sorted.slice(0, 8)
   const goMonth = (n: number) => { setBack(n); setShowAll(false) }
@@ -85,6 +88,12 @@ export function Budget() {
               </button>
             )
           })}
+          {onTrips.length > 0 && (
+            <div className="between" style={{ fontSize: 14, padding: '10px 0', borderTop: '1px solid #EEF1F6' }}>
+              <span style={{ fontWeight: 500 }}>✈ טיולים</span>
+              <span className="muted ltr">{money(onTrips.reduce((s, e) => s + (e.refund ? -e.amount : e.amount), 0))}</span>
+            </div>
+          )}
         </div>
         {isNow && <button className="btn light" onClick={() => setEditing({ id: '', name: '', plan: 0 })}>+ קטגוריה חדשה</button>}
         {isNow && <span className="muted small">
@@ -117,8 +126,8 @@ export function Budget() {
         {recent.map((e) => (
           <div key={e.id} className="card" style={{ flexDirection: 'row', alignItems: 'center', padding: '8px 14px' }}>
             <span className="col" style={{ gap: 0, flex: 1 }}>
-              <span>{e.note || catName(e.categoryId)}</span>
-              <span className="muted small">{formatDay(e.date)} · {e.refund ? 'החזר' : catName(e.categoryId)}</span>
+              <span>{e.note || labelOf(e)}</span>
+              <span className="muted small">{formatDay(e.date)} · {e.refund ? 'החזר' : labelOf(e)}</span>
             </span>
             <span className="bold ltr" style={{ color: e.refund ? 'var(--ok)' : undefined }}>{e.refund ? '+' : '-'}{money(e.amount)}</span>
             <button className="icon-btn" style={{ border: 'none' }} aria-label="מחק"
@@ -322,7 +331,7 @@ function TripsSection({ onOpen }: { onOpen: (t: Trip) => void }) {
         )
       })}
       <button className="btn light" onClick={() => onOpen({ id: '', name: '' })}>+ טיול חדש</button>
-      <span className="muted small">הוצאות של טיול לא נספרות בתקציב החודשי. מוסיפים אותן מ"+ הוצאה".</span>
+      <span className="muted small">הוצאות הטיול נספרות גם בתקציב החודשי, ומופיעות שם בשורה "✈ טיולים". מוסיפים אותן מ"+ הוצאה".</span>
     </section>
   )
 }

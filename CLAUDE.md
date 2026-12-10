@@ -34,7 +34,7 @@ Tabs: היום (#/home), יומן (#/calendar), משימות (#/tasks), גילו
   Past months: arrows on the summary card (`monthSummary` in `src/lib/derive.ts`); every expense is kept, so any month back to
   the first expense can be viewed (category plans and the stipend shown are today's). Trips (`src/lib/trips.ts`, key `trips`:
   name, optional budget and dates, `archived`): an expense with `tripId` (+ `tripKind`, categoryId `trip`) belongs to the trip
-  and is left out of every monthly total (budget, Home, look-back, monthly summary). On a trip's dates "+ הוצאה" and Apple Pay
+  and ALSO counts in the monthly totals (her card is debit; shown there as one "✈ טיולים" line, labelled ✈ <trip> in the list). On a trip's dates "+ הוצאה" and Apple Pay
   charges default to the trip; owed money keeps `tripId` so the refund goes back to the trip.
 - Stay in touch: photo, ring color by on-time score, last-8 history dots, priority sort, optional phone with WhatsApp (wa.me) and FaceTime video/audio links.
   Morning "who to call" notification (`src/lib/push.ts`, `public/push-sw.js`). Signed in (the normal way): the app registers its

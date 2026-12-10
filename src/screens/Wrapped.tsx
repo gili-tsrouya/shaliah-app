@@ -37,14 +37,14 @@ export function Wrapped() {
         body: `עם ${calls.byPerson.length === 1 ? top.name : `${calls.byPerson.length} אנשים`}.${calls.byPerson.length > 1 && top.n > 1 ? ` הכי הרבה עם ${top.name} (${top.n}).` : ''}`, bg: '#15803D', fg: '#FFFFFF' })
     }
 
-    const rows = expenses.filter((x) => !x.tripId && inMonth(x.date))
+    const rows = expenses.filter((x) => inMonth(x.date))
     if (rows.length && settings.monthlyBudget > 0) {
       const spent = rows.reduce((s, x) => s + (x.refund ? -x.amount : x.amount), 0)
       const left = settings.monthlyBudget - spent
       const top = [...rows.reduce((m, x) => m.set(x.categoryId, (m.get(x.categoryId) ?? 0) + (x.refund ? -x.amount : x.amount)), new Map<string, number>()).entries()].sort((a, b) => b[1] - a[1])[0]
       const goal = profile.savingGoal && left > 0 ? ` זה ${Math.min(100, Math.round((left / profile.savingGoal) * 100))}% מיעד החיסכון.` : ''
       out.push({ kicker: 'תקציב', big: money(Math.abs(left)), title: left >= 0 ? (back === 0 ? 'נשארו לך עד עכשיו' : 'נשארו לך בסוף החודש') : 'מעל התקציב החודש',
-        body: `הוצאת ${money(spent)} מתוך ${money(settings.monthlyBudget)}.${top && top[1] > 0 ? ` הכי הרבה על ${categories.find((c) => c.id === top[0])?.name ?? 'אחר'}.` : ''}${goal}`, bg: '#0F1B2D', fg: '#FFFFFF' })
+        body: `הוצאת ${money(spent)} מתוך ${money(settings.monthlyBudget)}.${top && top[1] > 0 ? ` הכי הרבה על ${categories.find((c) => c.id === top[0])?.name ?? (top[0] === 'trip' ? 'טיולים' : 'אחר')}.` : ''}${goal}`, bg: '#0F1B2D', fg: '#FFFFFF' })
     }
 
     const work = events.filter((e) => e.kind !== 'vacation' && inMonth(e.date) && e.work !== 'personal')

@@ -1,34 +1,6 @@
 {
-  "updatedAt": "2026-12-10T11:15:45.490Z",
+  "updatedAt": "2026-12-11T11:15:34.779Z",
   "items": [
-    {
-      "id": "nycforfree-2026-12-10-broadway-under-the-stars",
-      "title": "Broadway Under the Stars – הופעות חינם",
-      "summary": "שעה של הופעות מחזות זמר חינם בקולומבוס סירקל, מתאים לבוא לבד באמצע השבוע.",
-      "category": "תרבות",
-      "when": "חמישי 17:00-18:00",
-      "date": "2026-12-10",
-      "where": "10 Columbus Circle, Manhattan · רכבת A/C/B/D ל-59 St",
-      "price": "חינם",
-      "priceValue": 0,
-      "lat": 40.7681,
-      "lng": -73.9819,
-      "url": "https://nycforfree.co/events"
-    },
-    {
-      "id": "mybergen-2026-12-10-bergen-town-center-menorah",
-      "title": "הדלקת חנוכייה ב-Bergen Town Center",
-      "summary": "הדלקת נרות קהילתית חינמית בפארמוס, ממש ליד הבית.",
-      "category": "קהילה",
-      "when": "חמישי 18:30",
-      "date": "2026-12-10",
-      "where": "Bergen Town Center, Route 4 & Forest Ave, Paramus · 10 דק׳ נסיעה",
-      "price": "חינם",
-      "priceValue": 0,
-      "lat": 40.9179,
-      "lng": -74.0716,
-      "url": "https://www.mybergen.com/bergen-county-nj-holiday-events/"
-    },
     {
       "id": "timeout-2026-12-05-caribbean-holiday-market",
       "title": "Caribbean Holiday Market בברוקלין",
@@ -86,6 +58,20 @@
       "url": "https://nycforfree.co/events"
     },
     {
+      "id": "timeout-2026-12-12-playback-fair",
+      "title": "Playback fair ברד הוק",
+      "summary": "יריד אמנות וכלי יצירה חינמי בסטודיו בברוקלין, שבת וראשון, אפשר לבוא לבד ולהכיר אנשים.",
+      "category": "תרבות",
+      "when": "שבת-ראשון 12:00-18:00",
+      "date": "2026-12-12",
+      "where": "Please Space Studio, 610 Smith St, Red Hook, Brooklyn · בערך שעה וחצי בתחבורה ציבורית",
+      "price": "חינם",
+      "priceValue": 0,
+      "lat": 40.6783,
+      "lng": -74.0104,
+      "url": "https://www.timeout.com/newyork/things-to-do/things-to-do-in-nyc-this-weekend"
+    },
+    {
       "id": "mommypoppins-2026-12-13-unsilent-night",
       "title": "Unsilent Night",
       "summary": "הליכה קבוצתית מהווילג׳ המערבי למזרחי עם מוזיקה מרמקולים ניידים - חוויה ייחודית וחינם.",
@@ -139,6 +125,34 @@
       "priceValue": 3,
       "lat": 40.7236,
       "lng": -73.99,
+      "url": "https://www.timeout.com/newyork/things-to-do/things-to-do-in-nyc-this-weekend"
+    },
+    {
+      "id": "mybergen-2026-12-13-fitness19-winter-wonderland",
+      "title": "Santa's Winter Wonderland ב-Fitness 19",
+      "summary": "אירוע חינמי עם אוכל, שתייה וכניסה לחדר כושר, קרוב לבית ואפשר להכיר שכנים.",
+      "category": "קהילה",
+      "when": "ראשון 12:00-16:00",
+      "date": "2026-12-13",
+      "where": "Fitness 19, 156 Greenwood Ave, Midland Park · 10 דק׳ נסיעה",
+      "price": "חינם",
+      "priceValue": 0,
+      "lat": 40.9962,
+      "lng": -74.1445,
+      "url": "https://www.mybergen.com/bergen-county-nj-holiday-events/"
+    },
+    {
+      "id": "timeout-2026-12-13-queer-holiday-makers-market",
+      "title": "Queer Holiday Makers Market בהארלם",
+      "summary": "שוק יוצרים קטן בחנות ספרים ויין, כניסה חופשית ואווירה נעימה לבילוי לבד.",
+      "category": "יציאות",
+      "when": "ראשון",
+      "date": "2026-12-13",
+      "where": "Gladys Books & Wine, 306 Malcolm X Blvd, Harlem · אוטובוס GWB ואז רכבת A",
+      "price": "חינם",
+      "priceValue": 0,
+      "lat": 40.8112,
+      "lng": -73.9444,
       "url": "https://www.timeout.com/newyork/things-to-do/things-to-do-in-nyc-this-weekend"
     },
     {
@@ -212,6 +226,20 @@
       "url": "https://nycforfree.co/events"
     },
     {
+      "id": "nycforfree-2026-12-17-momath-free-play",
+      "title": "MoMath Free Play",
+      "summary": "כניסה חופשית למוזיאון המתמטיקה בזמן Free Play, פעילות חכמה ומשעשעת.",
+      "category": "תרבות",
+      "when": "חמישי 15:00-19:00",
+      "date": "2026-12-17",
+      "where": "MoMath, 635 6th Ave, Manhattan · רכבת PATH ל-23 St",
+      "price": "חינם",
+      "priceValue": 0,
+      "lat": 40.7433,
+      "lng": -73.9897,
+      "url": "https://nycforfree.co/events"
+    },
+    {
       "id": "timeout-2026-12-18-brooklyn-tabernacle-christmas",
       "title": "Christmas with the Brooklyn Tabernacle",
       "summary": "קונצרט חג גוספל חינם בברוקלין, שלוש הופעות בסוף השבוע.",
@@ -238,6 +266,20 @@
       "lat": 40.8886,
       "lng": -74.0116,
       "url": "https://www.mybergen.com/bergen-county-nj-holiday-events/"
+    },
+    {
+      "id": "timeout-2026-12-ongoing-fad-market-dumbo",
+      "title": "FAD Market – שוק חג בדומבו",
+      "summary": "שוק מתנות ויוצרים בחינם ב-Empire Stores, פתוח עד 20 בדצמבר.",
+      "category": "יציאות",
+      "when": "עד 20.12",
+      "date": "2026-12-20",
+      "where": "Empire Stores, Dumbo, Brooklyn · רכבת F מהמנהטן",
+      "price": "חינם",
+      "priceValue": 0,
+      "lat": 40.7027,
+      "lng": -73.9893,
+      "url": "https://www.timeout.com/newyork/things-to-do/things-to-do-in-nyc-this-weekend"
     },
     {
       "id": "ikea-2026-12-21-sleeper-sofas",
@@ -306,6 +348,20 @@
       "url": "https://www.ikea.com/us/en/offers/"
     },
     {
+      "id": "nycforfree-2026-12-ongoing-ikea-brooklyn-freebies",
+      "title": "IKEA Brooklyn – 24 Days of Freebies",
+      "summary": "מתנות חינם ל-25 חברי IKEA Family הראשונים בכל בוקר עד 25 בדצמבר.",
+      "category": "מבצעים",
+      "when": "כל בוקר 10:00-11:30",
+      "date": "2026-12-25",
+      "where": "IKEA, 1 Beard St, Brooklyn",
+      "price": "חינם",
+      "priceValue": 0,
+      "lat": 40.6748,
+      "lng": -74.015,
+      "url": "https://nycforfree.co/events"
+    },
+    {
       "id": "timeout-2026-12-ongoing-bryant-park-winter-village",
       "title": "החלקה ב-Winter Village בבראיינט פארק",
       "summary": "החלקה על הקרח בחינם אם מביאים מחליקיים משלך, עד סוף פברואר.",
@@ -329,17 +385,6 @@
       "lat": 40.654,
       "lng": -74.184,
       "url": "https://www.ikea.com/us/en/offers/"
-    },
-    {
-      "id": "timeout-2026-12-05-almine-rech-turrell",
-      "title": "James Turrell ב-Almine Rech",
-      "summary": "תערוכת אור של James Turrell בגלריה במנהטן, כניסה חינם (מומלץ להזמין מקום) — עד 6 במרץ, סגור 20.12-5.1.",
-      "category": "תרבות",
-      "when": "עד 20.12 (סגור 20.12–5.1)",
-      "where": "Almine Rech, מנהטן · אוטובוס/רכבת מ-NJ",
-      "price": "חינם",
-      "priceValue": 0,
-      "url": "https://www.timeout.com/newyork/things-to-do/things-to-do-in-new-york-this-week"
     },
     {
       "id": "ikea-2026-12-21-billy-bookcase",

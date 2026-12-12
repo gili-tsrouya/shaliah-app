@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T11:15:34.779Z",
+  "updatedAt": "2026-12-12T11:15:29.983Z",
   "items": [
     {
       "id": "timeout-2026-12-05-caribbean-holiday-market",
@@ -156,6 +156,20 @@
       "url": "https://www.timeout.com/newyork/things-to-do/things-to-do-in-nyc-this-weekend"
     },
     {
+      "id": "whitney-2026-12-13-free-second-sunday",
+      "title": "Free Second Sunday ב-Whitney Museum",
+      "summary": "כניסה חופשית למוזיאון Whitney בכל יום ראשון שני בחודש, דרך טובה לבלות עם חברים בלי להוציא כסף.",
+      "category": "תרבות",
+      "when": "ראשון 10:30–18:00",
+      "date": "2026-12-13",
+      "where": "Whitney Museum, 99 Gansevoort St, מנהטן · אוטובוס/רכבת",
+      "price": "חינם",
+      "priceValue": 0,
+      "lat": 40.7396,
+      "lng": -74.0089,
+      "url": "https://whitney.org/visit"
+    },
+    {
       "id": "timeout-2026-12-16-carols-cocoa",
       "title": "Carols & Cocoa ב-Manhattan West",
       "summary": "שירת קרולים וקקאו חינם בצהריים בלב מנהטן.",
@@ -252,6 +266,20 @@
       "lat": 40.6925,
       "lng": -73.9899,
       "url": "https://www.nycforfree.co/events"
+    },
+    {
+      "id": "whitney-2026-12-18-free-friday-night",
+      "title": "ערב שישי חינם ב-Whitney Museum",
+      "summary": "בכל שישי 17:00–22:00 הכניסה למוזיאון חינם; מקום טוב לפגוש אנשים בערב.",
+      "category": "תרבות",
+      "when": "שישי 17:00–22:00",
+      "date": "2026-12-18",
+      "where": "Whitney Museum, 99 Gansevoort St, מנהטן · אוטובוס/רכבת",
+      "price": "חינם",
+      "priceValue": 0,
+      "lat": 40.7396,
+      "lng": -74.0089,
+      "url": "https://whitney.org/visit"
     },
     {
       "id": "mybergen-2026-12-20-puffin-kwanzaa-jewelry",

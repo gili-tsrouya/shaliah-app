@@ -1,90 +1,6 @@
 {
-  "updatedAt": "2026-12-12T11:15:29.983Z",
+  "updatedAt": "2026-12-13T11:15:44.363Z",
   "items": [
-    {
-      "id": "timeout-2026-12-05-caribbean-holiday-market",
-      "title": "Caribbean Holiday Market בברוקלין",
-      "summary": "שוק חג קריבי עם דוכנים ואוכל, פתוח בשבתות וראשונים 11:00-18:00, כניסה חופשית.",
-      "category": "יציאות",
-      "when": "שבתות וראשונים 11:00-18:00 (עד 24.12)",
-      "date": "2026-12-12",
-      "where": "CARIBBEING HQ, 1399 Nostrand Ave, Brooklyn · כשעה וחצי נסיעה",
-      "price": "חינם",
-      "priceValue": 0,
-      "lat": 40.6494,
-      "lng": -73.9506,
-      "url": "https://www.timeout.com/newyork/things-to-do/things-to-do-in-nyc-this-weekend"
-    },
-    {
-      "id": "thejewishmuseum-2026-12-12-free-saturday",
-      "title": "שבת חינם במוזיאון היהודי",
-      "summary": "כל שבת הכניסה למוזיאון היהודי בניו יורק חינם, 11:00–18:00.",
-      "category": "תרבות",
-      "when": "שבת 11:00–18:00",
-      "date": "2026-12-12",
-      "where": "The Jewish Museum, Fifth Ave, מנהטן · אוטובוס/רכבת",
-      "price": "חינם",
-      "priceValue": 0,
-      "lat": 40.7855,
-      "lng": -73.9575,
-      "url": "https://www.thejewishmuseum.org/visit"
-    },
-    {
-      "id": "nycforfree-2026-12-12-halo-bagel-grand-opening",
-      "title": "פתיחת Halo Bagel Cafe – בייגלים חינם",
-      "summary": "150 בייגלים חינם בכל יום בפתיחה החגיגית, כנראה תור, כדאי להגיע מוקדם.",
-      "category": "אוכל",
-      "when": "שבת-ראשון, מהבוקר",
-      "date": "2026-12-12",
-      "where": "1687 Madison Ave, Manhattan (East Harlem) · רכבת 6 ל-103 St",
-      "price": "חינם",
-      "priceValue": 0,
-      "lat": 40.7936,
-      "lng": -73.9488,
-      "url": "https://nycforfree.co/events"
-    },
-    {
-      "id": "timeout-2026-12-12-flamingo-isshiki-popup",
-      "title": "פופ-אפ Flamingo x Isshiki – משקאות ב-$5",
-      "summary": "פופ-אפ במנהטן התחתית עם משקאות ב-$5 כל אחד.",
-      "category": "אוכל",
-      "when": "שבת 10:00-18:00",
-      "date": "2026-12-12",
-      "where": "183 Grand St, Manhattan · 10 דק׳ הליכה מ-Canal St",
-      "price": "$5",
-      "priceValue": 5,
-      "lat": 40.7194,
-      "lng": -73.9967,
-      "url": "https://nycforfree.co/events"
-    },
-    {
-      "id": "timeout-2026-12-12-playback-fair",
-      "title": "Playback fair ברד הוק",
-      "summary": "יריד אמנות וכלי יצירה חינמי בסטודיו בברוקלין, שבת וראשון, אפשר לבוא לבד ולהכיר אנשים.",
-      "category": "תרבות",
-      "when": "שבת-ראשון 12:00-18:00",
-      "date": "2026-12-12",
-      "where": "Please Space Studio, 610 Smith St, Red Hook, Brooklyn · בערך שעה וחצי בתחבורה ציבורית",
-      "price": "חינם",
-      "priceValue": 0,
-      "lat": 40.6783,
-      "lng": -74.0104,
-      "url": "https://www.timeout.com/newyork/things-to-do/things-to-do-in-nyc-this-weekend"
-    },
-    {
-      "id": "mommypoppins-2026-12-13-unsilent-night",
-      "title": "Unsilent Night",
-      "summary": "הליכה קבוצתית מהווילג׳ המערבי למזרחי עם מוזיקה מרמקולים ניידים - חוויה ייחודית וחינם.",
-      "category": "תרבות",
-      "when": "ראשון ערב",
-      "date": "2026-12-13",
-      "where": "West Village to East Village, Manhattan · רכבת",
-      "price": "חינם",
-      "priceValue": 0,
-      "lat": 40.7336,
-      "lng": -74.0027,
-      "url": "https://mommypoppins.com/new-york-city-kids/fairs-festivals/30-free-holiday-events-for-families-and-kids-in-nyc"
-    },
     {
       "id": "nycforfree-2026-12-13-fifth-ave-open-streets",
       "title": "Fifth Avenue Holiday Open Streets",
@@ -98,20 +14,6 @@
       "lat": 40.7614,
       "lng": -73.9776,
       "url": "https://nycforfree.co/events"
-    },
-    {
-      "id": "mommypoppins-2026-12-13-merry-tuba-christmas",
-      "title": "Merry Tuba Christmas ב-Rockefeller Center",
-      "summary": "מאות נגני טובה מנגנים שירי חג על הקרח - מופע מצחיק וחינמי.",
-      "category": "תרבות",
-      "when": "ראשון 15:30",
-      "date": "2026-12-13",
-      "where": "The Rink at Rockefeller Center, Manhattan · אוטובוס ל-Port Authority",
-      "price": "חינם",
-      "priceValue": 0,
-      "lat": 40.7587,
-      "lng": -73.9787,
-      "url": "https://mommypoppins.com/new-york-city-kids/fairs-festivals/30-free-holiday-events-for-families-and-kids-in-nyc"
     },
     {
       "id": "timeout-2026-12-13-transit-museum-nostalgia-rides",
@@ -212,20 +114,6 @@
       "url": "https://www.thejewishmuseum.org/visit"
     },
     {
-      "id": "mommypoppins-2026-12-17-city-singing-at-christmas",
-      "title": "A City Singing at Christmas",
-      "summary": "ערב קרולים בקתדרלת St. Patrick's עם מקהלת Young People's Chorus, הקהל מוזמן לשיר, חינם.",
-      "category": "תרבות",
-      "when": "חמישי 19:00",
-      "date": "2026-12-17",
-      "where": "St. Patrick's Cathedral, מנהטן · אוטובוס/רכבת",
-      "price": "חינם",
-      "priceValue": 0,
-      "lat": 40.7585,
-      "lng": -73.976,
-      "url": "https://mommypoppins.com/new-york-city-kids/fairs-festivals/30-free-holiday-events-for-families-and-kids-in-nyc"
-    },
-    {
       "id": "nycforfree-2026-12-17-broadway-under-the-stars",
       "title": "Broadway Under the Stars – הופעות חינם (גם 10.12)",
       "summary": "שעה של שירי מחזות זמר בהופעה חיה בחינם ב-Columbus Circle, בימי חמישי.",
@@ -280,6 +168,20 @@
       "lat": 40.7396,
       "lng": -74.0089,
       "url": "https://whitney.org/visit"
+    },
+    {
+      "id": "thejewishmuseum-2026-12-19-free-saturday",
+      "title": "שבת חינם במוזיאון היהודי",
+      "summary": "כל שבת הכניסה למוזיאון היהודי בניו יורק חינם, 11:00–18:00.",
+      "category": "תרבות",
+      "when": "שבת 11:00–18:00",
+      "date": "2026-12-19",
+      "where": "The Jewish Museum, Fifth Ave, מנהטן · אוטובוס/רכבת",
+      "price": "חינם",
+      "priceValue": 0,
+      "lat": 40.7855,
+      "lng": -73.9575,
+      "url": "https://www.thejewishmuseum.org/visit"
     },
     {
       "id": "mybergen-2026-12-20-puffin-kwanzaa-jewelry",
@@ -350,32 +252,6 @@
       "url": "https://www.timeout.com/newyork/things-to-do/things-to-do-in-nyc-this-weekend"
     },
     {
-      "id": "ikea-2026-12-21-desks",
-      "title": "IKEA – 20% הנחה על שולחנות כתיבה נבחרים",
-      "summary": "מבצע לריהוט דירה ראשונה, עד 21.12 או עד גמר המלאי.",
-      "category": "מבצעים",
-      "when": "עד 21.12",
-      "date": "2026-12-21",
-      "where": "IKEA Elizabeth, NJ · כ-25 דק׳ נסיעה",
-      "price": "-20%",
-      "lat": 40.6646,
-      "lng": -74.1927,
-      "url": "https://www.ikea.com/us/en/offers/"
-    },
-    {
-      "id": "ikea-2026-12-21-dressers",
-      "title": "IKEA – 20% הנחה על שידות ומגירות נבחרות",
-      "summary": "הנחה על שידות ומגירות אחסון לדירה, עד 21.12.",
-      "category": "מבצעים",
-      "when": "עד 21.12",
-      "date": "2026-12-21",
-      "where": "IKEA Elizabeth, NJ · כ-25 דק׳ נסיעה",
-      "price": "-20%",
-      "lat": 40.6646,
-      "lng": -74.1927,
-      "url": "https://www.ikea.com/us/en/offers/"
-    },
-    {
       "id": "nycforfree-2026-12-ongoing-ikea-brooklyn-freebies",
       "title": "IKEA Brooklyn – 24 Days of Freebies",
       "summary": "מתנות חינם ל-25 חברי IKEA Family הראשונים בכל בוקר עד 25 בדצמבר.",
@@ -388,6 +264,31 @@
       "lat": 40.6748,
       "lng": -74.015,
       "url": "https://nycforfree.co/events"
+    },
+    {
+      "id": "nycforfree-2026-12-27-eastwest-free-matcha",
+      "title": "מאצ׳ה חינם ב-Eastwest Artistry",
+      "summary": "אירוע טעימות עם מאצ׳ה בחינם בצ׳לסי, 13:00–19:00.",
+      "category": "אוכל",
+      "when": "ראשון 13:00–19:00",
+      "date": "2026-12-27",
+      "where": "518 West 27th St, מנהטן · אוטובוס ל-Port Authority ואז הליכה",
+      "price": "חינם",
+      "priceValue": 0,
+      "lat": 40.751,
+      "lng": -74.005,
+      "url": "https://www.nycforfree.co/events"
+    },
+    {
+      "id": "ikea-2026-12-21-billy-bookcase",
+      "title": "IKEA: ספריית BILLY לבנה ב-$65 במקום $79",
+      "summary": "ספריית BILLY לבנה ב-$65 במקום $79 עבור חברי IKEA Family (חינם להצטרפות), עד 10.1.27.",
+      "category": "מבצעים",
+      "when": "עד 10.1.2027",
+      "where": "IKEA, Elizabeth NJ / אונליין",
+      "price": "$65",
+      "priceValue": 65,
+      "url": "https://www.ikea.com/us/en/offers/"
     },
     {
       "id": "timeout-2026-12-ongoing-bryant-park-winter-village",
@@ -415,17 +316,6 @@
       "url": "https://www.ikea.com/us/en/offers/"
     },
     {
-      "id": "ikea-2026-12-21-billy-bookcase",
-      "title": "IKEA: ספריית BILLY לבנה ב-$65 במקום $79",
-      "summary": "ספריית BILLY לבנה ב-$65 במקום $79 עבור חברי IKEA Family (חינם להצטרפות), עד 10.1.27.",
-      "category": "מבצעים",
-      "when": "עד 10 בינואר",
-      "where": "IKEA, Elizabeth NJ / אונליין",
-      "price": "$65",
-      "priceValue": 65,
-      "url": "https://www.ikea.com/us/en/offers/"
-    },
-    {
       "id": "nycforfree-2026-12-sing-for-hope-concerts",
       "title": "קונצרטי חג של Sing for Hope בתחנות",
       "summary": "קונצרטים חיים בחינם בין 16:00 ל-18:00 ב-Penn Station, Oculus ו-Port Authority, נוח בדרך הביתה.",
@@ -437,19 +327,6 @@
       "lat": 40.7506,
       "lng": -73.9935,
       "url": "https://nycforfree.co/events"
-    },
-    {
-      "id": "mommypoppins-2026-12-holiday-train-show-grand-central",
-      "title": "Holiday Train Show ב-Grand Central",
-      "summary": "תערוכת רכבות חג מיניאטוריות בגלריית Transit Museum בתחנה המרכזית.",
-      "category": "תרבות",
-      "when": "כל יום עד 18.2 (סגור ב-25.12)",
-      "where": "Grand Central Terminal, Manhattan",
-      "price": "חינם",
-      "priceValue": 0,
-      "lat": 40.7527,
-      "lng": -73.9772,
-      "url": "https://mommypoppins.com/new-york-city-kids/fairs-festivals/30-free-holiday-events-for-families-and-kids-in-nyc"
     }
   ]
 }

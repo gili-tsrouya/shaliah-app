@@ -11,7 +11,7 @@
     "jewish"
   ],
   "extra": "",
-  "updatedAt": "2026-12-10T13:40:58.387Z",
+  "updatedAt": "2026-12-14T04:26:19.288Z",
   "interests": [
     "יוגה",
     "טבע וטיולים",
@@ -31,9 +31,7 @@
   },
   "includeNyc": true,
   "taste": {
-    "more": [
-      "יציאות"
-    ],
+    "more": [],
     "less": []
   }
 }

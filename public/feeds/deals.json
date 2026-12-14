@@ -1,76 +1,6 @@
 {
-  "updatedAt": "2026-12-13T11:15:44.363Z",
+  "updatedAt": "2026-12-14T11:15:05.101Z",
   "items": [
-    {
-      "id": "nycforfree-2026-12-13-fifth-ave-open-streets",
-      "title": "Fifth Avenue Holiday Open Streets",
-      "summary": "השדרה החמישית סגורה לכלי רכב ופתוחה להליכה בין חלונות הראווה של החג, בחינם.",
-      "category": "יציאות",
-      "when": "ראשון 12:00-18:00",
-      "date": "2026-12-13",
-      "where": "Fifth Ave, 48th-57th St, Manhattan · אוטובוס ל-Port Authority",
-      "price": "חינם",
-      "priceValue": 0,
-      "lat": 40.7614,
-      "lng": -73.9776,
-      "url": "https://nycforfree.co/events"
-    },
-    {
-      "id": "timeout-2026-12-13-transit-museum-nostalgia-rides",
-      "title": "נסיעות נוסטלגיה ברכבות תחתית עתיקות",
-      "summary": "רכבות תחתית וינטאג' מיוצאות ל-Holiday Nostalgia Rides, במחיר כרטיס סאבוויי רגיל.",
-      "category": "יציאות",
-      "when": "ראשון 10:00-17:00 (גם 20.12)",
-      "date": "2026-12-13",
-      "where": "תחנת 2 Av–Houston St, Manhattan · רכבת/אוטובוס מניו ג'רזי",
-      "price": "$3 (כרטיס סאבוויי)",
-      "priceValue": 3,
-      "lat": 40.7236,
-      "lng": -73.99,
-      "url": "https://www.timeout.com/newyork/things-to-do/things-to-do-in-nyc-this-weekend"
-    },
-    {
-      "id": "mybergen-2026-12-13-fitness19-winter-wonderland",
-      "title": "Santa's Winter Wonderland ב-Fitness 19",
-      "summary": "אירוע חינמי עם אוכל, שתייה וכניסה לחדר כושר, קרוב לבית ואפשר להכיר שכנים.",
-      "category": "קהילה",
-      "when": "ראשון 12:00-16:00",
-      "date": "2026-12-13",
-      "where": "Fitness 19, 156 Greenwood Ave, Midland Park · 10 דק׳ נסיעה",
-      "price": "חינם",
-      "priceValue": 0,
-      "lat": 40.9962,
-      "lng": -74.1445,
-      "url": "https://www.mybergen.com/bergen-county-nj-holiday-events/"
-    },
-    {
-      "id": "timeout-2026-12-13-queer-holiday-makers-market",
-      "title": "Queer Holiday Makers Market בהארלם",
-      "summary": "שוק יוצרים קטן בחנות ספרים ויין, כניסה חופשית ואווירה נעימה לבילוי לבד.",
-      "category": "יציאות",
-      "when": "ראשון",
-      "date": "2026-12-13",
-      "where": "Gladys Books & Wine, 306 Malcolm X Blvd, Harlem · אוטובוס GWB ואז רכבת A",
-      "price": "חינם",
-      "priceValue": 0,
-      "lat": 40.8112,
-      "lng": -73.9444,
-      "url": "https://www.timeout.com/newyork/things-to-do/things-to-do-in-nyc-this-weekend"
-    },
-    {
-      "id": "whitney-2026-12-13-free-second-sunday",
-      "title": "Free Second Sunday ב-Whitney Museum",
-      "summary": "כניסה חופשית למוזיאון Whitney בכל יום ראשון שני בחודש, דרך טובה לבלות עם חברים בלי להוציא כסף.",
-      "category": "תרבות",
-      "when": "ראשון 10:30–18:00",
-      "date": "2026-12-13",
-      "where": "Whitney Museum, 99 Gansevoort St, מנהטן · אוטובוס/רכבת",
-      "price": "חינם",
-      "priceValue": 0,
-      "lat": 40.7396,
-      "lng": -74.0089,
-      "url": "https://whitney.org/visit"
-    },
     {
       "id": "timeout-2026-12-16-carols-cocoa",
       "title": "Carols & Cocoa ב-Manhattan West",
@@ -142,6 +72,20 @@
       "url": "https://nycforfree.co/events"
     },
     {
+      "id": "mommypoppins-2026-12-17-a-city-singing-at-christmas",
+      "title": "A City Singing at Christmas",
+      "summary": "שירת קרולים בחינם עם מקהלה בקתדרלת St. Patrick's, חוויה חגיגית של מנהטן.",
+      "category": "תרבות",
+      "when": "חמישי 19:00",
+      "date": "2026-12-17",
+      "where": "St. Patrick's Cathedral, Midtown East · אוטובוס ל-Port Authority + מטרו",
+      "price": "חינם",
+      "priceValue": 0,
+      "lat": 40.7585,
+      "lng": -73.976,
+      "url": "https://mommypoppins.com/new-york-city-kids/fairs-festivals/30-free-holiday-events-for-families-and-kids-in-nyc"
+    },
+    {
       "id": "timeout-2026-12-18-brooklyn-tabernacle-christmas",
       "title": "Christmas with the Brooklyn Tabernacle",
       "summary": "קונצרט חג גוספל חינם בברוקלין, שלוש הופעות בסוף השבוע.",
@@ -184,6 +128,20 @@
       "url": "https://www.thejewishmuseum.org/visit"
     },
     {
+      "id": "secretnyc-2026-12-19-caribbean-holiday-market",
+      "title": "Caribbean Holiday Market",
+      "summary": "שוק חג קריבי בברוקלין עם אוכל ומלאכה, כניסה חופשית.",
+      "category": "יציאות",
+      "when": "שבת-ראשון 11:00-18:00",
+      "date": "2026-12-19",
+      "where": "1399 Nostrand Ave, Brooklyn · כשעה מהבית בתחבורה ציבורית",
+      "price": "חינם",
+      "priceValue": 0,
+      "lat": 40.6469,
+      "lng": -73.9512,
+      "url": "https://secretnyc.co/best-things-to-do-nyc-december-2026/"
+    },
+    {
       "id": "mybergen-2026-12-20-puffin-kwanzaa-jewelry",
       "title": "סדנת תכשיטים בנושא קוואנזה ב-Puffin Cultural Forum",
       "summary": "סדנת יצירה קצרה בטינק, תרומה מוצעת של 0; מומלץ להירשם מראש.",
@@ -209,6 +167,20 @@
       "priceValue": 0,
       "lat": 40.7027,
       "lng": -73.9893,
+      "url": "https://www.timeout.com/newyork/things-to-do/things-to-do-in-nyc-this-weekend"
+    },
+    {
+      "id": "timeout-2026-12-20-transit-museum-nostalgia-rides",
+      "title": "נסיעות נוסטלגיה ברכבות תחתית עתיקות",
+      "summary": "רכבות תחתית וינטאג' ב-Holiday Nostalgia Rides, במחיר כרטיס סאבוויי רגיל (גם ב-27.12).",
+      "category": "יציאות",
+      "when": "ראשון 10:00-17:00",
+      "date": "2026-12-20",
+      "where": "תחנת 2 Av–Houston St, Manhattan · רכבת/אוטובוס מניו ג'רזי",
+      "price": "$3 (כרטיס סאבוויי)",
+      "priceValue": 3,
+      "lat": 40.7236,
+      "lng": -73.99,
       "url": "https://www.timeout.com/newyork/things-to-do/things-to-do-in-nyc-this-weekend"
     },
     {
@@ -252,6 +224,20 @@
       "url": "https://www.timeout.com/newyork/things-to-do/things-to-do-in-nyc-this-weekend"
     },
     {
+      "id": "mommypoppins-2026-12-24-washington-square-caroling",
+      "title": "שירת קרולים מתחת לקשת ב-Washington Square",
+      "summary": "קוורטט כלי נשיבה מוביל שירה משותפת בגריניץ' וילג', בחינם.",
+      "category": "יציאות",
+      "when": "חמישי 17:00-18:00",
+      "date": "2026-12-24",
+      "where": "Washington Square Arch, Greenwich Village · אוטובוס + PATH",
+      "price": "חינם",
+      "priceValue": 0,
+      "lat": 40.7312,
+      "lng": -73.9971,
+      "url": "https://mommypoppins.com/new-york-city-kids/fairs-festivals/30-free-holiday-events-for-families-and-kids-in-nyc"
+    },
+    {
       "id": "nycforfree-2026-12-ongoing-ikea-brooklyn-freebies",
       "title": "IKEA Brooklyn – 24 Days of Freebies",
       "summary": "מתנות חינם ל-25 חברי IKEA Family הראשונים בכל בוקר עד 25 בדצמבר.",
@@ -264,6 +250,20 @@
       "lat": 40.6748,
       "lng": -74.015,
       "url": "https://nycforfree.co/events"
+    },
+    {
+      "id": "mommypoppins-2026-12-ongoing-grand-central-holiday-train-show",
+      "title": "Holiday Train Show ב-Grand Central",
+      "summary": "רכבת מיניאטורית חשמלית שחולפת על פני אתרי העיר, בתוך התחנה המפורסמת.",
+      "category": "תרבות",
+      "when": "כל יום עד 18.2.2027 (סגור ב-25.12)",
+      "date": "2026-12-25",
+      "where": "Grand Central Terminal, Midtown · אוטובוס/רכבת ל-NYC",
+      "price": "חינם",
+      "priceValue": 0,
+      "lat": 40.7527,
+      "lng": -73.9772,
+      "url": "https://mommypoppins.com/new-york-city-kids/fairs-festivals/30-free-holiday-events-for-families-and-kids-in-nyc"
     },
     {
       "id": "nycforfree-2026-12-27-eastwest-free-matcha",

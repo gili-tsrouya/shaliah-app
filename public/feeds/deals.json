@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T11:15:05.101Z",
+  "updatedAt": "2026-12-15T11:15:20.804Z",
   "items": [
     {
       "id": "timeout-2026-12-16-carols-cocoa",
@@ -114,6 +114,18 @@
       "url": "https://whitney.org/visit"
     },
     {
+      "id": "timeout-2026-12-18-james-turrell-almine-rech",
+      "title": "James Turrell ב-Almine Rech New York",
+      "summary": "תערוכת אור של James Turrell בגלריה, כניסה חינם (מומלץ להזמין מקום ב-Eventbrite); הגלריה נסגרת אחרי 19.12 עד 5.1.",
+      "category": "תרבות",
+      "when": "שישי–שבת 11:00–17:00",
+      "date": "2026-12-18",
+      "where": "Almine Rech New York, מנהטן · אוטובוס/רכבת",
+      "price": "חינם",
+      "priceValue": 0,
+      "url": "https://www.timeout.com/newyork/things-to-do/things-to-do-in-new-york-this-week"
+    },
+    {
       "id": "thejewishmuseum-2026-12-19-free-saturday",
       "title": "שבת חינם במוזיאון היהודי",
       "summary": "כל שבת הכניסה למוזיאון היהודי בניו יורק חינם, 11:00–18:00.",
@@ -140,6 +152,20 @@
       "lat": 40.6469,
       "lng": -73.9512,
       "url": "https://secretnyc.co/best-things-to-do-nyc-december-2026/"
+    },
+    {
+      "id": "timeout-2026-12-19-mom-me-photo-show",
+      "title": "תערוכת צילום \"Mom,Me\" של Raven B. Varona",
+      "summary": "תערוכת צילום חינם במידטאון, בלי כרטיסים – עצירה נחמדה לשבת בעיר.",
+      "category": "תרבות",
+      "when": "שבת 11:00–19:00",
+      "date": "2026-12-19",
+      "where": "15 East 40th St, מנהטן · אוטובוס/רכבת",
+      "price": "חינם",
+      "priceValue": 0,
+      "lat": 40.7516,
+      "lng": -73.9812,
+      "url": "https://www.timeout.com/newyork/things-to-do/things-to-do-in-new-york-this-week"
     },
     {
       "id": "mybergen-2026-12-20-puffin-kwanzaa-jewelry",

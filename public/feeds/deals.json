@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T11:15:20.804Z",
+  "updatedAt": "2026-12-16T11:15:36.214Z",
   "items": [
     {
       "id": "timeout-2026-12-16-carols-cocoa",
@@ -126,6 +126,20 @@
       "url": "https://www.timeout.com/newyork/things-to-do/things-to-do-in-new-york-this-week"
     },
     {
+      "id": "nycforfree-2026-12-18-brooklyn-book-bodega",
+      "title": "Brooklyn Book Bodega – ספרים חינם",
+      "summary": "יום קהילה עם ספרים בחינם בברוקלין (18+, נדרש הרשמה מראש).",
+      "category": "תרבות",
+      "when": "שישי 15:00–17:00",
+      "date": "2026-12-18",
+      "where": "141 Flushing Ave, Brooklyn · רכבת/אוטובוס",
+      "price": "חינם",
+      "priceValue": 0,
+      "lat": 40.6993,
+      "lng": -73.9705,
+      "url": "https://nycforfree.co/events"
+    },
+    {
       "id": "thejewishmuseum-2026-12-19-free-saturday",
       "title": "שבת חינם במוזיאון היהודי",
       "summary": "כל שבת הכניסה למוזיאון היהודי בניו יורק חינם, 11:00–18:00.",
@@ -208,6 +222,20 @@
       "lat": 40.7236,
       "lng": -73.99,
       "url": "https://www.timeout.com/newyork/things-to-do/things-to-do-in-nyc-this-weekend"
+    },
+    {
+      "id": "nycforfree-2026-12-20-world-basketball-day",
+      "title": "World Basketball Day – אימוני כדורסל חינם",
+      "summary": "מפגשי כדורסל חינם בברוקלין, דרך טובה לזוז ולהכיר אנשים.",
+      "category": "ספורט",
+      "when": "ראשון–שני 9:00–18:00",
+      "date": "2026-12-20",
+      "where": "140 Flatbush Ave, Brooklyn · רכבת",
+      "price": "חינם",
+      "priceValue": 0,
+      "lat": 40.6867,
+      "lng": -73.9777,
+      "url": "https://nycforfree.co/events"
     },
     {
       "id": "ikea-2026-12-21-sleeper-sofas",
@@ -304,6 +332,20 @@
       "lat": 40.751,
       "lng": -74.005,
       "url": "https://www.nycforfree.co/events"
+    },
+    {
+      "id": "nycforfree-2026-12-30-hudson-yards-carousel",
+      "title": "קרוסלה ב-Hudson Yards – נסיעה חינם",
+      "summary": "קרוסלת חג עם נסיעות חינם ליד ה-Vessel והאורות של Hudson Yards.",
+      "category": "יציאות",
+      "when": "כל יום 12:00–19:00 עד 30.12",
+      "date": "2026-12-30",
+      "where": "20 Hudson Yards, מנהטן · אוטובוס/רכבת 7",
+      "price": "חינם",
+      "priceValue": 0,
+      "lat": 40.7539,
+      "lng": -74.0011,
+      "url": "https://nycforfree.co/events"
     },
     {
       "id": "ikea-2026-12-21-billy-bookcase",

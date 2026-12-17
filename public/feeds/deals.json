@@ -1,34 +1,6 @@
 {
-  "updatedAt": "2026-12-16T11:15:36.214Z",
+  "updatedAt": "2026-12-17T11:10:23.258Z",
   "items": [
-    {
-      "id": "timeout-2026-12-16-carols-cocoa",
-      "title": "Carols & Cocoa ב-Manhattan West",
-      "summary": "שירת קרולים וקקאו חינם בצהריים בלב מנהטן.",
-      "category": "יציאות",
-      "when": "רביעי 11:30–14:00",
-      "date": "2026-12-16",
-      "where": "385 9th Ave, מנהטן · אוטובוס/רכבת",
-      "price": "חינם",
-      "priceValue": 0,
-      "lat": 40.7529,
-      "lng": -73.9985,
-      "url": "https://www.timeout.com/newyork/things-to-do/things-to-do-in-nyc-this-weekend"
-    },
-    {
-      "id": "nycforfree-2026-12-16-mr-irrelevant-screening",
-      "title": "הקרנה מוקדמת של MR. IRRELEVANT – חינם",
-      "summary": "הקרנה מקדימה חינם של סרט חדש בלב מנהטן, מקום טוב לערב קולנוע בלי עלות.",
-      "category": "תרבות",
-      "when": "רביעי 19:30-21:30",
-      "date": "2026-12-16",
-      "where": "850 Broadway, Manhattan · רכבת ל-14 St Union Sq",
-      "price": "חינם",
-      "priceValue": 0,
-      "lat": 40.7358,
-      "lng": -73.9906,
-      "url": "https://nycforfree.co/events"
-    },
     {
       "id": "thejewishmuseum-2026-12-17-free-third-thursday",
       "title": "The Jewish Museum – חמישי שלישי חינם",
@@ -86,6 +58,20 @@
       "url": "https://mommypoppins.com/new-york-city-kids/fairs-festivals/30-free-holiday-events-for-families-and-kids-in-nyc"
     },
     {
+      "id": "new-york-events-2026-12-17-robby-hoffman-town-hall",
+      "title": "Robby Hoffman – הקלטת סטנדאפ ב-Town Hall",
+      "summary": "הקלטת ספיישל של קומיקאית מוכרת, כרטיסים מ-$7 בלבד.",
+      "category": "יציאות",
+      "when": "חמישי 21:30",
+      "date": "2026-12-17",
+      "where": "Town Hall, 123 W 43rd St, מנהטן · רכבת/אוטובוס",
+      "price": "מ-$7",
+      "priceValue": 7,
+      "lat": 40.7563,
+      "lng": -73.9855,
+      "url": "https://new-york.events/comedy-shows/december/"
+    },
+    {
       "id": "timeout-2026-12-18-brooklyn-tabernacle-christmas",
       "title": "Christmas with the Brooklyn Tabernacle",
       "summary": "קונצרט חג גוספל חינם בברוקלין, שלוש הופעות בסוף השבוע.",
@@ -138,6 +124,20 @@
       "lat": 40.6993,
       "lng": -73.9705,
       "url": "https://nycforfree.co/events"
+    },
+    {
+      "id": "mommypoppins-2026-12-wreath-arsenal",
+      "title": "תערוכת זרים ב-Arsenal בסנטרל פארק",
+      "summary": "תערוכת זרי חג חינם, בימי חול, אפשר לשלב עם הליכה בפארק.",
+      "category": "תרבות",
+      "when": "ימי חול מ-9:00, עד 7.1",
+      "date": "2026-12-18",
+      "where": "The Arsenal, Central Park, 830 5th Ave, מנהטן · רכבת",
+      "price": "חינם",
+      "priceValue": 0,
+      "lat": 40.7677,
+      "lng": -73.9714,
+      "url": "https://mommypoppins.com/new-york-city-kids/fairs-festivals/30-free-holiday-events-for-families-and-kids-in-nyc"
     },
     {
       "id": "thejewishmuseum-2026-12-19-free-saturday",
@@ -346,6 +346,20 @@
       "lat": 40.7539,
       "lng": -74.0011,
       "url": "https://nycforfree.co/events"
+    },
+    {
+      "id": "mommypoppins-2026-12-31-times-square-rockin-eve",
+      "title": "New Year’s Rockin’ Eve בטיימס סקוור",
+      "summary": "חגיגת סילבסטר חינם עם הופעות, צפוף מאוד ודורש הגעה מוקדמת.",
+      "category": "יציאות",
+      "when": "חמישי 20:00–23:30",
+      "date": "2026-12-31",
+      "where": "Times Square, מנהטן · אוטובוס/רכבת",
+      "price": "חינם",
+      "priceValue": 0,
+      "lat": 40.758,
+      "lng": -73.9855,
+      "url": "https://mommypoppins.com/new-york-city-kids/fairs-festivals/30-free-holiday-events-for-families-and-kids-in-nyc"
     },
     {
       "id": "ikea-2026-12-21-billy-bookcase",

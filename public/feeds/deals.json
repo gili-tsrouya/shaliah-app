@@ -1,74 +1,6 @@
 {
-  "updatedAt": "2026-12-18T11:10:24.103Z",
+  "updatedAt": "2026-12-19T11:10:20.520Z",
   "items": [
-    {
-      "id": "timeout-2026-12-18-brooklyn-tabernacle-christmas",
-      "title": "Christmas with the Brooklyn Tabernacle",
-      "summary": "קונצרט חג מולד חינם, בלי הרשמה, מקומות לפי סדר הגעה.",
-      "category": "תרבות",
-      "when": "שישי 19:30 · שבת 14:00 · ראשון 12:00",
-      "date": "2026-12-18",
-      "where": "17 Smith St, ברוקלין · רכבת",
-      "price": "חינם",
-      "priceValue": 0,
-      "lat": 40.6925,
-      "lng": -73.9899,
-      "url": "https://www.nycforfree.co/events/christmas-with-the-brooklyn-tabernacle"
-    },
-    {
-      "id": "whitney-2026-12-18-free-friday-night",
-      "title": "ערב שישי חינם ב-Whitney Museum",
-      "summary": "כניסה חינם לכל המוזיאון בשישי בערב (בדרך כלל $30).",
-      "category": "תרבות",
-      "when": "שישי 17:00–22:00",
-      "date": "2026-12-18",
-      "where": "Whitney Museum, 99 Gansevoort St, מנהטן · אוטובוס/רכבת",
-      "price": "חינם",
-      "priceValue": 0,
-      "lat": 40.7396,
-      "lng": -74.0089,
-      "url": "https://whitney.org/visit"
-    },
-    {
-      "id": "timeout-2026-12-18-james-turrell-almine-rech",
-      "title": "James Turrell ב-Almine Rech New York",
-      "summary": "תערוכת אור של James Turrell בגלריה, כניסה חינם (מומלץ להזמין מקום ב-Eventbrite); הגלריה נסגרת אחרי 19.12 עד 5.1.",
-      "category": "תרבות",
-      "when": "שישי–שבת 11:00–17:00",
-      "date": "2026-12-18",
-      "where": "Almine Rech New York, מנהטן · אוטובוס/רכבת",
-      "price": "חינם",
-      "priceValue": 0,
-      "url": "https://www.timeout.com/newyork/things-to-do/things-to-do-in-new-york-this-week"
-    },
-    {
-      "id": "nycforfree-2026-12-18-brooklyn-book-bodega",
-      "title": "Brooklyn Book Bodega – ספרים חינם",
-      "summary": "יום קהילה עם ספרים בחינם בברוקלין (18+, נדרש הרשמה מראש).",
-      "category": "תרבות",
-      "when": "שישי 15:00–17:00",
-      "date": "2026-12-18",
-      "where": "141 Flushing Ave, Brooklyn · רכבת/אוטובוס",
-      "price": "חינם",
-      "priceValue": 0,
-      "lat": 40.6993,
-      "lng": -73.9705,
-      "url": "https://nycforfree.co/events"
-    },
-    {
-      "id": "mommypoppins-2026-12-wreath-arsenal",
-      "title": "תערוכת זרים ב-Arsenal בסנטרל פארק",
-      "summary": "תערוכת זרי חג חינם, בימי חול, אפשר לשלב עם הליכה בפארק.",
-      "category": "תרבות",
-      "when": "ימי חול מ-9:00, עד 7.1",
-      "date": "2026-12-18",
-      "where": "The Arsenal, Central Park, 830 5th Ave, מנהטן · רכבת",
-      "price": "חינם",
-      "priceValue": 0,
-      "lat": 40.7677,
-      "lng": -73.9714,
-      "url": "https://mommypoppins.com/new-york-city-kids/fairs-festivals/30-free-holiday-events-for-families-and-kids-in-nyc"
-    },
     {
       "id": "thejewishmuseum-2026-12-19-free-saturday",
       "title": "שבת חינם במוזיאון היהודי",
@@ -166,6 +98,20 @@
       "lat": 40.6867,
       "lng": -73.9777,
       "url": "https://nycforfree.co/events"
+    },
+    {
+      "id": "nycforfree-2026-12-20-fifth-ave-holiday-open-streets",
+      "title": "Fifth Avenue Holiday Open Streets",
+      "summary": "שדרות Fifth סגורות לרכבים ביום ראשון, טיול בין חלונות הראווה של החג.",
+      "category": "יציאות",
+      "when": "ראשון 12:00–18:00",
+      "date": "2026-12-20",
+      "where": "Fifth Ave בין 48th ל-57th, מנהטן · אוטובוס",
+      "price": "חינם",
+      "priceValue": 0,
+      "lat": 40.7605,
+      "lng": -73.976,
+      "url": "https://www.nycforfree.co/"
     },
     {
       "id": "ikea-2026-12-21-sleeper-sofas",
@@ -278,6 +224,20 @@
       "url": "https://www.nycforfree.co/events"
     },
     {
+      "id": "secretnyc-2026-12-ongoing-transit-museum-holiday-train-show",
+      "title": "Holiday Train Show ב-Grand Central",
+      "summary": "תערוכת רכבות חג חינם של ה-Transit Museum, פתוחה עד סוף פברואר.",
+      "category": "תרבות",
+      "when": "עד 28.2.2027",
+      "date": "2026-12-28",
+      "where": "Grand Central, 42nd St & Park Ave, מנהטן · רכבת",
+      "price": "חינם",
+      "priceValue": 0,
+      "lat": 40.7527,
+      "lng": -73.9772,
+      "url": "https://secretnyc.co/best-things-to-do-nyc-december-2026/"
+    },
+    {
       "id": "nycforfree-2026-12-30-hudson-yards-carousel",
       "title": "קרוסלה ב-Hudson Yards – נסיעה חינם",
       "summary": "קרוסלת חג עם נסיעות חינם ליד ה-Vessel והאורות של Hudson Yards.",
@@ -304,6 +264,20 @@
       "lat": 40.758,
       "lng": -73.9855,
       "url": "https://mommypoppins.com/new-york-city-kids/fairs-festivals/30-free-holiday-events-for-families-and-kids-in-nyc"
+    },
+    {
+      "id": "secretnyc-2026-12-31-prospect-park-fireworks",
+      "title": "זיקוקי סילבסטר ב-Prospect Park",
+      "summary": "בידור חי ב-Grand Army Plaza מ-22:00 וזיקוקים בחצות, חינם (מומלץ להירשם).",
+      "category": "יציאות",
+      "when": "חמישי 22:00–00:00",
+      "date": "2026-12-31",
+      "where": "Grand Army Plaza, ברוקלין · רכבת",
+      "price": "חינם",
+      "priceValue": 0,
+      "lat": 40.6738,
+      "lng": -73.97,
+      "url": "https://secretnyc.co/new-years-eve-2026-parties-events-nyc/"
     },
     {
       "id": "ikea-2026-12-21-billy-bookcase",

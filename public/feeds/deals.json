@@ -1,116 +1,6 @@
 {
-  "updatedAt": "2026-12-20T11:10:08.506Z",
+  "updatedAt": "2026-12-21T11:10:00.232Z",
   "items": [
-    {
-      "id": "mybergen-2026-12-20-puffin-kwanzaa-jewelry",
-      "title": "סדנת תכשיטים בנושא קוואנזה ב-Puffin Cultural Forum",
-      "summary": "סדנת יצירה קצרה בטינק, תרומה מוצעת של 0; מומלץ להירשם מראש.",
-      "category": "תרבות",
-      "when": "ראשון 14:00",
-      "date": "2026-12-20",
-      "where": "Puffin Cultural Forum, 20 Puffin Way, Teaneck · 12 דק׳ נסיעה",
-      "price": "$10 תרומה מומלצת",
-      "priceValue": 10,
-      "lat": 40.8886,
-      "lng": -74.0116,
-      "url": "https://www.mybergen.com/bergen-county-nj-holiday-events/"
-    },
-    {
-      "id": "timeout-2026-12-ongoing-fad-market-dumbo",
-      "title": "FAD Market – שוק חג בדומבו",
-      "summary": "שוק מתנות ויוצרים בחינם ב-Empire Stores, פתוח עד 20 בדצמבר.",
-      "category": "יציאות",
-      "when": "עד 20.12",
-      "date": "2026-12-20",
-      "where": "Empire Stores, Dumbo, Brooklyn · רכבת F מהמנהטן",
-      "price": "חינם",
-      "priceValue": 0,
-      "lat": 40.7027,
-      "lng": -73.9893,
-      "url": "https://www.timeout.com/newyork/things-to-do/things-to-do-in-nyc-this-weekend"
-    },
-    {
-      "id": "timeout-2026-12-20-transit-museum-nostalgia-rides",
-      "title": "נסיעות נוסטלגיה ברכבות תחתית עתיקות",
-      "summary": "רכבות תחתית וינטאג' ב-Holiday Nostalgia Rides, במחיר כרטיס סאבוויי רגיל (גם ב-27.12).",
-      "category": "יציאות",
-      "when": "ראשון 10:00-17:00",
-      "date": "2026-12-20",
-      "where": "תחנת 2 Av–Houston St, Manhattan · רכבת/אוטובוס מניו ג'רזי",
-      "price": "$3 (כרטיס סאבוויי)",
-      "priceValue": 3,
-      "lat": 40.7236,
-      "lng": -73.99,
-      "url": "https://www.timeout.com/newyork/things-to-do/things-to-do-in-nyc-this-weekend"
-    },
-    {
-      "id": "nycforfree-2026-12-20-world-basketball-day",
-      "title": "World Basketball Day – אימוני כדורסל חינם",
-      "summary": "מפגשי כדורסל חינם בברוקלין, דרך טובה לזוז ולהכיר אנשים.",
-      "category": "ספורט",
-      "when": "ראשון–שני 9:00–18:00",
-      "date": "2026-12-20",
-      "where": "140 Flatbush Ave, Brooklyn · רכבת",
-      "price": "חינם",
-      "priceValue": 0,
-      "lat": 40.6867,
-      "lng": -73.9777,
-      "url": "https://nycforfree.co/events"
-    },
-    {
-      "id": "nycforfree-2026-12-20-fifth-ave-holiday-open-streets",
-      "title": "Fifth Avenue Holiday Open Streets",
-      "summary": "שדרות Fifth סגורות לרכבים ביום ראשון, טיול בין חלונות הראווה של החג.",
-      "category": "יציאות",
-      "when": "ראשון 12:00–18:00",
-      "date": "2026-12-20",
-      "where": "Fifth Ave בין 48th ל-57th, מנהטן · אוטובוס",
-      "price": "חינם",
-      "priceValue": 0,
-      "lat": 40.7605,
-      "lng": -73.976,
-      "url": "https://www.nycforfree.co/"
-    },
-    {
-      "id": "timeout-2026-12-ongoing-bryant-park-winter-village",
-      "title": "החלקה ב-Winter Village בבראיינט פארק",
-      "summary": "משטח החלקה חינם בכפר החורף ב-Bryant Park אם מביאים מחליקיים משלך; דוכנים וקפה בסביבה.",
-      "category": "ספורט",
-      "when": "עד 3.1.2027",
-      "where": "Bryant Park, Manhattan · אוטובוס ל-Port Authority",
-      "price": "חינם",
-      "priceValue": 0,
-      "lat": 40.7536,
-      "lng": -73.9832,
-      "url": "https://www.timeout.com/newyork/things-to-do/things-to-do-in-nyc-this-weekend",
-      "date": "2026-12-20"
-    },
-    {
-      "id": "timeout-2026-12-20-queer-holiday-makers-market",
-      "title": "Queer Holiday Makers Market",
-      "summary": "שוק יוצרים חגיגי בחנות הספרים והיין Gladys, כניסה חינם ואפשר לפגוש אנשים ולקנות מתנות קטנות.",
-      "category": "יציאות",
-      "when": "ראשון 20.12",
-      "date": "2026-12-20",
-      "where": "Gladys Books & Wine, 306 Malcolm X Blvd, הארלם · אוטובוס/רכבת",
-      "price": "חינם",
-      "priceValue": 0,
-      "url": "https://www.timeout.com/newyork/events-calendar/december-events-calendar"
-    },
-    {
-      "id": "timeout-2026-12-20-caribbean-holiday-market",
-      "title": "Caribbean Holiday Market",
-      "summary": "שוק חג קריבי בברוקלין עם אוכל ומלאכה, כניסה חופשית (היום האחרון).",
-      "category": "יציאות",
-      "when": "ראשון 11:00–18:00",
-      "date": "2026-12-20",
-      "where": "1399 Nostrand Ave, Brooklyn · כשעה מהבית בתחבורה ציבורית",
-      "price": "חינם",
-      "priceValue": 0,
-      "lat": 40.6469,
-      "lng": -73.9512,
-      "url": "https://www.timeout.com/newyork/things-to-do/things-to-do-in-new-york-this-week"
-    },
     {
       "id": "ikea-2026-12-21-sleeper-sofas",
       "title": "IKEA – 10% על ספות נפתחות",
@@ -178,6 +68,19 @@
       "lat": 40.7312,
       "lng": -73.9971,
       "url": "https://mommypoppins.com/new-york-city-kids/fairs-festivals/30-free-holiday-events-for-families-and-kids-in-nyc"
+    },
+    {
+      "id": "target-2026-12-24-circle-week-holiday",
+      "title": "Target Circle – 30% על קישוטים, נרות ומבצעי חג",
+      "summary": "עד 24.12: 30% הנחה על קישוטי חג, נעלי בית ועוד, וקנה 1 קבל 1 ב-50% על נרות נבחרים (חברי Circle).",
+      "category": "מבצעים",
+      "when": "עד 24.12",
+      "date": "2026-12-24",
+      "where": "Target (Paramus / Hackensack) ואונליין · 10 דק׳ נסיעה",
+      "price": "-30%",
+      "lat": 40.9445,
+      "lng": -74.0754,
+      "url": "https://www.target.com/c/target-circle-week/-/N-4xw74"
     },
     {
       "id": "nycforfree-2026-12-ongoing-ikea-brooklyn-freebies",
@@ -248,6 +151,20 @@
       "url": "https://www.timeout.com/newyork/things-to-do/things-to-do-in-new-york-this-week"
     },
     {
+      "id": "timeout-2026-12-27-transit-museum-nostalgia-rides",
+      "title": "נסיעות נוסטלגיה ברכבות תחתית עתיקות",
+      "summary": "רכבות וינטג׳ יוצאות מ-2 Av–Houston St ומ-96 St–2 Av ביום ראשון, תמורת מחיר סאבוויי רגיל.",
+      "category": "יציאות",
+      "when": "ראשון 27.12, 10:00–17:00",
+      "date": "2026-12-27",
+      "where": "2 Av–Houston St, Manhattan · אוטובוס + רכבת מהמנהטן",
+      "price": "$3 (כרטיס סאבוויי)",
+      "priceValue": 3,
+      "lat": 40.7229,
+      "lng": -73.9897,
+      "url": "https://www.timeout.com/newyork/things-to-do/things-to-do-in-nyc-this-weekend"
+    },
+    {
       "id": "secretnyc-2026-12-ongoing-transit-museum-holiday-train-show",
       "title": "Holiday Train Show ב-Grand Central",
       "summary": "תערוכת רכבות חג חינם של ה-Transit Museum, פתוחה עד סוף פברואר.",
@@ -260,6 +177,20 @@
       "lat": 40.7527,
       "lng": -73.9772,
       "url": "https://secretnyc.co/best-things-to-do-nyc-december-2026/"
+    },
+    {
+      "id": "nycforfree-2026-12-29-times-square-wishing-wall",
+      "title": "Wishing Wall לשנה החדשה בטיימס סקוור",
+      "summary": "קיר משאלות חינמי ב-TSQ Plaza בטיימס סקוור, פתוח עד 29.12 (סגור ב-25.12) – תצלום ופתק לשנת 2027.",
+      "category": "יציאות",
+      "when": "עד 29.12",
+      "date": "2026-12-29",
+      "where": "TSQ Plaza, Times Square, Manhattan · אוטובוס 20 דק׳ לפורט אותוריטי + רכבת",
+      "price": "חינם",
+      "priceValue": 0,
+      "lat": 40.758,
+      "lng": -73.9855,
+      "url": "https://www.nycforfree.co/events/new-years-eve-wishing-wall-times-square"
     },
     {
       "id": "nycforfree-2026-12-30-hudson-yards-carousel",
@@ -302,6 +233,32 @@
       "lat": 40.6738,
       "lng": -73.97,
       "url": "https://secretnyc.co/new-years-eve-2026-parties-events-nyc/"
+    },
+    {
+      "id": "njbg-2027-01-01-first-day-hike",
+      "title": "First Day Hike – טיול ראשון של השנה בגן הבוטני של NJ",
+      "summary": "טיול יום השנה החדשה בחינם בטבע, 1:00–3:30, איסוף מפה ב-Carriage House (סניף של כ-25 דק׳ נסיעה).",
+      "category": "ספורט",
+      "when": "שישי 1.1, 13:00",
+      "date": "2027-01-01",
+      "where": "NJ State Botanical Garden, Morris Rd, Ringwood · 30 דק׳ נסיעה",
+      "price": "חינם",
+      "priceValue": 0,
+      "lat": 41.1165,
+      "lng": -74.2967,
+      "url": "https://njbg.org/event/first-day-hike-at-njbg/"
+    },
+    {
+      "id": "target-2026-12-28-garmin-energizer",
+      "title": "Target – סוללות Energizer ב-$7.99 עד 2.1",
+      "summary": "מבצע Circle על סוללות Energizer ועוד קנה 1 קבל 1 ב-25% על כלי אחסון למטבח עד 26.12.",
+      "category": "מבצעים",
+      "when": "עד 2.1",
+      "date": "2027-01-02",
+      "where": "Target ואונליין",
+      "price": "$7.99",
+      "priceValue": 8,
+      "url": "https://www.target.com/c/target-circle-week/-/N-4xw74"
     },
     {
       "id": "ikea-2026-12-21-billy-bookcase",

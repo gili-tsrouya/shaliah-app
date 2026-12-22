@@ -1,46 +1,6 @@
 {
-  "updatedAt": "2026-12-21T11:10:00.232Z",
+  "updatedAt": "2026-12-22T11:10:06.112Z",
   "items": [
-    {
-      "id": "ikea-2026-12-21-sleeper-sofas",
-      "title": "IKEA – 10% על ספות נפתחות",
-      "summary": "הנחה לחברי IKEA Family (חינם להצטרפות) על ספות נפתחות, גם 15% על מיטות HEMNES.",
-      "category": "מבצעים",
-      "when": "עד 21 בדצמבר",
-      "date": "2026-12-21",
-      "where": "IKEA Elizabeth, NJ · כ-35 דק׳ נסיעה",
-      "price": "-10%",
-      "lat": 40.67,
-      "lng": -74.183,
-      "url": "https://www.ikea.com/us/en/offers/"
-    },
-    {
-      "id": "ikea-2026-12-21-hemnes-daybeds",
-      "title": "IKEA: 15% הנחה על מיטות יום HEMNES",
-      "summary": "מיטת יום שהופכת לספה/מיטה אורחים, בהנחה לחברי IKEA Family.",
-      "category": "מבצעים",
-      "when": "עד 21 בדצמבר",
-      "date": "2026-12-21",
-      "where": "IKEA Elizabeth · 25 דק׳ נסיעה",
-      "price": "-15%",
-      "lat": 40.654,
-      "lng": -74.184,
-      "url": "https://www.ikea.com/us/en/offers/"
-    },
-    {
-      "id": "timeout-2026-12-21-winter-ramble",
-      "title": "Winter Ramble בלינקולן סקוור",
-      "summary": "תהלוכת חורף חינם עם אורות ומוזיקה ליד לינקולן סנטר.",
-      "category": "יציאות",
-      "when": "שני 17:00–20:00",
-      "date": "2026-12-21",
-      "where": "Lincoln Square, מנהטן · אוטובוס/רכבת",
-      "price": "חינם",
-      "priceValue": 0,
-      "lat": 40.7736,
-      "lng": -73.9826,
-      "url": "https://www.timeout.com/newyork/things-to-do/things-to-do-in-nyc-this-weekend"
-    },
     {
       "id": "timeout-2026-12-ongoing-dyker-heights-lights",
       "title": "אורות חג ב-Dyker Heights",
@@ -179,6 +139,20 @@
       "url": "https://secretnyc.co/best-things-to-do-nyc-december-2026/"
     },
     {
+      "id": "nycforfree-2026-12-28-good-riddance-day",
+      "title": "Good Riddance Day בטיימס סקוור",
+      "summary": "מנהג שנתי: נפרדים מזיכרונות רעים של השנה שעברה, בחוץ ובחינם.",
+      "category": "יציאות",
+      "when": "שני 11:00",
+      "date": "2026-12-28",
+      "where": "Times Square, מנהטן · אוטובוס מ-Port Authority",
+      "price": "חינם",
+      "priceValue": 0,
+      "lat": 40.758,
+      "lng": -73.9855,
+      "url": "https://www.nycforfree.co/events/good-riddance-day-times-square"
+    },
+    {
       "id": "nycforfree-2026-12-29-times-square-wishing-wall",
       "title": "Wishing Wall לשנה החדשה בטיימס סקוור",
       "summary": "קיר משאלות חינמי ב-TSQ Plaza בטיימס סקוור, פתוח עד 29.12 (סגור ב-25.12) – תצלום ופתק לשנת 2027.",
@@ -247,26 +221,17 @@
       "url": "https://www.target.com/c/target-circle-week/-/N-4xw74"
     },
     {
-      "id": "ikea-2026-12-21-billy-bookcase",
-      "title": "IKEA: ספריית BILLY לבנה ב-$65 במקום $79",
-      "summary": "ספריית BILLY לבנה ב-$65 במקום $79 עבור חברי IKEA Family (חינם להצטרפות), עד 10.1.27.",
+      "id": "ikea-2027-01-19-sofas-armchairs",
+      "title": "IKEA – עד 40% על ספות וכורסאות",
+      "summary": "מבצע על ספות וכורסאות נבחרות, ועוד עד 50% על שטיחים וטקסטיל לדירה חדשה.",
       "category": "מבצעים",
-      "when": "עד 10.1.2027",
-      "where": "IKEA, Elizabeth NJ / אונליין",
-      "price": "$65",
-      "priceValue": 65,
-      "url": "https://www.ikea.com/us/en/offers/"
-    },
-    {
-      "id": "ikea-2026-12-21-dining-chairs",
-      "title": "IKEA: 20% הנחה על כל כיסאות האוכל",
-      "summary": "מבצע לחברי IKEA Family על כיסאות אוכל, שווה לריהוט דירה בזול.",
-      "category": "מבצעים",
-      "when": "בתוקף עכשיו",
-      "where": "IKEA Elizabeth / Paramus · 20-25 דק׳ נסיעה",
-      "price": "-20%",
-      "lat": 40.654,
-      "lng": -74.184,
+      "when": "עד 19 בינואר",
+      "date": "2027-01-19",
+      "where": "IKEA Elizabeth, NJ · כ-35 דק׳ נסיעה",
+      "price": "-40%",
+      "priceValue": 300,
+      "lat": 40.67,
+      "lng": -74.183,
       "url": "https://www.ikea.com/us/en/offers/"
     },
     {

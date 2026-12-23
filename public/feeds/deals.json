@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T11:10:06.112Z",
+  "updatedAt": "2026-12-23T11:10:26.172Z",
   "items": [
     {
       "id": "timeout-2026-12-ongoing-dyker-heights-lights",
@@ -7,12 +7,40 @@
       "summary": "שכונה בברוקלין שבה הבתים מקושטים בתאורה מרהיבה, טיול ערב חינם.",
       "category": "יציאות",
       "when": "כל ערב עד סוף החגים",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "where": "Dyker Heights, Brooklyn · כשעה וחצי בתחבורה ציבורית",
       "price": "חינם",
       "priceValue": 0,
       "lat": 40.619,
       "lng": -74.0115,
+      "url": "https://www.timeout.com/newyork/things-to-do/things-to-do-in-new-york-this-week"
+    },
+    {
+      "id": "nycforfree-2026-12-23-sing-for-hope-concerts",
+      "title": "קונצרטי חג של Sing for Hope בתחנות",
+      "summary": "קונצרטים חיים בחינם בין 16:00 ל-18:00 ב-Penn Station, Oculus ו-Port Authority, נוח בדרך הביתה.",
+      "category": "תרבות",
+      "when": "עד 30.12, בדרך כלל 16:00-18:00 (Moynihan)",
+      "where": "Penn Station / Port Authority, Manhattan · ישירות מ-NJ Transit",
+      "price": "חינם",
+      "priceValue": 0,
+      "lat": 40.7506,
+      "lng": -73.9935,
+      "url": "https://nycforfree.co/events",
+      "date": "2026-12-23"
+    },
+    {
+      "id": "bryantpark-2026-12-23-winter-village-skating",
+      "title": "החלקה על קרח ב-Bryant Park Winter Village",
+      "summary": "המסלול חינם אם מביאים מגלשיים משלכם, ליד דוכני חג — ערב נעים במנהטן.",
+      "category": "יציאות",
+      "when": "יומי עד 28.2.2027",
+      "date": "2026-12-23",
+      "where": "Bryant Park, Midtown Manhattan · אוטובוס/רכבת ל-NYC",
+      "price": "חינם (עם מגלשיים משלך)",
+      "priceValue": 0,
+      "lat": 40.7536,
+      "lng": -73.9832,
       "url": "https://www.timeout.com/newyork/things-to-do/things-to-do-in-new-york-this-week"
     },
     {
@@ -30,39 +58,12 @@
       "url": "https://mommypoppins.com/new-york-city-kids/fairs-festivals/30-free-holiday-events-for-families-and-kids-in-nyc"
     },
     {
-      "id": "target-2026-12-24-circle-week-holiday",
-      "title": "Target Circle – 30% על קישוטים, נרות ומבצעי חג",
-      "summary": "עד 24.12: 30% הנחה על קישוטי חג, נעלי בית ועוד, וקנה 1 קבל 1 ב-50% על נרות נבחרים (חברי Circle).",
-      "category": "מבצעים",
-      "when": "עד 24.12",
-      "date": "2026-12-24",
-      "where": "Target (Paramus / Hackensack) ואונליין · 10 דק׳ נסיעה",
-      "price": "-30%",
-      "lat": 40.9445,
-      "lng": -74.0754,
-      "url": "https://www.target.com/c/target-circle-week/-/N-4xw74"
-    },
-    {
-      "id": "nycforfree-2026-12-ongoing-ikea-brooklyn-freebies",
-      "title": "IKEA Brooklyn – 24 Days of Freebies",
-      "summary": "מתנות חינם ל-25 חברי IKEA Family הראשונים בכל בוקר עד 25 בדצמבר.",
-      "category": "מבצעים",
-      "when": "כל בוקר 10:00-11:30",
-      "date": "2026-12-25",
-      "where": "IKEA, 1 Beard St, Brooklyn",
-      "price": "חינם",
-      "priceValue": 0,
-      "lat": 40.6748,
-      "lng": -74.015,
-      "url": "https://nycforfree.co/events"
-    },
-    {
       "id": "mommypoppins-2026-12-ongoing-grand-central-holiday-train-show",
       "title": "Holiday Train Show ב-Grand Central",
       "summary": "רכבת מיניאטורית חשמלית שחולפת על פני אתרי העיר, בתוך התחנה המפורסמת.",
       "category": "תרבות",
-      "when": "כל יום עד 18.2.2027 (סגור ב-25.12)",
-      "date": "2026-12-25",
+      "when": "יומי, סגור ב-25.12",
+      "date": "2026-12-26",
       "where": "Grand Central Terminal, Midtown · אוטובוס/רכבת ל-NYC",
       "price": "חינם",
       "priceValue": 0,
@@ -118,25 +119,11 @@
       "when": "ראשון 27.12, 10:00–17:00",
       "date": "2026-12-27",
       "where": "2 Av–Houston St, Manhattan · אוטובוס + רכבת מהמנהטן",
-      "price": "$3 (כרטיס סאבוויי)",
+      "price": "$3 (נסיעת סאבוויי)",
       "priceValue": 3,
       "lat": 40.7229,
       "lng": -73.9897,
       "url": "https://www.timeout.com/newyork/things-to-do/things-to-do-in-nyc-this-weekend"
-    },
-    {
-      "id": "secretnyc-2026-12-ongoing-transit-museum-holiday-train-show",
-      "title": "Holiday Train Show ב-Grand Central",
-      "summary": "תערוכת רכבות חג חינם של ה-Transit Museum, פתוחה עד סוף פברואר.",
-      "category": "תרבות",
-      "when": "עד 28.2.2027",
-      "date": "2026-12-28",
-      "where": "Grand Central, 42nd St & Park Ave, מנהטן · רכבת",
-      "price": "חינם",
-      "priceValue": 0,
-      "lat": 40.7527,
-      "lng": -73.9772,
-      "url": "https://secretnyc.co/best-things-to-do-nyc-december-2026/"
     },
     {
       "id": "nycforfree-2026-12-28-good-riddance-day",
@@ -199,33 +186,21 @@
       "title": "זיקוקי סילבסטר ב-Prospect Park",
       "summary": "בידור חי ב-Grand Army Plaza מ-22:00 וזיקוקים בחצות, חינם (מומלץ להירשם).",
       "category": "יציאות",
-      "when": "חמישי 22:00–00:00",
+      "when": "חמישי 22:00 מוזיקה, חצות זיקוקים",
       "date": "2026-12-31",
       "where": "Grand Army Plaza, ברוקלין · רכבת",
       "price": "חינם",
       "priceValue": 0,
       "lat": 40.6738,
       "lng": -73.97,
-      "url": "https://secretnyc.co/new-years-eve-2026-parties-events-nyc/"
-    },
-    {
-      "id": "target-2026-12-28-garmin-energizer",
-      "title": "Target – סוללות Energizer ב-$7.99 עד 2.1",
-      "summary": "מבצע Circle על סוללות Energizer ועוד קנה 1 קבל 1 ב-25% על כלי אחסון למטבח עד 26.12.",
-      "category": "מבצעים",
-      "when": "עד 2.1",
-      "date": "2027-01-02",
-      "where": "Target ואונליין",
-      "price": "$7.99",
-      "priceValue": 8,
-      "url": "https://www.target.com/c/target-circle-week/-/N-4xw74"
+      "url": "https://mommypoppins.com/new-york-city-kids/fairs-festivals/30-free-holiday-events-for-families-and-kids-in-nyc"
     },
     {
       "id": "ikea-2027-01-19-sofas-armchairs",
-      "title": "IKEA – עד 40% על ספות וכורסאות",
+      "title": "IKEA Winter Sale: עד 40% על ספות ו-50% על שטיחים",
       "summary": "מבצע על ספות וכורסאות נבחרות, ועוד עד 50% על שטיחים וטקסטיל לדירה חדשה.",
       "category": "מבצעים",
-      "when": "עד 19 בינואר",
+      "when": "עד 19.1",
       "date": "2027-01-19",
       "where": "IKEA Elizabeth, NJ · כ-35 דק׳ נסיעה",
       "price": "-40%",
@@ -233,19 +208,6 @@
       "lat": 40.67,
       "lng": -74.183,
       "url": "https://www.ikea.com/us/en/offers/"
-    },
-    {
-      "id": "nycforfree-2026-12-sing-for-hope-concerts",
-      "title": "קונצרטי חג של Sing for Hope בתחנות",
-      "summary": "קונצרטים חיים בחינם בין 16:00 ל-18:00 ב-Penn Station, Oculus ו-Port Authority, נוח בדרך הביתה.",
-      "category": "תרבות",
-      "when": "עד 30.12, 16:00-18:00",
-      "where": "Penn Station / Port Authority, Manhattan · ישירות מ-NJ Transit",
-      "price": "חינם",
-      "priceValue": 0,
-      "lat": 40.7506,
-      "lng": -73.9935,
-      "url": "https://nycforfree.co/events"
     }
   ]
 }

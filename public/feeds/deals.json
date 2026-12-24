@@ -1,48 +1,6 @@
 {
-  "updatedAt": "2026-12-23T11:10:26.172Z",
+  "updatedAt": "2026-12-24T11:10:14.617Z",
   "items": [
-    {
-      "id": "timeout-2026-12-ongoing-dyker-heights-lights",
-      "title": "אורות חג ב-Dyker Heights",
-      "summary": "שכונה בברוקלין שבה הבתים מקושטים בתאורה מרהיבה, טיול ערב חינם.",
-      "category": "יציאות",
-      "when": "כל ערב עד סוף החגים",
-      "date": "2026-12-23",
-      "where": "Dyker Heights, Brooklyn · כשעה וחצי בתחבורה ציבורית",
-      "price": "חינם",
-      "priceValue": 0,
-      "lat": 40.619,
-      "lng": -74.0115,
-      "url": "https://www.timeout.com/newyork/things-to-do/things-to-do-in-new-york-this-week"
-    },
-    {
-      "id": "nycforfree-2026-12-23-sing-for-hope-concerts",
-      "title": "קונצרטי חג של Sing for Hope בתחנות",
-      "summary": "קונצרטים חיים בחינם בין 16:00 ל-18:00 ב-Penn Station, Oculus ו-Port Authority, נוח בדרך הביתה.",
-      "category": "תרבות",
-      "when": "עד 30.12, בדרך כלל 16:00-18:00 (Moynihan)",
-      "where": "Penn Station / Port Authority, Manhattan · ישירות מ-NJ Transit",
-      "price": "חינם",
-      "priceValue": 0,
-      "lat": 40.7506,
-      "lng": -73.9935,
-      "url": "https://nycforfree.co/events",
-      "date": "2026-12-23"
-    },
-    {
-      "id": "bryantpark-2026-12-23-winter-village-skating",
-      "title": "החלקה על קרח ב-Bryant Park Winter Village",
-      "summary": "המסלול חינם אם מביאים מגלשיים משלכם, ליד דוכני חג — ערב נעים במנהטן.",
-      "category": "יציאות",
-      "when": "יומי עד 28.2.2027",
-      "date": "2026-12-23",
-      "where": "Bryant Park, Midtown Manhattan · אוטובוס/רכבת ל-NYC",
-      "price": "חינם (עם מגלשיים משלך)",
-      "priceValue": 0,
-      "lat": 40.7536,
-      "lng": -73.9832,
-      "url": "https://www.timeout.com/newyork/things-to-do/things-to-do-in-new-york-this-week"
-    },
     {
       "id": "mommypoppins-2026-12-24-washington-square-caroling",
       "title": "שירת קרולים מתחת לקשת ב-Washington Square",
@@ -56,6 +14,34 @@
       "lat": 40.7312,
       "lng": -73.9971,
       "url": "https://mommypoppins.com/new-york-city-kids/fairs-festivals/30-free-holiday-events-for-families-and-kids-in-nyc"
+    },
+    {
+      "id": "nycforfree-2026-12-23-sing-for-hope-concerts",
+      "title": "קונצרטי חג של Sing for Hope בתחנות",
+      "summary": "קונצרטים חיים בחינם בין 16:00 ל-18:00 ב-Penn Station, Oculus ו-Port Authority, נוח בדרך הביתה.",
+      "category": "תרבות",
+      "when": "עד 30.12, 16:00-18:00",
+      "where": "Penn Station / Port Authority, Manhattan · ישירות מ-NJ Transit",
+      "price": "חינם",
+      "priceValue": 0,
+      "lat": 40.7506,
+      "lng": -73.9935,
+      "url": "https://nycforfree.co/events",
+      "date": "2026-12-24"
+    },
+    {
+      "id": "bryantpark-2026-12-23-winter-village-skating",
+      "title": "החלקה על קרח ב-Bryant Park Winter Village",
+      "summary": "המסלול חינם אם מביאים מגלשיים משלכם, ליד דוכני חג — ערב נעים במנהטן.",
+      "category": "יציאות",
+      "when": "כל יום עד 3.1",
+      "date": "2026-12-24",
+      "where": "Bryant Park, Midtown Manhattan · אוטובוס/רכבת ל-NYC",
+      "price": "חינם (עם מגלשיים משלך)",
+      "priceValue": 0,
+      "lat": 40.7536,
+      "lng": -73.9832,
+      "url": "https://www.timeout.com/newyork/things-to-do/things-to-do-in-new-york-this-week"
     },
     {
       "id": "mommypoppins-2026-12-ongoing-grand-central-holiday-train-show",
@@ -126,6 +112,20 @@
       "url": "https://www.timeout.com/newyork/things-to-do/things-to-do-in-nyc-this-weekend"
     },
     {
+      "id": "nycforfree-2026-12-27-tuna-cut-show",
+      "title": "Tuna Cut Show בברוקלין",
+      "summary": "מופע חינם בשבת אחה״צ, אפשר לבוא לבד ולהכיר אנשים.",
+      "category": "תרבות",
+      "when": "ראשון 14:00-16:00",
+      "date": "2026-12-27",
+      "where": "934 3rd Ave, Brooklyn · תחבורה ציבורית",
+      "price": "חינם",
+      "priceValue": 0,
+      "lat": 40.6573,
+      "lng": -74.0035,
+      "url": "https://nycforfree.co/events"
+    },
+    {
       "id": "nycforfree-2026-12-28-good-riddance-day",
       "title": "Good Riddance Day בטיימס סקוור",
       "summary": "מנהג שנתי: נפרדים מזיכרונות רעים של השנה שעברה, בחוץ ובחינם.",
@@ -194,6 +194,20 @@
       "lat": 40.6738,
       "lng": -73.97,
       "url": "https://mommypoppins.com/new-york-city-kids/fairs-festivals/30-free-holiday-events-for-families-and-kids-in-nyc"
+    },
+    {
+      "id": "timeout-2026-12-31-nye-market-party",
+      "title": "מסיבת סילבסטר ב-Time Out Market",
+      "summary": "מסיבה עם DJ, אוכל ובארים בשוק בדמבו, בכניסה חופשית לפי Time Out (חלק מהמסיבות בשוק בתשלום, כדאי לוודא).",
+      "category": "יציאות",
+      "when": "חמישי 31.12 בערב",
+      "date": "2026-12-31",
+      "where": "Time Out Market, 55 Water St, Brooklyn · אוטובוס + רכבת",
+      "price": "חינם",
+      "priceValue": 0,
+      "lat": 40.7033,
+      "lng": -73.9906,
+      "url": "https://www.timeout.com/time-out-market-new-york/things-to-do/shows-events"
     },
     {
       "id": "ikea-2027-01-19-sofas-armchairs",

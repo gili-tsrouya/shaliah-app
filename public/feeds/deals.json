@@ -1,48 +1,6 @@
 {
-  "updatedAt": "2026-12-24T11:10:14.617Z",
+  "updatedAt": "2026-12-25T11:10:29.659Z",
   "items": [
-    {
-      "id": "mommypoppins-2026-12-24-washington-square-caroling",
-      "title": "שירת קרולים מתחת לקשת ב-Washington Square",
-      "summary": "קוורטט כלי נשיבה מוביל שירה משותפת בגריניץ' וילג', בחינם.",
-      "category": "יציאות",
-      "when": "חמישי 17:00-18:00",
-      "date": "2026-12-24",
-      "where": "Washington Square Arch, Greenwich Village · אוטובוס + PATH",
-      "price": "חינם",
-      "priceValue": 0,
-      "lat": 40.7312,
-      "lng": -73.9971,
-      "url": "https://mommypoppins.com/new-york-city-kids/fairs-festivals/30-free-holiday-events-for-families-and-kids-in-nyc"
-    },
-    {
-      "id": "nycforfree-2026-12-23-sing-for-hope-concerts",
-      "title": "קונצרטי חג של Sing for Hope בתחנות",
-      "summary": "קונצרטים חיים בחינם בין 16:00 ל-18:00 ב-Penn Station, Oculus ו-Port Authority, נוח בדרך הביתה.",
-      "category": "תרבות",
-      "when": "עד 30.12, 16:00-18:00",
-      "where": "Penn Station / Port Authority, Manhattan · ישירות מ-NJ Transit",
-      "price": "חינם",
-      "priceValue": 0,
-      "lat": 40.7506,
-      "lng": -73.9935,
-      "url": "https://nycforfree.co/events",
-      "date": "2026-12-24"
-    },
-    {
-      "id": "bryantpark-2026-12-23-winter-village-skating",
-      "title": "החלקה על קרח ב-Bryant Park Winter Village",
-      "summary": "המסלול חינם אם מביאים מגלשיים משלכם, ליד דוכני חג — ערב נעים במנהטן.",
-      "category": "יציאות",
-      "when": "כל יום עד 3.1",
-      "date": "2026-12-24",
-      "where": "Bryant Park, Midtown Manhattan · אוטובוס/רכבת ל-NYC",
-      "price": "חינם (עם מגלשיים משלך)",
-      "priceValue": 0,
-      "lat": 40.7536,
-      "lng": -73.9832,
-      "url": "https://www.timeout.com/newyork/things-to-do/things-to-do-in-new-york-this-week"
-    },
     {
       "id": "mommypoppins-2026-12-ongoing-grand-central-holiday-train-show",
       "title": "Holiday Train Show ב-Grand Central",
@@ -70,6 +28,34 @@
       "lat": 40.7853,
       "lng": -73.957,
       "url": "https://www.thejewishmuseum.org/visit"
+    },
+    {
+      "id": "bryantpark-2026-12-23-winter-village-skating",
+      "title": "החלקה על קרח ב-Bryant Park Winter Village",
+      "summary": "המסלול חינם אם מביאים מגלשיים משלכם, ליד דוכני חג — ערב נעים במנהטן.",
+      "category": "יציאות",
+      "when": "עד 3.1, 08:00-23:00",
+      "date": "2026-12-26",
+      "where": "Bryant Park, Midtown Manhattan · אוטובוס/רכבת ל-NYC",
+      "price": "חינם (עם מגלשיים משלך)",
+      "priceValue": 0,
+      "lat": 40.7536,
+      "lng": -73.9832,
+      "url": "https://www.timeout.com/newyork/things-to-do/things-to-do-in-new-york-this-week"
+    },
+    {
+      "id": "nycforfree-2026-12-26-guadalupe-maravilla-synod-hall",
+      "title": "תערוכה של Guadalupe Maravilla בקתדרלת St. John the Divine",
+      "summary": "תערוכה חינמית באולם Synod Hall, פתוחה עד 30.12 ושוב מ-3.1 — תרבות בחינם בצפון מנהטן.",
+      "category": "תרבות",
+      "when": "עד 30.12, ושוב 3-8.1",
+      "date": "2026-12-26",
+      "where": "Cathedral of St. John the Divine, Manhattan · אוטובוס + סאבוויי",
+      "price": "חינם",
+      "priceValue": 0,
+      "lat": 40.8038,
+      "lng": -73.9619,
+      "url": "https://www.timeout.com/newyork/events-calendar/december-events-calendar"
     },
     {
       "id": "nycforfree-2026-12-27-eastwest-free-matcha",
@@ -126,6 +112,20 @@
       "url": "https://nycforfree.co/events"
     },
     {
+      "id": "nycforfree-2026-12-27-still-good-free-shop",
+      "title": "Still Good Free Shop בברוקלין",
+      "summary": "חנות חינמית שבה לוקחים מה שצריך בלי תשלום, טוב לציוד לדירה.",
+      "category": "מבצעים",
+      "when": "ראשון 11:00-14:00",
+      "date": "2026-12-27",
+      "where": "1476 Fulton Street, Brooklyn · סאבוויי",
+      "price": "חינם",
+      "priceValue": 0,
+      "lat": 40.6797,
+      "lng": -73.9418,
+      "url": "https://www.nycforfree.co/events"
+    },
+    {
       "id": "nycforfree-2026-12-28-good-riddance-day",
       "title": "Good Riddance Day בטיימס סקוור",
       "summary": "מנהג שנתי: נפרדים מזיכרונות רעים של השנה שעברה, בחוץ ובחינם.",
@@ -138,6 +138,20 @@
       "lat": 40.758,
       "lng": -73.9855,
       "url": "https://www.nycforfree.co/events/good-riddance-day-times-square"
+    },
+    {
+      "id": "nycforfree-2026-12-23-sing-for-hope-concerts",
+      "title": "קונצרטי חג של Sing for Hope בתחנות",
+      "summary": "קונצרטים חיים בחינם בין 16:00 ל-18:00 ב-Penn Station, Oculus ו-Port Authority, נוח בדרך הביתה.",
+      "category": "תרבות",
+      "when": "עד 30.12, 16:00-18:00",
+      "where": "Penn Station / Port Authority, Manhattan · ישירות מ-NJ Transit",
+      "price": "חינם",
+      "priceValue": 0,
+      "lat": 40.7506,
+      "lng": -73.9935,
+      "url": "https://nycforfree.co/events",
+      "date": "2026-12-28"
     },
     {
       "id": "nycforfree-2026-12-29-times-square-wishing-wall",
@@ -154,6 +168,20 @@
       "url": "https://www.nycforfree.co/events/new-years-eve-wishing-wall-times-square"
     },
     {
+      "id": "nycforfree-2026-12-29-momos-pastry-free-mochi",
+      "title": "מוצ׳י חינם בפתיחת Momo's Pastry",
+      "summary": "המאפייה החדשה בפלאשינג מחלקת 1,000 מוצ׳י בימי הפתיחה.",
+      "category": "אוכל",
+      "when": "עד יום ג׳ 29.12",
+      "date": "2026-12-29",
+      "where": "135-20 Roosevelt Ave, Flushing · סאבוויי 7",
+      "price": "חינם",
+      "priceValue": 0,
+      "lat": 40.7595,
+      "lng": -73.83,
+      "url": "https://www.nycforfree.co/events"
+    },
+    {
       "id": "nycforfree-2026-12-30-hudson-yards-carousel",
       "title": "קרוסלה ב-Hudson Yards – נסיעה חינם",
       "summary": "קרוסלת חג עם נסיעות חינם ליד ה-Vessel והאורות של Hudson Yards.",
@@ -166,6 +194,20 @@
       "lat": 40.7539,
       "lng": -74.0011,
       "url": "https://nycforfree.co/events"
+    },
+    {
+      "id": "tribester-2026-12-30-njr-east-village-run",
+      "title": "ריצה קבוצתית של Jewish young adults באיסט וילג׳",
+      "summary": "ריצת ערב של NJR, קבוצת ריצה יהודית לגילאי 20-30, יוצאים מ-Fortuna NYC ומכירים אנשים.",
+      "category": "קהילה",
+      "when": "רביעי 18:30",
+      "date": "2026-12-30",
+      "where": "Fortuna NYC, East Village · אוטובוס + PATH",
+      "price": "חינם",
+      "priceValue": 0,
+      "lat": 40.7265,
+      "lng": -73.9815,
+      "url": "https://tribester.com/nyc"
     },
     {
       "id": "mommypoppins-2026-12-31-times-square-rockin-eve",
@@ -210,9 +252,37 @@
       "url": "https://www.timeout.com/time-out-market-new-york/things-to-do/shows-events"
     },
     {
+      "id": "tribester-2027-01-01-new-years-shabbat-roosevelt-island",
+      "title": "ארוחת שבת של השנה החדשה ברוזוולט איילנד",
+      "summary": "ערב שבת חינמי לצעירים יהודים בתחילת 2027, דרך טובה לפגוש אנשים.",
+      "category": "קהילה",
+      "when": "שישי 1.1, 18:00",
+      "date": "2027-01-01",
+      "where": "Roosevelt Island (מקום מדויק ברישום) · כשעה מ-NJ",
+      "price": "חינם",
+      "priceValue": 0,
+      "lat": 40.7615,
+      "lng": -73.95,
+      "url": "https://tribester.com/nyc"
+    },
+    {
+      "id": "tribester-2027-01-08-friday-night-hub-emanu-el",
+      "title": "Friday Night Hub ב-Temple Emanu-El",
+      "summary": "ערב שישי חינמי לצעירים יהודים באפר איסט סייד.",
+      "category": "קהילה",
+      "when": "שישי 8.1, 20:00",
+      "date": "2027-01-08",
+      "where": "Temple Emanu-El, Upper East Side · אוטובוס + סאבוויי",
+      "price": "חינם",
+      "priceValue": 0,
+      "lat": 40.7745,
+      "lng": -73.9667,
+      "url": "https://tribester.com/nyc"
+    },
+    {
       "id": "ikea-2027-01-19-sofas-armchairs",
       "title": "IKEA Winter Sale: עד 40% על ספות ו-50% על שטיחים",
-      "summary": "מבצע על ספות וכורסאות נבחרות, ועוד עד 50% על שטיחים וטקסטיל לדירה חדשה.",
+      "summary": "מבצע החורף של IKEA עד 19.1.2027: עד 40% על ספות ומיטות, עד 50% על שטיחים ודקור, ועוד 10% לחברי IKEA Family.",
       "category": "מבצעים",
       "when": "עד 19.1",
       "date": "2027-01-19",

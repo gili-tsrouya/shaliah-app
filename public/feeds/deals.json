@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T11:10:29.659Z",
+  "updatedAt": "2026-12-26T11:10:09.115Z",
   "items": [
     {
       "id": "mommypoppins-2026-12-ongoing-grand-central-holiday-train-show",
@@ -56,6 +56,19 @@
       "lat": 40.8038,
       "lng": -73.9619,
       "url": "https://www.timeout.com/newyork/events-calendar/december-events-calendar"
+    },
+    {
+      "id": "meetup-2026-12-26-campgaw-mountain-hike",
+      "title": "טיול ב-Campgaw Mountain County Park (Meetup)",
+      "summary": "טיול קבוצתי בחורף בפארק קרוב לבית, דרך טובה להכיר אנשים ולצאת לטבע.",
+      "category": "ספורט",
+      "when": "שבת 09:30",
+      "date": "2026-12-26",
+      "where": "Campgaw Mountain County Park, Mahwah · כ-20 דק׳ נסיעה",
+      "price": "לא צוין באתר",
+      "lat": 41.0356,
+      "lng": -74.1894,
+      "url": "https://www.meetup.com/njr-adirondack-mountain-club/events/317914443/"
     },
     {
       "id": "nycforfree-2026-12-27-eastwest-free-matcha",
@@ -124,6 +137,19 @@
       "lat": 40.6797,
       "lng": -73.9418,
       "url": "https://www.nycforfree.co/events"
+    },
+    {
+      "id": "meetup-2026-12-27-rifle-camp-park-winter-hike",
+      "title": "טיול חורף ב-Rifle Camp Park (Meetup)",
+      "summary": "טיול קבוצתי קצר בפארק ליד פטרסון; כרגע ברשימת המתנה, אפשר להירשם.",
+      "category": "ספורט",
+      "when": "ראשון 11:00",
+      "date": "2026-12-27",
+      "where": "Rifle Camp Park, Woodland Park · כ-15 דק׳ נסיעה",
+      "price": "לא צוין באתר",
+      "lat": 40.8888,
+      "lng": -74.2005,
+      "url": "https://www.meetup.com/gilligansadventures/events/317566781/"
     },
     {
       "id": "nycforfree-2026-12-28-good-riddance-day",
@@ -266,6 +292,20 @@
       "url": "https://tribester.com/nyc"
     },
     {
+      "id": "thejewishmuseum-2027-01-02-free-saturday",
+      "title": "The Jewish Museum – שבת חינם",
+      "summary": "כניסה חינם בשבת, 11:00–18:00, ליד סנטרל פארק.",
+      "category": "תרבות",
+      "when": "שבת 11:00–18:00",
+      "date": "2027-01-02",
+      "where": "The Jewish Museum, 1109 5th Ave, מנהטן · אוטובוס/רכבת",
+      "price": "חינם",
+      "priceValue": 0,
+      "lat": 40.7853,
+      "lng": -73.957,
+      "url": "https://www.thejewishmuseum.org/visit"
+    },
+    {
       "id": "tribester-2027-01-08-friday-night-hub-emanu-el",
       "title": "Friday Night Hub ב-Temple Emanu-El",
       "summary": "ערב שישי חינמי לצעירים יהודים באפר איסט סייד.",
@@ -277,6 +317,20 @@
       "priceValue": 0,
       "lat": 40.7745,
       "lng": -73.9667,
+      "url": "https://tribester.com/nyc"
+    },
+    {
+      "id": "tribester-2027-01-09-young-members-bagel-brunch-emanu-el",
+      "title": "ברנץ׳ בייגלס לחברים צעירים ב-Temple Emanu-El",
+      "summary": "ברנץ׳ חינם לצעירים יהודים באפר איסט סייד, הזדמנות להכיר אנשים.",
+      "category": "קהילה",
+      "when": "שבת 12:30",
+      "date": "2027-01-09",
+      "where": "Temple Emanu-El, מנהטן · אוטובוס/רכבת",
+      "price": "חינם",
+      "priceValue": 0,
+      "lat": 40.7752,
+      "lng": -73.9647,
       "url": "https://tribester.com/nyc"
     },
     {

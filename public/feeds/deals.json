@@ -1,75 +1,6 @@
 {
-  "updatedAt": "2026-12-26T11:10:09.115Z",
+  "updatedAt": "2026-12-27T11:10:07.633Z",
   "items": [
-    {
-      "id": "mommypoppins-2026-12-ongoing-grand-central-holiday-train-show",
-      "title": "Holiday Train Show ב-Grand Central",
-      "summary": "רכבת מיניאטורית חשמלית שחולפת על פני אתרי העיר, בתוך התחנה המפורסמת.",
-      "category": "תרבות",
-      "when": "יומי, סגור ב-25.12",
-      "date": "2026-12-26",
-      "where": "Grand Central Terminal, Midtown · אוטובוס/רכבת ל-NYC",
-      "price": "חינם",
-      "priceValue": 0,
-      "lat": 40.7527,
-      "lng": -73.9772,
-      "url": "https://mommypoppins.com/new-york-city-kids/fairs-festivals/30-free-holiday-events-for-families-and-kids-in-nyc"
-    },
-    {
-      "id": "thejewishmuseum-2026-12-26-free-saturday",
-      "title": "The Jewish Museum – שבת חינם",
-      "summary": "כניסה חינם כל שבת, 11:00–18:00, ליד סנטרל פארק.",
-      "category": "תרבות",
-      "when": "שבת 11:00–18:00",
-      "date": "2026-12-26",
-      "where": "The Jewish Museum, 1109 5th Ave, מנהטן · אוטובוס/רכבת",
-      "price": "חינם",
-      "priceValue": 0,
-      "lat": 40.7853,
-      "lng": -73.957,
-      "url": "https://www.thejewishmuseum.org/visit"
-    },
-    {
-      "id": "bryantpark-2026-12-23-winter-village-skating",
-      "title": "החלקה על קרח ב-Bryant Park Winter Village",
-      "summary": "המסלול חינם אם מביאים מגלשיים משלכם, ליד דוכני חג — ערב נעים במנהטן.",
-      "category": "יציאות",
-      "when": "עד 3.1, 08:00-23:00",
-      "date": "2026-12-26",
-      "where": "Bryant Park, Midtown Manhattan · אוטובוס/רכבת ל-NYC",
-      "price": "חינם (עם מגלשיים משלך)",
-      "priceValue": 0,
-      "lat": 40.7536,
-      "lng": -73.9832,
-      "url": "https://www.timeout.com/newyork/things-to-do/things-to-do-in-new-york-this-week"
-    },
-    {
-      "id": "nycforfree-2026-12-26-guadalupe-maravilla-synod-hall",
-      "title": "תערוכה של Guadalupe Maravilla בקתדרלת St. John the Divine",
-      "summary": "תערוכה חינמית באולם Synod Hall, פתוחה עד 30.12 ושוב מ-3.1 — תרבות בחינם בצפון מנהטן.",
-      "category": "תרבות",
-      "when": "עד 30.12, ושוב 3-8.1",
-      "date": "2026-12-26",
-      "where": "Cathedral of St. John the Divine, Manhattan · אוטובוס + סאבוויי",
-      "price": "חינם",
-      "priceValue": 0,
-      "lat": 40.8038,
-      "lng": -73.9619,
-      "url": "https://www.timeout.com/newyork/events-calendar/december-events-calendar"
-    },
-    {
-      "id": "meetup-2026-12-26-campgaw-mountain-hike",
-      "title": "טיול ב-Campgaw Mountain County Park (Meetup)",
-      "summary": "טיול קבוצתי בחורף בפארק קרוב לבית, דרך טובה להכיר אנשים ולצאת לטבע.",
-      "category": "ספורט",
-      "when": "שבת 09:30",
-      "date": "2026-12-26",
-      "where": "Campgaw Mountain County Park, Mahwah · כ-20 דק׳ נסיעה",
-      "price": "לא צוין באתר",
-      "lat": 41.0356,
-      "lng": -74.1894,
-      "url": "https://www.meetup.com/njr-adirondack-mountain-club/events/317914443/"
-    },
     {
       "id": "nycforfree-2026-12-27-eastwest-free-matcha",
       "title": "מאצ׳ה חינם ב-Eastwest Artistry",
@@ -150,6 +81,20 @@
       "lat": 40.8888,
       "lng": -74.2005,
       "url": "https://www.meetup.com/gilligansadventures/events/317566781/"
+    },
+    {
+      "id": "nycforfree-2026-12-27-genesis-house-first-snow",
+      "title": "First Snow – תערוכת חורף ב-Genesis House",
+      "summary": "תערוכה סוחפת של שלג ופרחים מפוסלים בצ׳לסי, פתוחה לכולם ללא תשלום.",
+      "category": "תרבות",
+      "when": "שלישי–ראשון 11:00–19:00, עד 14.2",
+      "date": "2026-12-27",
+      "where": "Genesis House, 40A 10th Ave, מנהטן · אוטובוס/רכבת ל-NYC",
+      "price": "חינם",
+      "priceValue": 0,
+      "lat": 40.7425,
+      "lng": -74.008,
+      "url": "https://www.nycforfree.co/events/first-snow-at-genesis-house"
     },
     {
       "id": "nycforfree-2026-12-28-good-riddance-day",
@@ -292,6 +237,18 @@
       "url": "https://tribester.com/nyc"
     },
     {
+      "id": "tribester-2027-01-01-hygge-shabbat-forest-hills",
+      "title": "Hygge Shabbat בפורסט הילס",
+      "summary": "ערב שבת חינם בקווינס לפגוש יהודים צעירים ולהתחיל את השנה בחום.",
+      "category": "קהילה",
+      "when": "שישי 17:30",
+      "date": "2027-01-01",
+      "where": "Forest Hills, קווינס (המקום יפורסם) · רכבת ל-NYC",
+      "price": "חינם",
+      "priceValue": 0,
+      "url": "https://www.tribester.com/"
+    },
+    {
       "id": "thejewishmuseum-2027-01-02-free-saturday",
       "title": "The Jewish Museum – שבת חינם",
       "summary": "כניסה חינם בשבת, 11:00–18:00, ליד סנטרל פארק.",
@@ -304,6 +261,20 @@
       "lat": 40.7853,
       "lng": -73.957,
       "url": "https://www.thejewishmuseum.org/visit"
+    },
+    {
+      "id": "nycforfree-2027-01-03-columbus-circle-holiday-under-the-stars",
+      "title": "Holiday Under the Stars ב-Columbus Circle",
+      "summary": "מופעי אור כל חצי שעה בערב, וג׳אז חינם בימי שישי בצהריים.",
+      "category": "תרבות",
+      "when": "יומי, מופעי אור 17:00–24:00, עד 3.1",
+      "date": "2027-01-03",
+      "where": "Shops at Columbus Circle, מנהטן · אוטובוס/רכבת ל-NYC",
+      "price": "חינם",
+      "priceValue": 0,
+      "lat": 40.7681,
+      "lng": -73.9819,
+      "url": "https://www.nycforfree.co/events/holiday-under-the-stars-columbus-circle-2026"
     },
     {
       "id": "tribester-2027-01-08-friday-night-hub-emanu-el",

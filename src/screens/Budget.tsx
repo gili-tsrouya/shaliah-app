@@ -213,13 +213,10 @@ function AddSheet({ today, onClose, expense }: { today: string; onClose: () => v
         const trip = dest ? { tripId: dest, tripKind: kind } : {}
         const note = String(f.get('note') || '')
         const date = String(f.get('date'))
-        if (expense) {
-          setExpenses((xs) => xs.map((x) => (x.id !== expense.id ? x
-            : { ...x, amount: value, categoryId, note, date, refund: refund || undefined, tripId: dest || undefined, tripKind: dest ? kind : undefined })))
-          onClose()
-          return
-        }
-        setExpenses((xs) => [...xs, { id: newId(), amount: value, categoryId, note, date, refund: refund || undefined, ...trip }])
+        // editing keeps the expense's id (an Apple Pay one stays protected from being added twice)
+        if (expense) setExpenses((xs) => xs.map((x) => (x.id !== expense.id ? x
+          : { ...x, amount: value, categoryId, note, date, refund: refund || undefined, tripId: dest || undefined, tripKind: dest ? kind : undefined })))
+        else setExpenses((xs) => [...xs, { id: newId(), amount: value, categoryId, note, date, refund: refund || undefined, ...trip }])
         if (refund && fromOwed) setOwed((os) => os.filter((o) => o.id !== fromOwed))
         if (!refund && split) {
           const who = String(f.get('who') || '').trim() || 'מישהו'
@@ -259,7 +256,8 @@ function AddSheet({ today, onClose, expense }: { today: string; onClose: () => v
         </label>
         <label className="field">תאריך<input name="date" type="date" defaultValue={expense?.date ?? today} required /></label>
 
-        {!refund && !expense && (
+        {/* also when editing: a charge that came in by itself can still be split with someone */}
+        {!refund && (
           <div className="card" style={{ background: split ? 'var(--ground)' : undefined, gap: 10 }}>
             <button type="button" role="switch" aria-checked={split} onClick={() => setSplit(!split)}
               style={{ all: 'unset', cursor: 'pointer', display: 'flex', alignItems: 'center', gap: 10 }}>

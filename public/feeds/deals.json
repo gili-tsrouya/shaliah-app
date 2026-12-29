@@ -1,20 +1,6 @@
 {
-  "updatedAt": "2026-12-28T11:10:33.527Z",
+  "updatedAt": "2026-12-29T11:09:39.094Z",
   "items": [
-    {
-      "id": "nycforfree-2026-12-28-good-riddance-day",
-      "title": "Good Riddance Day בטיימס סקוור",
-      "summary": "מרסקים בחינם דברים מהשנה שעברה לפני שנת 2027, אירוע כיפי ופתוח לכולם.",
-      "category": "יציאות",
-      "when": "שני 11:00–12:00",
-      "date": "2026-12-28",
-      "where": "One Times Square, מנהטן · אוטובוס מ-Port Authority",
-      "price": "חינם",
-      "priceValue": 0,
-      "lat": 40.758,
-      "lng": -73.9855,
-      "url": "https://www.nycforfree.co/events/good-riddance-day-times-square"
-    },
     {
       "id": "nycforfree-2026-12-28-sing-for-hope-concerts",
       "title": "קונצרטי Sing for Hope בפורט אותוריטי",
@@ -142,6 +128,34 @@
       "url": "https://www.cbsnews.com/newyork/nyc-2026-new-years-eve-fireworks-shows"
     },
     {
+      "id": "timeout-2026-12-31-time-out-market-nye",
+      "title": "מסיבת ראש השנה ב-Time Out Market",
+      "summary": "מסיבת NYE חינם עם DJ ואוכל ובר בשוק בברוקלין, קל להגיע לבד ולפגוש אנשים.",
+      "category": "יציאות",
+      "when": "חמישי ערב",
+      "date": "2026-12-31",
+      "where": "55 Water St, ברוקלין · רכבת/אוטובוס מ-Port Authority",
+      "price": "חינם",
+      "priceValue": 0,
+      "lat": 40.7033,
+      "lng": -73.9895,
+      "url": "https://www.timeout.com/newyork/things-to-do/new-years-eve-events-in-new-york"
+    },
+    {
+      "id": "nycforfree-2026-12-31-macys-gingerbread-hunt",
+      "title": "Macy’s Gingerbread Scavenger Hunt",
+      "summary": "ציד אוצרות חינם בחנות הדגל של Macy’s בהרלד סקוור עד סוף השנה, אפשר לקבל פרס.",
+      "category": "יציאות",
+      "when": "עד חמישי 31.12",
+      "date": "2026-12-31",
+      "where": "151 W 34th St, מנהטן · ישירות מ-NJ Transit",
+      "price": "חינם",
+      "priceValue": 0,
+      "lat": 40.7508,
+      "lng": -73.9897,
+      "url": "https://www.nycforfree.co/events"
+    },
+    {
       "id": "tribester-2027-01-01-ramah-new-year-shabbat",
       "title": "שבת ראש השנה של Ramah באפר איסט סייד",
       "summary": "ארוחת שבת חינם לבני 20–30 ביום הראשון של 2027.",
@@ -264,6 +278,20 @@
       "lat": 40.7662,
       "lng": -73.9686,
       "url": "https://www.tribester.com/event/young-members-bagel-brunch/"
+    },
+    {
+      "id": "nycforfree-2027-01-10-elijah-film-jefferson-market",
+      "title": "ELIJAH – הקרנה ודיון בספריית Jefferson Market",
+      "summary": "הקרנת סרט ושיחה אחריה בספרייה בגריניץ׳ וילג׳, חינם.",
+      "category": "תרבות",
+      "when": "ראשון 14:00–15:30",
+      "date": "2027-01-10",
+      "where": "425 6th Ave, מנהטן · אוטובוס/רכבת מ-Port Authority",
+      "price": "חינם",
+      "priceValue": 0,
+      "lat": 40.7358,
+      "lng": -73.9993,
+      "url": "https://www.nycforfree.co/events"
     },
     {
       "id": "ikea-2027-01-19-winter-sale",

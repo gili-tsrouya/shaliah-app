@@ -1,62 +1,6 @@
 {
-  "updatedAt": "2026-12-29T11:09:39.094Z",
+  "updatedAt": "2026-12-30T11:10:06.361Z",
   "items": [
-    {
-      "id": "nycforfree-2026-12-28-sing-for-hope-concerts",
-      "title": "קונצרטי Sing for Hope בפורט אותוריטי",
-      "summary": "קונצרטים חינם של חג בתחנה המרכזית, אפשר לשלב עם טיול בטיימס סקוור.",
-      "category": "תרבות",
-      "when": "עד 30.12, 16:00–18:00",
-      "date": "2026-12-28",
-      "where": "625 8th Ave (Port Authority), מנהטן · ישירות מ-NJ Transit",
-      "price": "חינם",
-      "priceValue": 0,
-      "lat": 40.757,
-      "lng": -73.99,
-      "url": "https://www.nycforfree.co/events"
-    },
-    {
-      "id": "bryantpark-2026-12-28-winter-village-rink",
-      "title": "החלקה על הקרח חינם בבראיינט פארק",
-      "summary": "מחליקים בחינם אם מביאים מחליקיים משלכם (צריך להזמין כרטיס מראש); פתוח עד 3.1 לפחות בשעות מורחבות.",
-      "category": "ספורט",
-      "when": "כל יום עד 3.1",
-      "date": "2026-12-28",
-      "where": "Bryant Park, מנהטן · אוטובוס ל-Port Authority + מטרו",
-      "price": "חינם (עם מחליקיים משלך)",
-      "priceValue": 0,
-      "lat": 40.7536,
-      "lng": -73.9832,
-      "url": "https://bryantpark.org/amenities/bank-of-america-winter-village-at-bryant-park"
-    },
-    {
-      "id": "nycforfree-2026-12-29-times-square-wishing-wall",
-      "title": "קיר המשאלות של ראש השנה בטיימס סקוור",
-      "summary": "כותבים משאלה ל-2027 על הקיר הרשמי לפני הכדור, עד 29.12.",
-      "category": "יציאות",
-      "when": "עד יום ג׳ 20:00",
-      "date": "2026-12-29",
-      "where": "TSQ Plaza, Times Square, מנהטן · אוטובוס ל-Port Authority",
-      "price": "חינם",
-      "priceValue": 0,
-      "lat": 40.758,
-      "lng": -73.9855,
-      "url": "https://www.nycforfree.co/events"
-    },
-    {
-      "id": "nycforfree-2026-12-29-momos-pastry-free-mochi",
-      "title": "מוצ׳י חינם בפתיחת Momo's Pastry",
-      "summary": "פתיחה חגיגית של מאפייה בפלאשינג עם 1,000 מוצ׳י במתנה, עד 29.12.",
-      "category": "אוכל",
-      "when": "עד יום ג׳ 20:00",
-      "date": "2026-12-29",
-      "where": "135-20 Roosevelt Ave, Flushing · סאבוויי 7",
-      "price": "חינם",
-      "priceValue": 0,
-      "lat": 40.7596,
-      "lng": -73.8306,
-      "url": "https://www.nycforfree.co/events"
-    },
     {
       "id": "nycforfree-2026-12-30-hudson-yards-carousel",
       "title": "קרוסלה חינם בהאדסון יארדס",
@@ -154,6 +98,20 @@
       "lat": 40.7508,
       "lng": -73.9897,
       "url": "https://www.nycforfree.co/events"
+    },
+    {
+      "id": "nycforfree-2026-12-31-broadway-under-the-stars",
+      "title": "Broadway Under the Stars בקולומבוס סירקל",
+      "summary": "הופעות חינם של שחקני ברודווי בימי חמישי, אפשר לשלב עם תאורת החג במקום.",
+      "category": "תרבות",
+      "when": "חמישי 17:00–18:00",
+      "date": "2026-12-31",
+      "where": "Shops at Columbus Circle, מנהטן · אוטובוס/רכבת",
+      "price": "חינם",
+      "priceValue": 0,
+      "lat": 40.7681,
+      "lng": -73.9819,
+      "url": "https://www.nycforfree.co/events/holiday-under-the-stars-columbus-circle-2026"
     },
     {
       "id": "tribester-2027-01-01-ramah-new-year-shabbat",
@@ -296,7 +254,7 @@
     {
       "id": "ikea-2027-01-19-winter-sale",
       "title": "מבצע החורף של IKEA",
-      "summary": "עד 40% על ספות, ארונות ואחסון ועד 50% על שטיחים וטקסטיל; חברי IKEA Family מקבלים עוד 10%.",
+      "summary": "מבצע חורף ב-IKEA עד 19.1.2027: עד 40% על ספות ומזנונים, עד 50% על שטיחים וטקסטיל, ועוד 10% לחברי IKEA Family.",
       "category": "מבצעים",
       "when": "עד 19.1",
       "date": "2027-01-19",
@@ -305,6 +263,16 @@
       "lat": 40.664,
       "lng": -74.186,
       "url": "https://www.ikea.com/us/en/offers/lower-price"
+    },
+    {
+      "id": "target-2026-12-28-post-holiday-clearance",
+      "title": "מבצעי סוף חג ב-Target",
+      "summary": "הנחות של 50% ויותר על קישוטי חג, ועד 50% על בגדים וציוד ספורט; גם מוצרי ניקיון ואחסון לבית מתחת ל-0.",
+      "category": "מבצעים",
+      "when": "עד גמר המלאי",
+      "where": "Target, סניפים באזור · עד 15 דק׳ נסיעה",
+      "price": "-50%",
+      "url": "https://corporate.target.com/news-features/article/2026/12/post-holiday-clearance-deals-2026"
     }
   ]
 }

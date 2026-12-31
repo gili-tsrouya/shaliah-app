@@ -1,34 +1,6 @@
 {
-  "updatedAt": "2026-12-30T11:10:06.361Z",
+  "updatedAt": "2026-12-31T11:09:52.566Z",
   "items": [
-    {
-      "id": "nycforfree-2026-12-30-hudson-yards-carousel",
-      "title": "קרוסלה חינם בהאדסון יארדס",
-      "summary": "רכיבות חינם על הקרוסלה עד 30.12, אפשר לשלב עם טיול ב-Vessel והחנויות.",
-      "category": "יציאות",
-      "when": "עד יום ד׳ 12:00–19:00",
-      "date": "2026-12-30",
-      "where": "20 Hudson Yards, מנהטן · אוטובוס/רכבת 7",
-      "price": "חינם",
-      "priceValue": 0,
-      "lat": 40.7536,
-      "lng": -74.0003,
-      "url": "https://www.nycforfree.co/events"
-    },
-    {
-      "id": "tribester-2026-12-30-njr-east-village-run",
-      "title": "ריצת ערב בקבוצה באיסט וילג׳ (NJR)",
-      "summary": "ריצה חברתית שבועית לבני 20–30, דרך טובה להכיר אנשים.",
-      "category": "קהילה",
-      "when": "רביעי 18:30",
-      "date": "2026-12-30",
-      "where": "Fortuna NYC, East Village · אוטובוס + PATH",
-      "price": "חינם",
-      "priceValue": 0,
-      "lat": 40.7265,
-      "lng": -73.9815,
-      "url": "https://www.tribester.com/event/njr-east-village-wednesday-night-run-15/"
-    },
     {
       "id": "nycforfree-2026-12-31-columbus-circle-under-the-stars",
       "title": "Broadway Under the Stars בקולומבוס סירקל",
@@ -184,6 +156,20 @@
       "url": "https://www.thejewishmuseum.org/visit"
     },
     {
+      "id": "911memorial-2027-01-03-free-sunday",
+      "title": "מוזיאון 9/11: כניסה חינם בימי ראשון",
+      "summary": "כניסה חינם לתושבי ניו יורק בימי ראשון 16:00–19:00 (צריך תעודה מזהה, ייתכן שדרושה כתובת בניו יורק).",
+      "category": "תרבות",
+      "when": "ראשון 16:00–19:00",
+      "date": "2027-01-03",
+      "where": "180 Greenwich St, מנהטן · PATH ל-WTC",
+      "price": "חינם",
+      "priceValue": 0,
+      "lat": 40.7115,
+      "lng": -74.0134,
+      "url": "https://www.911memorial.org/visit/firstmondays"
+    },
+    {
       "id": "nyjw-2027-01-04-free-improv-class",
       "title": "שיעור אימפרוביזציה קהילתי חינם",
       "summary": "שיעור ג׳אז-אימפרו פתוח לכולם בחינם (תרומה רצוי), צריך להירשם.",
@@ -222,6 +208,20 @@
       "lat": 40.7662,
       "lng": -73.9686,
       "url": "https://www.tribester.com/event/friday-night-hub-2-0/"
+    },
+    {
+      "id": "neuegalerie-2027-01-08-first-friday",
+      "title": "Neue Galerie: ערב חינם ביום שישי הראשון",
+      "summary": "כניסה חינם לגלריות של האמנות הגרמנית-אוסטרית, 17:00–20:00, בלי הזמנה מראש (צריך לעמוד בתור).",
+      "category": "תרבות",
+      "when": "שישי 17:00–20:00",
+      "date": "2027-01-08",
+      "where": "1048 Fifth Ave, Upper East Side · אוטובוס + סאבוויי",
+      "price": "חינם",
+      "priceValue": 0,
+      "lat": 40.7813,
+      "lng": -73.9602,
+      "url": "https://www.neuegalerie.org/programs/first-fridays-jan-2027"
     },
     {
       "id": "tribester-2027-01-09-young-members-bagel-brunch-emanu-el",
@@ -269,7 +269,7 @@
       "title": "מבצעי סוף חג ב-Target",
       "summary": "הנחות של 50% ויותר על קישוטי חג, ועד 50% על בגדים וציוד ספורט; גם מוצרי ניקיון ואחסון לבית מתחת ל-0.",
       "category": "מבצעים",
-      "when": "עד גמר המלאי",
+      "when": "עד אזילת המלאי",
       "where": "Target, סניפים באזור · עד 15 דק׳ נסיעה",
       "price": "-50%",
       "url": "https://corporate.target.com/news-features/article/2026/12/post-holiday-clearance-deals-2026"

@@ -1,90 +1,6 @@
 {
-  "updatedAt": "2026-12-31T11:09:52.566Z",
+  "updatedAt": "2027-01-01T11:09:30.963Z",
   "items": [
-    {
-      "id": "nycforfree-2026-12-31-columbus-circle-under-the-stars",
-      "title": "Broadway Under the Stars בקולומבוס סירקל",
-      "summary": "שירי ברודוויי חינם בחמישי 17:00–18:00 במרכז הקניות, ובשישי ג׳אז בחינם.",
-      "category": "תרבות",
-      "when": "חמישי 17:00–18:00",
-      "date": "2026-12-31",
-      "where": "Shops at Columbus Circle, מנהטן · אוטובוס/רכבת",
-      "price": "חינם",
-      "priceValue": 0,
-      "lat": 40.7681,
-      "lng": -73.9819,
-      "url": "https://www.nycforfree.co/events/holiday-under-the-stars-columbus-circle-2026"
-    },
-    {
-      "id": "timessquarenyc-2026-12-31-nye-ball-drop",
-      "title": "ירידת הכדור בטיימס סקוור",
-      "summary": "חגיגת ראש השנה החינמית הגדולה, בלי כרטיסים; האזורים נפתחים ב-15:00 וצריך להגיע מוקדם.",
-      "category": "יציאות",
-      "when": "חמישי 15:00–00:15",
-      "date": "2026-12-31",
-      "where": "Times Square, מנהטן · אוטובוס/רכבת",
-      "price": "חינם",
-      "priceValue": 0,
-      "lat": 40.758,
-      "lng": -73.9855,
-      "url": "https://www.timessquarenyc.org/nye/nye-faq"
-    },
-    {
-      "id": "secretnyc-2026-12-31-prospect-park-fireworks",
-      "title": "זיקוקי ראש השנה בפרוספקט פארק",
-      "summary": "מוזיקה חיה מ-22:00 וזיקוקים בחצות בברוקלין; חינם (בדקו אם נדרשת הרשמה).",
-      "category": "יציאות",
-      "when": "חמישי 22:00",
-      "date": "2026-12-31",
-      "where": "Grand Army Plaza, ברוקלין · רכבת",
-      "price": "חינם",
-      "priceValue": 0,
-      "lat": 40.6738,
-      "lng": -73.9702,
-      "url": "https://www.cbsnews.com/newyork/nyc-2026-new-years-eve-fireworks-shows"
-    },
-    {
-      "id": "timeout-2026-12-31-time-out-market-nye",
-      "title": "מסיבת ראש השנה ב-Time Out Market",
-      "summary": "מסיבת NYE חינם עם DJ ואוכל ובר בשוק בברוקלין, קל להגיע לבד ולפגוש אנשים.",
-      "category": "יציאות",
-      "when": "חמישי ערב",
-      "date": "2026-12-31",
-      "where": "55 Water St, ברוקלין · רכבת/אוטובוס מ-Port Authority",
-      "price": "חינם",
-      "priceValue": 0,
-      "lat": 40.7033,
-      "lng": -73.9895,
-      "url": "https://www.timeout.com/newyork/things-to-do/new-years-eve-events-in-new-york"
-    },
-    {
-      "id": "nycforfree-2026-12-31-macys-gingerbread-hunt",
-      "title": "Macy’s Gingerbread Scavenger Hunt",
-      "summary": "ציד אוצרות חינם בחנות הדגל של Macy’s בהרלד סקוור עד סוף השנה, אפשר לקבל פרס.",
-      "category": "יציאות",
-      "when": "עד חמישי 31.12",
-      "date": "2026-12-31",
-      "where": "151 W 34th St, מנהטן · ישירות מ-NJ Transit",
-      "price": "חינם",
-      "priceValue": 0,
-      "lat": 40.7508,
-      "lng": -73.9897,
-      "url": "https://www.nycforfree.co/events"
-    },
-    {
-      "id": "nycforfree-2026-12-31-broadway-under-the-stars",
-      "title": "Broadway Under the Stars בקולומבוס סירקל",
-      "summary": "הופעות חינם של שחקני ברודווי בימי חמישי, אפשר לשלב עם תאורת החג במקום.",
-      "category": "תרבות",
-      "when": "חמישי 17:00–18:00",
-      "date": "2026-12-31",
-      "where": "Shops at Columbus Circle, מנהטן · אוטובוס/רכבת",
-      "price": "חינם",
-      "priceValue": 0,
-      "lat": 40.7681,
-      "lng": -73.9819,
-      "url": "https://www.nycforfree.co/events/holiday-under-the-stars-columbus-circle-2026"
-    },
     {
       "id": "tribester-2027-01-01-ramah-new-year-shabbat",
       "title": "שבת ראש השנה של Ramah באפר איסט סייד",
@@ -184,6 +100,20 @@
       "url": "https://newyorkjazzworkshop.com/concerts/"
     },
     {
+      "id": "nycforfree-2027-01-06-three-kings-essex-market",
+      "title": "חגיגת Three Kings Day ב-Essex Market",
+      "summary": "חגיגה חינמית בשוק עם נשנושים קטנים ומתנות, מקום נחמד לצאת לשוטט ולפגוש אנשים.",
+      "category": "אוכל",
+      "when": "רביעי 15:00–17:00",
+      "date": "2027-01-06",
+      "where": "Essex Market, 88 Essex St, מנהטן · אוטובוס/רכבת",
+      "price": "חינם",
+      "priceValue": 0,
+      "lat": 40.7187,
+      "lng": -73.9884,
+      "url": "https://www.nycforfree.co/events"
+    },
+    {
       "id": "tribester-2027-01-07-njg-new-years-happy-hour",
       "title": "Happy Hour של NJG לשנה החדשה",
       "summary": "מפגש חברתי לבני 20–30 ב-$4 בלבד, המקום יפורסם.",
@@ -252,27 +182,45 @@
       "url": "https://www.nycforfree.co/events"
     },
     {
+      "id": "nycforfree-2027-01-13-cookie-club-msg",
+      "title": "השקת Cookie Club ליד Madison Square Garden",
+      "summary": "חלוקת 200 עוגיות בחינם בערב, תירוץ קטן לצאת לעיר ולהיפגש עם אנשים.",
+      "category": "אוכל",
+      "when": "רביעי 21:00–22:00",
+      "date": "2027-01-13",
+      "where": "Madison Square Garden, 7th Ave, מנהטן · אוטובוס/רכבת",
+      "price": "חינם",
+      "priceValue": 0,
+      "lat": 40.7505,
+      "lng": -73.9934,
+      "url": "https://www.nycforfree.co/events"
+    },
+    {
+      "id": "eventbrite-2027-01-15-wikipedia-day-nyc",
+      "title": "Wikipedia Day NYC 2027",
+      "summary": "יום פתוח וחינמי במרכז CUNY, בלי צורך בניסיון, הזדמנות להכיר אנשים סקרנים.",
+      "category": "תרבות",
+      "when": "שישי 11:00–17:00",
+      "date": "2027-01-15",
+      "where": "CUNY Graduate Center, 365 Fifth Ave, מנהטן · אוטובוס/רכבת",
+      "price": "חינם",
+      "priceValue": 0,
+      "lat": 40.7487,
+      "lng": -73.984,
+      "url": "https://www.eventbrite.com/e/2005160175061/"
+    },
+    {
       "id": "ikea-2027-01-19-winter-sale",
       "title": "מבצע החורף של IKEA",
-      "summary": "מבצע חורף ב-IKEA עד 19.1.2027: עד 40% על ספות ומזנונים, עד 50% על שטיחים וטקסטיל, ועוד 10% לחברי IKEA Family.",
+      "summary": "מבצע החורף של IKEA עד 19.1.2027: עד 50% הנחה על שטיחים, טקסטיל ואחסון, ועוד 10% לחברי IKEA Family.",
       "category": "מבצעים",
-      "when": "עד 19.1",
+      "when": "עד 19 בינואר",
       "date": "2027-01-19",
       "where": "IKEA Elizabeth, NJ · כ-35 דק׳ נסיעה",
       "price": "-40%",
       "lat": 40.664,
       "lng": -74.186,
       "url": "https://www.ikea.com/us/en/offers/lower-price"
-    },
-    {
-      "id": "target-2026-12-28-post-holiday-clearance",
-      "title": "מבצעי סוף חג ב-Target",
-      "summary": "הנחות של 50% ויותר על קישוטי חג, ועד 50% על בגדים וציוד ספורט; גם מוצרי ניקיון ואחסון לבית מתחת ל-0.",
-      "category": "מבצעים",
-      "when": "עד אזילת המלאי",
-      "where": "Target, סניפים באזור · עד 15 דק׳ נסיעה",
-      "price": "-50%",
-      "url": "https://corporate.target.com/news-features/article/2026/12/post-holiday-clearance-deals-2026"
     }
   ]
 }

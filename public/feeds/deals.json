@@ -1,62 +1,6 @@
 {
-  "updatedAt": "2027-01-01T11:09:30.963Z",
+  "updatedAt": "2027-01-02T11:09:57.476Z",
   "items": [
-    {
-      "id": "tribester-2027-01-01-ramah-new-year-shabbat",
-      "title": "שבת ראש השנה של Ramah באפר איסט סייד",
-      "summary": "ארוחת שבת חינם לבני 20–30 ביום הראשון של 2027.",
-      "category": "קהילה",
-      "when": "שישי 18:00",
-      "date": "2027-01-01",
-      "where": "Upper East Side · אוטובוס + סאבוויי",
-      "price": "חינם",
-      "priceValue": 0,
-      "lat": 40.7736,
-      "lng": -73.9566,
-      "url": "https://www.tribester.com/event/ramah-new-year-shabbat/"
-    },
-    {
-      "id": "tribester-2027-01-01-new-years-shabbat-roosevelt-island",
-      "title": "שבת ראש השנה 2027 ברוזוולט איילנד",
-      "summary": "קבלת שבת חינם לבני 20–30 על האי, דרך נוחה להכיר אנשים.",
-      "category": "קהילה",
-      "when": "שישי 18:00",
-      "date": "2027-01-01",
-      "where": "Roosevelt Island (מקום מדויק ברישום) · כשעה מ-NJ",
-      "price": "חינם",
-      "priceValue": 0,
-      "lat": 40.7615,
-      "lng": -73.9496,
-      "url": "https://www.tribester.com/event/new-years-2027-shabbat/"
-    },
-    {
-      "id": "tribester-2027-01-01-new-year-same-shabbat-bed-stuy",
-      "title": "New year, same Shabbat בבד-סטאי",
-      "summary": "ארוחת שבת קהילתית חינם בברוקלין לבני 20–30.",
-      "category": "קהילה",
-      "when": "שישי 18:30",
-      "date": "2027-01-01",
-      "where": "Bed-Stuy, ברוקלין · רכבת",
-      "price": "חינם",
-      "priceValue": 0,
-      "lat": 40.6872,
-      "lng": -73.9418,
-      "url": "https://www.tribester.com/event/new-year-same-shabbat/"
-    },
-    {
-      "id": "tribester-2027-01-01-hygge-shabbat-forest-hills",
-      "title": "שבת Hygge בפורסט הילס",
-      "summary": "ערב שבת חינם בנוח לבני 20–30, המקום יפורסם למי שנרשם.",
-      "category": "קהילה",
-      "when": "שישי 17:30",
-      "date": "2027-01-01",
-      "where": "Forest Hills, קווינס · רכבת ל-NYC",
-      "price": "חינם",
-      "priceValue": 0,
-      "lat": 40.7185,
-      "lng": -73.8448,
-      "url": "https://www.tribester.com/event/found-family-found-objects-hygge-shabbat/"
-    },
     {
       "id": "thejewishmuseum-2027-01-02-free-saturday",
       "title": "שבת חינם במוזיאון היהודי",
@@ -70,20 +14,6 @@
       "lat": 40.7853,
       "lng": -73.9574,
       "url": "https://www.thejewishmuseum.org/visit"
-    },
-    {
-      "id": "911memorial-2027-01-03-free-sunday",
-      "title": "מוזיאון 9/11: כניסה חינם בימי ראשון",
-      "summary": "כניסה חינם לתושבי ניו יורק בימי ראשון 16:00–19:00 (צריך תעודה מזהה, ייתכן שדרושה כתובת בניו יורק).",
-      "category": "תרבות",
-      "when": "ראשון 16:00–19:00",
-      "date": "2027-01-03",
-      "where": "180 Greenwich St, מנהטן · PATH ל-WTC",
-      "price": "חינם",
-      "priceValue": 0,
-      "lat": 40.7115,
-      "lng": -74.0134,
-      "url": "https://www.911memorial.org/visit/firstmondays"
     },
     {
       "id": "nyjw-2027-01-04-free-improv-class",
@@ -112,6 +42,20 @@
       "lat": 40.7187,
       "lng": -73.9884,
       "url": "https://www.nycforfree.co/events"
+    },
+    {
+      "id": "tribester-2027-01-06-njr-east-village-wednesday-run",
+      "title": "ריצת ערב של Nice Jewish Runners באיסט וילג׳",
+      "summary": "ריצה קבוצתית של כ-5 ק״מ לאורך האיסט ריבר, כל הקצבים מתאימים, דרך קלה להכיר אנשים.",
+      "category": "ספורט",
+      "when": "רביעי 18:30",
+      "date": "2027-01-06",
+      "where": "1st Ave & 16th St, Manhattan · אוטובוס + סאבוויי",
+      "price": "חינם",
+      "priceValue": 0,
+      "lat": 40.733,
+      "lng": -73.9825,
+      "url": "https://www.tribester.com/event/njr-east-village-wednesday-night-run-16/"
     },
     {
       "id": "tribester-2027-01-07-njg-new-years-happy-hour",
@@ -168,6 +112,20 @@
       "url": "https://www.tribester.com/event/young-members-bagel-brunch/"
     },
     {
+      "id": "thejewishmuseum-2027-01-09-free-saturday",
+      "title": "שבת חינם במוזיאון היהודי",
+      "summary": "כניסה חינם לכולם בימי שבת במוזיאון היהודי בניו יורק (Fifth Ave), 11:00–18:00.",
+      "category": "תרבות",
+      "when": "שבת 11:00–18:00",
+      "date": "2027-01-09",
+      "where": "The Jewish Museum, Upper East Side · אוטובוס + סאבוויי",
+      "price": "חינם",
+      "priceValue": 0,
+      "lat": 40.7853,
+      "lng": -73.9574,
+      "url": "https://www.thejewishmuseum.org/visit"
+    },
+    {
       "id": "nycforfree-2027-01-10-elijah-film-jefferson-market",
       "title": "ELIJAH – הקרנה ודיון בספריית Jefferson Market",
       "summary": "הקרנת סרט ושיחה אחריה בספרייה בגריניץ׳ וילג׳, חינם.",
@@ -212,7 +170,7 @@
     {
       "id": "ikea-2027-01-19-winter-sale",
       "title": "מבצע החורף של IKEA",
-      "summary": "מבצע החורף של IKEA עד 19.1.2027: עד 50% הנחה על שטיחים, טקסטיל ואחסון, ועוד 10% לחברי IKEA Family.",
+      "summary": "מבצע חורף: עד 40% על ספות וארונות, עד 50% על שטיחים וטקסטיל, ועוד 10% לחברי IKEA Family (חינם להצטרפות) עד 19.1.",
       "category": "מבצעים",
       "when": "עד 19 בינואר",
       "date": "2027-01-19",
@@ -221,6 +179,17 @@
       "lat": 40.664,
       "lng": -74.186,
       "url": "https://www.ikea.com/us/en/offers/lower-price"
+    },
+    {
+      "id": "target-2027-01-post-holiday-clearance",
+      "title": "מבצע חיסול אחרי החגים ב-Target",
+      "summary": "הנחות של 50% ויותר על בגדים, נעליים וציוד ספורט נבחרים, עד אזילת המלאי.",
+      "category": "מבצעים",
+      "when": "עד אזילת המלאי",
+      "where": "Target, כל הסניפים באזור",
+      "price": "-50%",
+      "priceValue": null,
+      "url": "https://corporate.target.com/news-features/article/2026/12/post-holiday-clearance-deals-2026"
     }
   ]
 }
